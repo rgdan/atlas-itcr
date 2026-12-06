@@ -5,12 +5,13 @@ export const metadata = {
   metadataBase: new URL(
     process.env.NEXT_PUBLIC_SITE_URL || "https://rgdan.github.io",
   ),
-  title: "TEC Atlas",
+  title: "ITCR Atlas",
   description:
-    "Una guía independiente de la organización del TEC y su movimiento estudiantil.",
+    "Una guía independiente de la organización del ITCR y su movimiento estudiantil.",
   openGraph: {
-    title: "TEC Atlas",
-    description: "Explorá la organización del TEC y su movimiento estudiantil.",
+    title: "ITCR Atlas",
+    description:
+      "Explorá la organización del ITCR y su movimiento estudiantil.",
     images: [`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/og/atlas.png`],
   },
 };

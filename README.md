@@ -1,6 +1,6 @@
-# TEC Atlas
+# ITCR Atlas
 
-Guía estudiantil independiente de la organización del TEC y su movimiento estudiantil. El sitio ofrece contenido en español e inglés y preferencias de tema claro, oscuro o del sistema.
+Guía estudiantil independiente de la organización del ITCR y su movimiento estudiantil. El sitio ofrece contenido en español e inglés y preferencias de tema claro, oscuro o del sistema.
 
 ## Desarrollo
 
@@ -12,4 +12,6 @@ GitHub Actions ejecuta pruebas y publica `out/` en GitHub Pages. El flujo toma e
 
 ## Datos y fuentes
 
-`data/contenido.json` contiene los órganos y relaciones del movimiento estudiantil; `data/asociaciones.json` contiene el directorio. Los nombres de usuario de Instagram se validan antes de publicar y los enlaces de asociaciones se derivan de nombre, carrera y sede. El organigrama institucional se muestra completo desde el PDF original, con zoom, desplazamiento y búsqueda. La conversión vectorial y el índice están documentados en [las fuentes del TEC](docs/tec-sources.md). Consultá la normativa vigente antes de realizar trámites.
+`data/contenido.json` contiene los órganos y relaciones del movimiento estudiantil; `data/asociaciones.json` contiene el directorio. Los nombres de usuario de Instagram se validan antes de publicar y los enlaces de asociaciones se derivan de nombre, carrera y sede. El organigrama institucional en `/itcr/` utiliza diagramas interactivos de nodos, con vistas por rama y búsqueda bilingüe. Los nodos y relaciones están documentados en [las fuentes del ITCR](docs/tec-sources.md). Consultá la normativa vigente antes de realizar trámites.
+
+Para regenerar las tres imágenes sociales con la marca ITCR, ejecutá `node scripts/generate-og.mjs`.

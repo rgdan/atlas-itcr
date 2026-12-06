@@ -80,7 +80,7 @@ export function Preferences({ children }) {
               <rect x="17" y="16" width="6" height="5" rx="1" />
             </svg>
           </span>
-          TEC Atlas
+          ITCR Atlas
         </Link>
         <div className="header-controls">
           <div className="languages" aria-label={t("Idioma", "Language")}>
@@ -129,7 +129,7 @@ export function Preferences({ children }) {
       </header>
       {children}
       <footer className="wrap footer">
-        {t("Sin afiliación con el TEC.", "Not affiliated with TEC.")}
+        {t("Sin afiliación con el ITCR.", "Not affiliated with ITCR.")}
       </footer>
     </Context.Provider>
   );

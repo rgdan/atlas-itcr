@@ -36,7 +36,7 @@ function StructurePreview({ institutional = false }) {
         />
       ))}
       <text x="220" y="64" textAnchor="middle">
-        {institutional ? "TEC" : "ME"}
+        {institutional ? "ITCR" : "ME"}
       </text>
       {(institutional
         ? [
@@ -99,10 +99,10 @@ export default function Home() {
             </span>
           </div>
         </Link>
-        <Link className="choice choice-tec" href="/tec/">
+        <Link className="choice choice-tec" href="/itcr/">
           <StructurePreview institutional />
           <div className="choice-copy">
-            <h2>{t("Institución TEC", "TEC institution")}</h2>
+            <h2>{t("Institución ITCR", "ITCR institution")}</h2>
             <p>
               {t(
                 "El organigrama institucional completo.",
