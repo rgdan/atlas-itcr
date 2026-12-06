@@ -6,3 +6,5 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 .filters input,.filters select{font-size:1rem}
+@media(min-width:901px){.home h1{font-size:clamp(4rem,6.5vw,6.5rem);max-width:18ch;margin:2rem 0 1rem}.home .choices{margin-top:3rem}.home .choice{min-height:260px;align-content:start}}
+.relationship button[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}
