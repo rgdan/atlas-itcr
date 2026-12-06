@@ -1,0 +1,829 @@
+{
+  "width": 1154.52,
+  "height": 1647.72,
+  "labels": [
+    {
+      "id": "pdf-1",
+      "label": "Asamblea Institucional",
+      "x": 484.85,
+      "y": 104.61,
+      "width": 51.983,
+      "height": 29.64,
+      "english": "Institutional Assembly"
+    },
+    {
+      "id": "pdf-4",
+      "label": "Consejo Institucional",
+      "x": 484.85,
+      "y": 179.25,
+      "width": 51.983,
+      "height": 29.64,
+      "english": "Institutional Council"
+    },
+    {
+      "id": "pdf-6",
+      "label": "Tribunal Institucional Electoral",
+      "x": 602.04,
+      "y": 207.88,
+      "width": 51.983,
+      "height": 39.24,
+      "english": "Institutional Electoral Tribunal"
+    },
+    {
+      "id": "pdf-7",
+      "label": "Secretaría del Consejo Institucional",
+      "x": 407.71,
+      "y": 233.06,
+      "width": 56.558,
+      "height": 39.24,
+      "english": "Institutional Council Secretariat"
+    },
+    {
+      "id": "pdf-10",
+      "label": "Auditoría Interna",
+      "x": 606.96,
+      "y": 266.25,
+      "width": 42.23,
+      "height": 29.64,
+      "english": "Internal Audit"
+    },
+    {
+      "id": "pdf-12",
+      "label": "Rectoría",
+      "x": 491.35,
+      "y": 301.53,
+      "width": 39.111,
+      "height": 20.04,
+      "english": "Rector's Office"
+    },
+    {
+      "id": "pdf-14",
+      "label": "Consejo de Rectoría",
+      "x": 377.54,
+      "y": 348.71,
+      "width": 47.907,
+      "height": 29.64,
+      "english": "Rector's Council"
+    },
+    {
+      "id": "pdf-15",
+      "label": "Dirección del Campus Tecnológico Local San Carlos",
+      "x": 145.54,
+      "y": 425.83,
+      "width": 78.732,
+      "height": 39.24,
+      "english": "San Carlos Local Technological Campus Directorate"
+    },
+    {
+      "id": "pdf-16",
+      "label": "Dirección del Campus Tecnológico Local San José",
+      "x": 237.67,
+      "y": 425.83,
+      "width": 78.732,
+      "height": 39.24,
+      "english": "San José Local Technological Campus Directorate"
+    },
+    {
+      "id": "pdf-17",
+      "label": "Dirección del Centro Académico de Limón",
+      "x": 330.05,
+      "y": 425.83,
+      "width": 78.378,
+      "height": 39.24,
+      "english": "Limón Academic Center Directorate"
+    },
+    {
+      "id": "pdf-18",
+      "label": "Dirección del Centro Académico de Alajuela",
+      "x": 422.18,
+      "y": 425.83,
+      "width": 78.378,
+      "height": 39.24,
+      "english": "Alajuela Academic Center Directorate"
+    },
+    {
+      "id": "pdf-19",
+      "label": "Oficina de Planificación Institucional",
+      "x": 537.22,
+      "y": 434.49,
+      "width": 52.932,
+      "height": 39.24,
+      "english": "Office of Institutional Planning"
+    },
+    {
+      "id": "pdf-20",
+      "label": "Departamento de Administración de Tecnologías de Información y Comunicaciones",
+      "x": 610.2,
+      "y": 429.2,
+      "width": 60.062,
+      "height": 49.68,
+      "english": "Information and Communications Technology Administration Department"
+    },
+    {
+      "id": "pdf-21",
+      "label": "Oficina de Comunicación y Mercadeo",
+      "x": 685.08,
+      "y": 434.49,
+      "width": 63.376,
+      "height": 39.24,
+      "english": "Office of Communications and Marketing"
+    },
+    {
+      "id": "pdf-22",
+      "label": "Oficina de Ingeniería",
+      "x": 770.93,
+      "y": 439.29,
+      "width": 44.803,
+      "height": 29.64,
+      "english": "Office of Engineering"
+    },
+    {
+      "id": "pdf-23",
+      "label": "Oficina de Asesoría Legal",
+      "x": 832.78,
+      "y": 439.29,
+      "width": 74.157,
+      "height": 29.64,
+      "english": "Legal Counsel's Office"
+    },
+    {
+      "id": "pdf-24",
+      "label": "Oficina de Equidad de Género",
+      "x": 909.91,
+      "y": 503.06,
+      "width": 72.983,
+      "height": 29.64,
+      "english": "Gender Equity Office"
+    },
+    {
+      "id": "pdf-25",
+      "label": "Vicerrectoría de Vida Estudiantil y Servicios Académicos",
+      "x": 339.14,
+      "y": 587.73,
+      "width": 67.974,
+      "height": 48.84,
+      "english": "Vice Rectorate for Student Life and Academic Services"
+    },
+    {
+      "id": "pdf-26",
+      "label": "Vicerrectoría de Administración",
+      "x": 160.01,
+      "y": 597.33,
+      "width": 64.003,
+      "height": 29.64,
+      "english": "Vice Rectorate for Administration"
+    },
+    {
+      "id": "pdf-27",
+      "label": "Vicerrectoría de Investigación y Extensión",
+      "x": 903.62,
+      "y": 592.53,
+      "width": 64.003,
+      "height": 39.24,
+      "english": "Vice Rectorate for Research and Outreach"
+    },
+    {
+      "id": "pdf-28",
+      "label": "Vicerrectoría de Docencia",
+      "x": 588.26,
+      "y": 597.33,
+      "width": 64.003,
+      "height": 29.64,
+      "english": "Vice Rectorate for Academic Affairs"
+    },
+    {
+      "id": "pdf-29",
+      "label": "Consejo de Vicerrectoría de Vida Estudiantil y Servicios Académicos",
+      "x": 260.38,
+      "y": 639.83,
+      "width": 67.974,
+      "height": 58.44,
+      "english": "Student Life and Academic Services Vice Rectorate Council"
+    },
+    {
+      "id": "pdf-30",
+      "label": "Consejo de Vicerrectoría de Administración",
+      "x": 81.936,
+      "y": 649.43,
+      "width": 64.003,
+      "height": 39.24,
+      "english": "Administration Vice Rectorate Council"
+    },
+    {
+      "id": "pdf-31",
+      "label": "Consejo de Vicerrectoría de Docencia",
+      "x": 507.29,
+      "y": 649.43,
+      "width": 64.003,
+      "height": 39.24,
+      "english": "Academic Affairs Vice Rectorate Council"
+    },
+    {
+      "id": "pdf-32",
+      "label": "Consejo de Vicerrectoría de Investigación y Extensión",
+      "x": 825.65,
+      "y": 643.67,
+      "width": 64.003,
+      "height": 48.84,
+      "english": "Research and Outreach Vice Rectorate Council"
+    },
+    {
+      "id": "pdf-33",
+      "label": "Centro de Desarrollo Académico",
+      "x": 664.2,
+      "y": 649.43,
+      "width": 47.907,
+      "height": 39.24,
+      "english": "Center for Academic Development"
+    },
+    {
+      "id": "pdf-34",
+      "label": "Consejo de Investigación y Extensión",
+      "x": 983.52,
+      "y": 648.47,
+      "width": 60.152,
+      "height": 39.24,
+      "english": "Research and Outreach Council"
+    },
+    {
+      "id": "pdf-35",
+      "label": "Departamento Financiero Contable",
+      "x": 153.53,
+      "y": 737.54,
+      "width": 76.939,
+      "height": 29.64,
+      "english": "Financial and Accounting Department"
+    },
+    {
+      "id": "pdf-36",
+      "label": "Departamento de Admisión y Registro",
+      "x": 334.94,
+      "y": 737.54,
+      "width": 76.441,
+      "height": 29.64,
+      "english": "Admissions and Records Department"
+    },
+    {
+      "id": "pdf-37",
+      "label": "Escuela de Administración de Empresas",
+      "x": 484.54,
+      "y": 735.88,
+      "width": 71.19,
+      "height": 39.24,
+      "english": "School of Business Administration"
+    },
+    {
+      "id": "pdf-38",
+      "label": "Escuela de Arquitectura y Urbanismo",
+      "x": 606.07,
+      "y": 735.88,
+      "width": 58.576,
+      "height": 39.24,
+      "english": "School of Architecture and Urbanism"
+    },
+    {
+      "id": "pdf-39",
+      "label": "Escuela de Administración de Tecnologías de Información",
+      "x": 721.22,
+      "y": 728.71,
+      "width": 71.19,
+      "height": 48.84,
+      "english": "School of Information Technology Administration"
+    },
+    {
+      "id": "pdf-40",
+      "label": "Dirección de Investigación",
+      "x": 905.71,
+      "y": 738.31,
+      "width": 54.733,
+      "height": 29.64,
+      "english": "Research Directorate"
+    },
+    {
+      "id": "pdf-41",
+      "label": "Departamento de Gestión del Talento Humano",
+      "x": 154.32,
+      "y": 783.11,
+      "width": 75.363,
+      "height": 39.24,
+      "english": "Human Talent Management Department"
+    },
+    {
+      "id": "pdf-42",
+      "label": "Departamento de Orientación y Psicología",
+      "x": 338.3,
+      "y": 783.11,
+      "width": 69.751,
+      "height": 39.24,
+      "english": "Guidance and Psychology Department"
+    },
+    {
+      "id": "pdf-43",
+      "label": "Escuela de Agronomía",
+      "x": 496.18,
+      "y": 790.29,
+      "width": 47.874,
+      "height": 29.64,
+      "english": "School of Agronomy"
+    },
+    {
+      "id": "pdf-44",
+      "label": "Escuela de Biología",
+      "x": 598.39,
+      "y": 795.09,
+      "width": 73.908,
+      "height": 20.04,
+      "english": "School of Biology"
+    },
+    {
+      "id": "pdf-45",
+      "label": "Escuela de Ingeniería en Computadores",
+      "x": 726.74,
+      "y": 785.49,
+      "width": 60.119,
+      "height": 39.24,
+      "english": "School of Computer Engineering"
+    },
+    {
+      "id": "pdf-46",
+      "label": "Dirección de Extensión",
+      "x": 906.79,
+      "y": 790.29,
+      "width": 52.61,
+      "height": 29.64,
+      "english": "Outreach Directorate"
+    },
+    {
+      "id": "pdf-47",
+      "label": "Departamento de Aprovisionamiento",
+      "x": 155.11,
+      "y": 837.52,
+      "width": 73.812,
+      "height": 29.64,
+      "english": "Procurement Department"
+    },
+    {
+      "id": "pdf-48",
+      "label": "Departamento de Becas y Gestión Social",
+      "x": 338.3,
+      "y": 832.72,
+      "width": 69.751,
+      "height": 39.24,
+      "english": "Scholarships and Social Management Department"
+    },
+    {
+      "id": "pdf-49",
+      "label": "Escuela de Ciencias de Lenguaje",
+      "x": 495.89,
+      "y": 835.1,
+      "width": 48.502,
+      "height": 39.24,
+      "english": "School of Language Sciences"
+    },
+    {
+      "id": "pdf-50",
+      "label": "Escuela de Ciencias Sociales",
+      "x": 612.24,
+      "y": 835.1,
+      "width": 46.258,
+      "height": 39.24,
+      "english": "School of Social Sciences"
+    },
+    {
+      "id": "pdf-51",
+      "label": "Escuela de Ingeniería Mecatrónica",
+      "x": 730.32,
+      "y": 837.47,
+      "width": 53.036,
+      "height": 39.24,
+      "english": "School of Mechatronics Engineering"
+    },
+    {
+      "id": "pdf-52",
+      "label": "Dirección de Cooperación y Asuntos Internacionales",
+      "x": 901.99,
+      "y": 833.68,
+      "width": 62.162,
+      "height": 48.84,
+      "english": "International Cooperation and Affairs Directorate"
+    },
+    {
+      "id": "pdf-53",
+      "label": "Departamento Administrativo del Mantenimiento",
+      "x": 156.17,
+      "y": 882.33,
+      "width": 71.657,
+      "height": 39.24,
+      "english": "Maintenance Administration Department"
+    },
+    {
+      "id": "pdf-54",
+      "label": "Departamento de Servicios Bibliotecarios",
+      "x": 338.3,
+      "y": 882.33,
+      "width": 69.751,
+      "height": 39.24,
+      "english": "Library Services Department"
+    },
+    {
+      "id": "pdf-55",
+      "label": "Escuela de Educación Técnica",
+      "x": 485.42,
+      "y": 889.51,
+      "width": 71.52,
+      "height": 29.64,
+      "english": "School of Technical Education"
+    },
+    {
+      "id": "pdf-56",
+      "label": "Escuela de Ciencias Naturales y Exactas",
+      "x": 597.91,
+      "y": 889.51,
+      "width": 74.913,
+      "height": 29.64,
+      "english": "School of Natural and Exact Sciences"
+    },
+    {
+      "id": "pdf-57",
+      "label": "Departamento de Servicios Generales",
+      "x": 154.49,
+      "y": 936.74,
+      "width": 75.009,
+      "height": 29.66,
+      "english": "General Services Department"
+    },
+    {
+      "id": "pdf-58",
+      "label": "Departamento Clínica de Atención Integral en Salud",
+      "x": 336.1,
+      "y": 931.94,
+      "width": 74.149,
+      "height": 39.26,
+      "english": "Comprehensive Health Care Clinic Department"
+    },
+    {
+      "id": "pdf-59",
+      "label": "Escuela de Electromecánica",
+      "x": 488.35,
+      "y": 939.14,
+      "width": 65.627,
+      "height": 29.64,
+      "english": "School of Electromechanical Engineering"
+    },
+    {
+      "id": "pdf-60",
+      "label": "Departamento de Cultura y Deporte",
+      "x": 337.39,
+      "y": 988.75,
+      "width": 71.576,
+      "height": 29.64,
+      "english": "Culture and Sports Department"
+    },
+    {
+      "id": "pdf-61",
+      "label": "Escuela de Física",
+      "x": 488.3,
+      "y": 993.55,
+      "width": 65.755,
+      "height": 20.04,
+      "english": "School of Physics"
+    },
+    {
+      "id": "pdf-62",
+      "label": "Unidad de Gestión Ambiental y Seguridad Laboral",
+      "x": 208.61,
+      "y": 983.95,
+      "width": 72.356,
+      "height": 39.24,
+      "english": "Environmental Management and Occupational Safety Unit"
+    },
+    {
+      "id": "pdf-63",
+      "label": "TEC Digital",
+      "x": 765.6,
+      "y": 907.46,
+      "width": 55.177,
+      "height": 21.96,
+      "english": "TEC Digital"
+    },
+    {
+      "id": "pdf-64",
+      "label": "Escuela de Diseño Industrial",
+      "x": 612.24,
+      "y": 934.34,
+      "width": 46.258,
+      "height": 39.24,
+      "english": "School of Industrial Design"
+    },
+    {
+      "id": "pdf-65",
+      "label": "Escuela de Ciencia e Ingeniería de los Materiales",
+      "x": 598.78,
+      "y": 1037.25,
+      "width": 73.176,
+      "height": 39.24,
+      "english": "School of Materials Science and Engineering"
+    },
+    {
+      "id": "pdf-66",
+      "label": "Escuela de Idiomas y Ciencias Sociales",
+      "x": 484.32,
+      "y": 1091.66,
+      "width": 73.691,
+      "height": 29.64,
+      "english": "School of Languages and Social Sciences"
+    },
+    {
+      "id": "pdf-67",
+      "label": "Escuela de Ingeniería en Computación",
+      "x": 607.66,
+      "y": 1086.86,
+      "width": 55.44,
+      "height": 39.24,
+      "english": "School of Computer Science Engineering"
+    },
+    {
+      "id": "pdf-68",
+      "label": "Escuela de Ingeniería en Seguridad Laboral e Higiene Ambiental",
+      "x": 597.29,
+      "y": 1181.27,
+      "width": 76.135,
+      "height": 48.84,
+      "english": "School of Occupational Safety and Environmental Hygiene Engineering"
+    },
+    {
+      "id": "pdf-69",
+      "label": "Escuela de Matemática",
+      "x": 495.53,
+      "y": 1240.48,
+      "width": 51.251,
+      "height": 29.64,
+      "english": "School of Mathematics"
+    },
+    {
+      "id": "pdf-70",
+      "label": "Escuela de Producción Industrial",
+      "x": 611.09,
+      "y": 1235.68,
+      "width": 48.598,
+      "height": 39.24,
+      "english": "School of Industrial Production"
+    },
+    {
+      "id": "pdf-71",
+      "label": "Doctorado en Ciencias Naturales para el Desarrollo DOCINADE",
+      "x": 897.98,
+      "y": 1007.73,
+      "width": 71.753,
+      "height": 48.86,
+      "english": "Doctorate in Natural Sciences for Development (DOCINADE)"
+    },
+    {
+      "id": "pdf-72",
+      "label": "Área Académica de Gerencia de Proyectos",
+      "x": 895.87,
+      "y": 1064.27,
+      "width": 74.559,
+      "height": 39.24,
+      "english": "Academic Area of Project Management"
+    },
+    {
+      "id": "pdf-73",
+      "label": "Área Académica de Agroforestal",
+      "x": 895.87,
+      "y": 1120.82,
+      "width": 74.559,
+      "height": 29.64,
+      "english": "Agroforestry Academic Area"
+    },
+    {
+      "id": "pdf-74",
+      "label": "Área Académica de Analítica de Negocio",
+      "x": 896.9,
+      "y": 1167.76,
+      "width": 74.559,
+      "height": 39.24,
+      "english": "Academic Area of Business Analytics"
+    },
+    {
+      "id": "pdf-75",
+      "label": "Editorial Técnologica",
+      "x": 908.88,
+      "y": 1233.59,
+      "width": 50.52,
+      "height": 29.64,
+      "english": "TEC Press"
+    },
+    {
+      "id": "pdf-76",
+      "label": "Dirección del Campus",
+      "x": 233.47,
+      "y": 1450.96,
+      "width": 54.395,
+      "height": 29.64,
+      "english": "Campus Directorate",
+      "campus": "San Carlos"
+    },
+    {
+      "id": "pdf-77",
+      "label": "Dirección del Campus",
+      "x": 479.69,
+      "y": 1450.96,
+      "width": 54.395,
+      "height": 29.64,
+      "english": "Campus Directorate",
+      "campus": "San José"
+    },
+    {
+      "id": "pdf-78",
+      "label": "Consejo Asesor de Campus",
+      "x": 150.05,
+      "y": 1507.67,
+      "width": 61.591,
+      "height": 29.64,
+      "english": "Campus Advisory Council",
+      "campus": "San Carlos"
+    },
+    {
+      "id": "pdf-79",
+      "label": "Consejo Editorial",
+      "x": 1020.89,
+      "y": 1233.59,
+      "width": 39.159,
+      "height": 29.64,
+      "english": "Editorial Council"
+    },
+    {
+      "id": "pdf-80",
+      "label": "Centro de Vinculación",
+      "x": 909.41,
+      "y": 1286.2,
+      "width": 49.45,
+      "height": 29.64,
+      "english": "Engagement Center"
+    },
+    {
+      "id": "pdf-81",
+      "label": "Escuela Química",
+      "x": 602.9,
+      "y": 1294.89,
+      "width": 64.919,
+      "height": 20.04,
+      "english": "School of Chemistry"
+    },
+    {
+      "id": "pdf-82",
+      "label": "Campus Tecnológico Local San José",
+      "x": 473.52,
+      "y": 1360.63,
+      "width": 60.655,
+      "height": 57.96,
+      "english": "San José Local Technological Campus"
+    },
+    {
+      "id": "pdf-83",
+      "label": "Consejo de Postgrados",
+      "x": 1016.28,
+      "y": 903.5,
+      "width": 48.116,
+      "height": 29.64,
+      "english": "Graduate Studies Council"
+    },
+    {
+      "id": "pdf-84",
+      "label": "Área Académica Doctorado en Ingeniería",
+      "x": 901.58,
+      "y": 958.89,
+      "width": 64.549,
+      "height": 39.24,
+      "english": "Academic Area: Doctorate in Engineering"
+    },
+    {
+      "id": "pdf-85",
+      "label": "Escuela de Ingeniería en Electrónica",
+      "x": 608.16,
+      "y": 1136.47,
+      "width": 54.483,
+      "height": 39.24,
+      "english": "School of Electronic Engineering"
+    },
+    {
+      "id": "pdf-86",
+      "label": "Escuela de Ingeniería Forestal",
+      "x": 484.99,
+      "y": 1190.87,
+      "width": 72.388,
+      "height": 29.64,
+      "english": "School of Forestry Engineering"
+    },
+    {
+      "id": "pdf-87",
+      "label": "Campus Tecnológico Local San Carlos",
+      "x": 227.28,
+      "y": 1360.63,
+      "width": 60.655,
+      "height": 57.96,
+      "english": "San Carlos Local Technological Campus"
+    },
+    {
+      "id": "pdf-88",
+      "label": "Dirección de Postgrados",
+      "x": 907.75,
+      "y": 903.5,
+      "width": 52.61,
+      "height": 29.64,
+      "english": "Graduate Studies Directorate"
+    },
+    {
+      "id": "pdf-89",
+      "label": "Escuela de Ingeniería Agrícola",
+      "x": 599.11,
+      "y": 988.75,
+      "width": 72.581,
+      "height": 29.64,
+      "english": "School of Agricultural Engineering"
+    },
+    {
+      "id": "pdf-90",
+      "label": "Escuela de Ingeniería en Agronegocios",
+      "x": 493.06,
+      "y": 1037.25,
+      "width": 56.284,
+      "height": 39.24,
+      "english": "School of Agribusiness Engineering"
+    },
+    {
+      "id": "pdf-91",
+      "label": "Escuela de Ingeniería en Construcción",
+      "x": 493.92,
+      "y": 1136.47,
+      "width": 54.533,
+      "height": 39.24,
+      "english": "School of Construction Engineering"
+    },
+    {
+      "id": "pdf-92",
+      "label": "Unidad Especializada de Investigación contra el Acoso Laboral",
+      "x": 996.74,
+      "y": 494.59,
+      "width": 73.584,
+      "height": 46.56,
+      "english": "Specialized Workplace Harassment Investigation Unit"
+    },
+    {
+      "id": "pdf-93",
+      "label": "Centro Académico de Limón",
+      "x": 668.52,
+      "y": 1366.63,
+      "width": 56.82,
+      "height": 45.96,
+      "english": "Limón Academic Center"
+    },
+    {
+      "id": "pdf-94",
+      "label": "Centro Académico de Alajuela",
+      "x": 886.37,
+      "y": 1366.63,
+      "width": 57.059,
+      "height": 45.96,
+      "english": "Alajuela Academic Center"
+    },
+    {
+      "id": "pdf-95",
+      "label": "Consejo Asesor de Campus",
+      "x": 396.29,
+      "y": 1507.67,
+      "width": 61.591,
+      "height": 29.64,
+      "english": "Campus Advisory Council",
+      "campus": "San José"
+    },
+    {
+      "id": "pdf-97",
+      "label": "Departamento Administrativo",
+      "x": 179.28,
+      "y": 1592.706,
+      "width": 59.886,
+      "height": 29.64,
+      "english": "Administrative Department"
+    },
+    {
+      "id": "pdf-98",
+      "label": "DEVESA",
+      "x": 296.74,
+      "y": 1597.506,
+      "width": 37.64,
+      "height": 20.04,
+      "english": "DEVESA"
+    },
+    {
+      "id": "pdf-99",
+      "label": "Unidad de Gestión Administrativa",
+      "x": 470.74,
+      "y": 1592.706,
+      "width": 72.356,
+      "height": 29.64,
+      "english": "Administrative Management Unit"
+    }
+  ]
+}
