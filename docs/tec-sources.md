@@ -1,16 +1,12 @@
-# TEC institutional structure sources
+# ITCR institutional structure
 
-The website displays the **complete December 2025 chart**, not a reconstructed or reduced tree. `public/diagrams/tec-2025.pdf` is an unchanged copy of the supplied official PDF. `public/diagrams/tec-2025.svg` is a vector conversion of its full page, including all branches, the relationship legend, campus sections, and original credits. The chart retains its official Spanish labels; the surrounding interface and search aliases are bilingual.
+The institutional page uses native node diagrams rendered by the same `FlowGroup` component as the student movement. It does not display a PDF or an image of the source. All labels and relationships are transcribed from the December 2025 chart; this is a dated structure, not a claim of December 2026 currency.
 
-`data/tec-chart.json` indexes all 91 organization labels extracted with Poppler `pdftotext -bbox-layout`. The document heading, legend explanations, date, and credits remain in the image but are excluded from unit search. Each index entry stores its original page coordinates so search can highlight the actual label without inventing a reporting relationship. Repeated campus roles include their location in search results.
+`data/tec.json` contains 89 distinct bodies and seven diagram views: government, rectorate, administration, student life, academic affairs, research/outreach, and campuses/centers. All 26 schools, five postgraduate areas, offices, councils, campus units and academic centers shown in the source are represented. Coordination, advisory and functional independence relationships are labeled separately from reporting links.
 
-To replace the source, copy the new PDF, convert the whole page with `pdftocairo -svg`, and regenerate the label coordinates from that same PDF. The image and index must describe the same document. `pnpm test` checks region bounds, bilingual search aliases, and the presence of the complete PDF/SVG assets.
+`data/tec-chart.json` is the source-label inventory extracted from the PDF. Every one of its 91 labels maps to a node through `sourceLabels`; the San Carlos and San José director roles each appear twice in the source and once in the data. Tests check complete coverage, valid graph references, and connector routes that avoid other nodes. The original source PDF remains an external reference, with no PDF/SVG copy shipped in the website.
 
-## Supplemental research data
-
-The summary in `data/tec.json` is based on the TEC's institutional organization chart, which states that it was updated in **December 2025**. It is a dated snapshot, not a claim that every unit or reporting relationship has been reverified as of December 2026. The chart is the source for the unit names and their displayed organization. This data includes the principal governance bodies, vice rectorates, selected key offices and units, all 26 legible schools under Docencia, all five legible postgraduate academic areas, and campus/academic-center organization shown in the chart.
-
-The chart distinguishes appointment, external advisory, coordination, functional independence, unit-level dependence, advisory roles, and technical/administrative deconcentration. The node tree captures the clear principal affiliations needed for a readable summary; `relation` records explicit non-hierarchical relationships where useful. Campus and academic-center labels are separate from director roles because the diagram shows them as locations connected through coordination; campus advisory councils are labeled as advisory relationships rather than reporting units. Selected units shown under campus directors are included. Omitted graphical details and small units are not inferred.
+The interface and node names support Spanish and English. Official names such as TEC Digital remain unchanged; site branding uses ITCR.
 
 ## Official sources
 
@@ -19,7 +15,3 @@ The chart distinguishes appointment, external advisory, coordination, functional
 - [Funciones del Director del Centro Académico y del Consejo de Centro](https://www.tec.ac.cr/funciones-director-centro-academico-funciones-consejo-centro). Official context for academic-center directors and councils.
 
 Sources checked on 2026-12-06. Translation of Spanish titles into English is descriptive; use the Spanish title as the institution's official name.
-
-## Data integrity check
-
-The JSON contains **88 nodes**: 26 schools and five postgraduate academic areas. Every node ID is unique, every non-null parent reference points to an existing ID, each node has at least one resolvable `sourceIds` entry, and all parent chains terminate without cycles. The four principal branches under Rectoría are the vice rectorates for Administration, Student Life and Academic Services, Academic Affairs (Docencia), and Research and Outreach (Investigación y Extensión). Campus and academic-center directors also appear under Rectoría, coordinating with the separate campus/location entries. This structure and its descendants reflect the diagram's displayed main branches, not a complete inventory of TEC dependencies.

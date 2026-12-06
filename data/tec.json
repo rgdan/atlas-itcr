@@ -1,105 +1,1413 @@
 {
   "meta": {
-    "title": { "es": "Estructura institucional del TEC", "en": "TEC institutional structure" },
+    "title": {
+      "es": "Organización del ITCR",
+      "en": "ITCR organization"
+    },
     "scope": {
-      "es": "Versión resumida del organigrama institucional. Incluye gobierno central, rectoría, vicerrectorías, las escuelas legibles de Docencia y las áreas académicas de posgrado que se leen claramente en la fuente; no reproduce todas las dependencias ni todas las relaciones gráficas. Las relaciones de coordinación, asesoría e independencia se etiquetan aparte.",
-      "en": "Condensed version of the institutional organization chart. It includes central governance, the rector's office, vice rectorates, the legible schools under Academic Affairs, and the postgraduate academic areas clearly legible in the source; it does not reproduce every unit or every graphical relationship. Coordination, advisory, and independence relationships are labeled separately."
+      "es": "Órganos y dependencias del organigrama de diciembre de 2025. Las direcciones repetidas en la fuente se representan una sola vez; se distinguen las relaciones de dependencia, coordinación, asesoría e independencia funcional.",
+      "en": "Bodies and units from the December 2025 organization chart. Directorate roles repeated in the source are represented once; reporting, coordination, advisory and functional independence relationships are distinguished."
     },
     "informationDate": "2025-12",
     "sources": [
-      { "id": "chart-2025", "title": "Organigrama institucional del TEC (actualizado a diciembre de 2025)", "url": "https://www.tec.ac.cr/sites/default/files/media/doc/organigrama-tec-2025.pdf" },
-      { "id": "statute", "title": "Estatuto Orgánico del Instituto Tecnológico de Costa Rica", "url": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica" },
-      { "id": "centers", "title": "Funciones del Director del Centro Académico y del Consejo de Centro", "url": "https://www.tec.ac.cr/funciones-director-centro-academico-funciones-consejo-centro" }
+      {
+        "id": "chart-2025",
+        "title": "Organigrama institucional del TEC (actualizado a diciembre de 2025)",
+        "url": "https://www.tec.ac.cr/sites/default/files/media/doc/organigrama-tec-2025.pdf"
+      },
+      {
+        "id": "statute",
+        "title": "Estatuto Orgánico del Instituto Tecnológico de Costa Rica",
+        "url": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica"
+      },
+      {
+        "id": "centers",
+        "title": "Funciones del Director del Centro Académico y del Consejo de Centro",
+        "url": "https://www.tec.ac.cr/funciones-director-centro-academico-funciones-consejo-centro"
+      }
     ]
   },
   "nodes": [
-    { "id": "asamblea-institucional", "parentId": null, "kind": "governance", "name": { "es": "Asamblea Institucional", "en": "Institutional Assembly" }, "sourceIds": ["chart-2025", "statute"] },
-    { "id": "consejo-institucional", "parentId": "asamblea-institucional", "kind": "governance", "name": { "es": "Consejo Institucional", "en": "Institutional Council" }, "sourceIds": ["chart-2025", "statute"] },
-    { "id": "secretaria-consejo", "parentId": "consejo-institucional", "kind": "office", "name": { "es": "Secretaría del Consejo Institucional", "en": "Institutional Council Secretariat" }, "sourceIds": ["chart-2025"] },
-    { "id": "tribunal-institucional-electoral", "parentId": "consejo-institucional", "kind": "governance", "name": { "es": "Tribunal Institucional Electoral", "en": "Institutional Electoral Tribunal" }, "relation": { "es": "Independencia funcional", "en": "Functional independence" }, "sourceIds": ["chart-2025"] },
-    { "id": "auditoria-interna", "parentId": "consejo-institucional", "kind": "office", "name": { "es": "Auditoría Interna", "en": "Internal Audit" }, "relation": { "es": "Independencia funcional", "en": "Functional independence" }, "sourceIds": ["chart-2025"] },
-    { "id": "rectoria", "parentId": "consejo-institucional", "kind": "executive", "name": { "es": "Rectoría", "en": "Rector's Office" }, "sourceIds": ["chart-2025", "statute"] },
-    { "id": "consejo-rectoria", "parentId": "rectoria", "kind": "governance", "name": { "es": "Consejo de Rectoría", "en": "Rector's Council" }, "relation": { "es": "Asesoría y coordinación", "en": "Advisory and coordination" }, "sourceIds": ["chart-2025", "statute"] },
-    { "id": "planificacion-institucional", "parentId": "rectoria", "kind": "office", "name": { "es": "Oficina de Planificación Institucional", "en": "Office of Institutional Planning" }, "sourceIds": ["chart-2025"] },
-    { "id": "tic", "parentId": "rectoria", "kind": "department", "name": { "es": "Departamento de Administración de Tecnologías de Información y Comunicaciones", "en": "Information and Communications Technology Administration Department" }, "sourceIds": ["chart-2025"] },
-    { "id": "comunicacion-mercadeo", "parentId": "rectoria", "kind": "office", "name": { "es": "Oficina de Comunicación y Mercadeo", "en": "Office of Communications and Marketing" }, "sourceIds": ["chart-2025"] },
-    { "id": "ingenieria", "parentId": "rectoria", "kind": "office", "name": { "es": "Oficina de Ingeniería", "en": "Office of Engineering" }, "sourceIds": ["chart-2025"] },
-    { "id": "asesoria-legal", "parentId": "rectoria", "kind": "office", "name": { "es": "Oficina de Asesoría Legal", "en": "Legal Counsel's Office" }, "sourceIds": ["chart-2025"] },
-    { "id": "equidad-genero", "parentId": "rectoria", "kind": "office", "name": { "es": "Oficina de Equidad de Género", "en": "Gender Equity Office" }, "sourceIds": ["chart-2025"] },
-    { "id": "acoso-laboral", "parentId": "rectoria", "kind": "office", "name": { "es": "Unidad Especializada de Investigación contra el Acoso Laboral", "en": "Specialized Workplace Harassment Investigation Unit" }, "sourceIds": ["chart-2025"] },
-    { "id": "vicerrectoria-administracion", "parentId": "rectoria", "kind": "vice-rectorate", "name": { "es": "Vicerrectoría de Administración", "en": "Vice Rectorate for Administration" }, "sourceIds": ["chart-2025", "statute"] },
-    { "id": "consejo-vra", "parentId": "vicerrectoria-administracion", "kind": "governance", "name": { "es": "Consejo de Vicerrectoría de Administración", "en": "Administration Vice Rectorate Council" }, "sourceIds": ["chart-2025"] },
-    { "id": "financiero-contable", "parentId": "vicerrectoria-administracion", "kind": "department", "name": { "es": "Departamento Financiero Contable", "en": "Financial and Accounting Department" }, "sourceIds": ["chart-2025"] },
-    { "id": "talento-humano", "parentId": "vicerrectoria-administracion", "kind": "department", "name": { "es": "Departamento de Gestión del Talento Humano", "en": "Human Talent Management Department" }, "sourceIds": ["chart-2025"] },
-    { "id": "aprovisionamiento", "parentId": "vicerrectoria-administracion", "kind": "department", "name": { "es": "Departamento de Aprovisionamiento", "en": "Procurement Department" }, "sourceIds": ["chart-2025"] },
-    { "id": "mantenimiento", "parentId": "vicerrectoria-administracion", "kind": "department", "name": { "es": "Departamento Administrativo del Mantenimiento", "en": "Maintenance Administration Department" }, "sourceIds": ["chart-2025"] },
-    { "id": "servicios-generales", "parentId": "vicerrectoria-administracion", "kind": "department", "name": { "es": "Departamento de Servicios Generales", "en": "General Services Department" }, "sourceIds": ["chart-2025"] },
-    { "id": "gestion-ambiental", "parentId": "vicerrectoria-administracion", "kind": "unit", "name": { "es": "Unidad de Gestión Ambiental y Seguridad Laboral", "en": "Environmental Management and Occupational Safety Unit" }, "sourceIds": ["chart-2025"] },
-    { "id": "vicerrectoria-vida-estudiantil", "parentId": "rectoria", "kind": "vice-rectorate", "name": { "es": "Vicerrectoría de Vida Estudiantil y Servicios Académicos", "en": "Vice Rectorate for Student Life and Academic Services" }, "sourceIds": ["chart-2025", "statute"] },
-    { "id": "consejo-viesa", "parentId": "vicerrectoria-vida-estudiantil", "kind": "governance", "name": { "es": "Consejo de Vicerrectoría de Vida Estudiantil y Servicios Académicos", "en": "Student Life and Academic Services Vice Rectorate Council" }, "sourceIds": ["chart-2025"] },
-    { "id": "admision-registro", "parentId": "vicerrectoria-vida-estudiantil", "kind": "department", "name": { "es": "Departamento de Admisión y Registro", "en": "Admissions and Records Department" }, "sourceIds": ["chart-2025"] },
-    { "id": "orientacion-psicologia", "parentId": "vicerrectoria-vida-estudiantil", "kind": "department", "name": { "es": "Departamento de Orientación y Psicología", "en": "Guidance and Psychology Department" }, "sourceIds": ["chart-2025"] },
-    { "id": "becas-gestion-social", "parentId": "vicerrectoria-vida-estudiantil", "kind": "department", "name": { "es": "Departamento de Becas y Gestión Social", "en": "Scholarships and Social Management Department" }, "sourceIds": ["chart-2025"] },
-    { "id": "servicios-bibliotecarios", "parentId": "vicerrectoria-vida-estudiantil", "kind": "department", "name": { "es": "Departamento de Servicios Bibliotecarios", "en": "Library Services Department" }, "sourceIds": ["chart-2025"] },
-    { "id": "clinica-salud", "parentId": "vicerrectoria-vida-estudiantil", "kind": "department", "name": { "es": "Departamento Clínica de Atención Integral en Salud", "en": "Comprehensive Health Care Clinic Department" }, "sourceIds": ["chart-2025"] },
-    { "id": "cultura-deporte", "parentId": "vicerrectoria-vida-estudiantil", "kind": "department", "name": { "es": "Departamento de Cultura y Deporte", "en": "Culture and Sports Department" }, "sourceIds": ["chart-2025"] },
-    { "id": "vicerrectoria-docencia", "parentId": "rectoria", "kind": "vice-rectorate", "name": { "es": "Vicerrectoría de Docencia", "en": "Vice Rectorate for Academic Affairs" }, "sourceIds": ["chart-2025", "statute"] },
-    { "id": "consejo-docencia", "parentId": "vicerrectoria-docencia", "kind": "governance", "name": { "es": "Consejo de Vicerrectoría de Docencia", "en": "Academic Affairs Vice Rectorate Council" }, "sourceIds": ["chart-2025"] },
-    { "id": "desarrollo-academico", "parentId": "vicerrectoria-docencia", "kind": "center", "name": { "es": "Centro de Desarrollo Académico", "en": "Center for Academic Development" }, "sourceIds": ["chart-2025"] },
-    { "id": "escuela-administracion-empresas", "parentId": "vicerrectoria-docencia", "kind": "school", "name": { "es": "Escuela de Administración de Empresas", "en": "School of Business Administration" }, "sourceIds": ["chart-2025"] },
-    { "id": "escuela-arquitectura-urbanismo", "parentId": "vicerrectoria-docencia", "kind": "school", "name": { "es": "Escuela de Arquitectura y Urbanismo", "en": "School of Architecture and Urbanism" }, "sourceIds": ["chart-2025"] },
-    { "id": "escuela-ati", "parentId": "vicerrectoria-docencia", "kind": "school", "name": { "es": "Escuela de Administración de Tecnologías de Información", "en": "School of Information Technology Administration" }, "sourceIds": ["chart-2025"] },
-    { "id": "escuela-agronomia", "parentId": "vicerrectoria-docencia", "kind": "school", "name": { "es": "Escuela de Agronomía", "en": "School of Agronomy" }, "sourceIds": ["chart-2025"] },
-    { "id": "escuela-biologia", "parentId": "vicerrectoria-docencia", "kind": "school", "name": { "es": "Escuela de Biología", "en": "School of Biology" }, "sourceIds": ["chart-2025"] },
-    { "id": "escuela-computadores", "parentId": "vicerrectoria-docencia", "kind": "school", "name": { "es": "Escuela de Ingeniería en Computadores", "en": "School of Computer Engineering" }, "sourceIds": ["chart-2025"] },
-    { "id": "escuela-ciencias-lenguaje", "parentId": "vicerrectoria-docencia", "kind": "school", "name": { "es": "Escuela de Ciencias de Lenguaje", "en": "School of Language Sciences" }, "sourceIds": ["chart-2025"] },
-    { "id": "escuela-ciencias-sociales", "parentId": "vicerrectoria-docencia", "kind": "school", "name": { "es": "Escuela de Ciencias Sociales", "en": "School of Social Sciences" }, "sourceIds": ["chart-2025"] },
-    { "id": "escuela-mecatronica", "parentId": "vicerrectoria-docencia", "kind": "school", "name": { "es": "Escuela de Ingeniería Mecatrónica", "en": "School of Mechatronics Engineering" }, "sourceIds": ["chart-2025"] },
-    { "id": "escuela-educacion-tecnica", "parentId": "vicerrectoria-docencia", "kind": "school", "name": { "es": "Escuela de Educación Técnica", "en": "School of Technical Education" }, "sourceIds": ["chart-2025"] },
-    { "id": "escuela-ciencias-naturales-exactas", "parentId": "vicerrectoria-docencia", "kind": "school", "name": { "es": "Escuela de Ciencias Naturales y Exactas", "en": "School of Natural and Exact Sciences" }, "sourceIds": ["chart-2025"] },
-    { "id": "escuela-electromecanica", "parentId": "vicerrectoria-docencia", "kind": "school", "name": { "es": "Escuela de Ingeniería Electromecánica", "en": "School of Electromechanical Engineering" }, "sourceIds": ["chart-2025"] },
-    { "id": "escuela-diseno-industrial", "parentId": "vicerrectoria-docencia", "kind": "school", "name": { "es": "Escuela de Diseño Industrial", "en": "School of Industrial Design" }, "sourceIds": ["chart-2025"] },
-    { "id": "escuela-fisica", "parentId": "vicerrectoria-docencia", "kind": "school", "name": { "es": "Escuela de Física", "en": "School of Physics" }, "sourceIds": ["chart-2025"] },
-    { "id": "escuela-ingenieria-agricola", "parentId": "vicerrectoria-docencia", "kind": "school", "name": { "es": "Escuela de Ingeniería Agrícola", "en": "School of Agricultural Engineering" }, "sourceIds": ["chart-2025"] },
-    { "id": "escuela-agronegocios", "parentId": "vicerrectoria-docencia", "kind": "school", "name": { "es": "Escuela de Ingeniería en Agronegocios", "en": "School of Agribusiness Engineering" }, "sourceIds": ["chart-2025"] },
-    { "id": "escuela-ciencia-materiales", "parentId": "vicerrectoria-docencia", "kind": "school", "name": { "es": "Escuela de Ciencia e Ingeniería de los Materiales", "en": "School of Materials Science and Engineering" }, "sourceIds": ["chart-2025"] },
-    { "id": "escuela-idiomas-ciencias-sociales", "parentId": "vicerrectoria-docencia", "kind": "school", "name": { "es": "Escuela de Idiomas y Ciencias Sociales", "en": "School of Languages and Social Sciences" }, "sourceIds": ["chart-2025"] },
-    { "id": "escuela-computacion", "parentId": "vicerrectoria-docencia", "kind": "school", "name": { "es": "Escuela de Ingeniería en Computación", "en": "School of Computer Science Engineering" }, "sourceIds": ["chart-2025"] },
-    { "id": "escuela-construccion", "parentId": "vicerrectoria-docencia", "kind": "school", "name": { "es": "Escuela de Ingeniería en Construcción", "en": "School of Construction Engineering" }, "sourceIds": ["chart-2025"] },
-    { "id": "escuela-electronica", "parentId": "vicerrectoria-docencia", "kind": "school", "name": { "es": "Escuela de Ingeniería en Electrónica", "en": "School of Electronic Engineering" }, "sourceIds": ["chart-2025"] },
-    { "id": "escuela-forestal", "parentId": "vicerrectoria-docencia", "kind": "school", "name": { "es": "Escuela de Ingeniería Forestal", "en": "School of Forestry Engineering" }, "sourceIds": ["chart-2025"] },
-    { "id": "escuela-seguridad-laboral", "parentId": "vicerrectoria-docencia", "kind": "school", "name": { "es": "Escuela de Ingeniería en Seguridad Laboral e Higiene Ambiental", "en": "School of Occupational Safety and Environmental Hygiene Engineering" }, "sourceIds": ["chart-2025"] },
-    { "id": "escuela-produccion-industrial", "parentId": "vicerrectoria-docencia", "kind": "school", "name": { "es": "Escuela de Producción Industrial", "en": "School of Industrial Production" }, "sourceIds": ["chart-2025"] },
-    { "id": "escuela-matematica", "parentId": "vicerrectoria-docencia", "kind": "school", "name": { "es": "Escuela de Matemática", "en": "School of Mathematics" }, "sourceIds": ["chart-2025"] },
-    { "id": "escuela-quimica", "parentId": "vicerrectoria-docencia", "kind": "school", "name": { "es": "Escuela Química", "en": "School of Chemistry" }, "sourceIds": ["chart-2025"] },
-    { "id": "vicerrectoria-investigacion-extension", "parentId": "rectoria", "kind": "vice-rectorate", "name": { "es": "Vicerrectoría de Investigación y Extensión", "en": "Vice Rectorate for Research and Outreach" }, "sourceIds": ["chart-2025", "statute"] },
-    { "id": "consejo-vie", "parentId": "vicerrectoria-investigacion-extension", "kind": "governance", "name": { "es": "Consejo de Vicerrectoría de Investigación y Extensión", "en": "Research and Outreach Vice Rectorate Council" }, "sourceIds": ["chart-2025"] },
-    { "id": "direccion-investigacion", "parentId": "vicerrectoria-investigacion-extension", "kind": "direction", "name": { "es": "Dirección de Investigación", "en": "Research Directorate" }, "sourceIds": ["chart-2025"] },
-    { "id": "direccion-extension", "parentId": "vicerrectoria-investigacion-extension", "kind": "direction", "name": { "es": "Dirección de Extensión", "en": "Outreach Directorate" }, "sourceIds": ["chart-2025"] },
-    { "id": "direccion-cooperacion", "parentId": "vicerrectoria-investigacion-extension", "kind": "direction", "name": { "es": "Dirección de Cooperación y Asuntos Internacionales", "en": "International Cooperation and Affairs Directorate" }, "sourceIds": ["chart-2025"] },
-    { "id": "tec-digital", "parentId": "vicerrectoria-docencia", "kind": "unit", "name": { "es": "TEC Digital", "en": "TEC Digital" }, "sourceIds": ["chart-2025"] },
-    { "id": "direccion-postgrados", "parentId": "vicerrectoria-investigacion-extension", "kind": "direction", "name": { "es": "Dirección de Postgrados", "en": "Graduate Studies Directorate" }, "sourceIds": ["chart-2025"] },
-    { "id": "postgrados", "parentId": null, "kind": "council", "name": { "es": "Consejo de Postgrados", "en": "Graduate Studies Council" }, "relation": { "es": "Coordinación con la Dirección de Postgrados", "en": "Coordinates with the Graduate Studies Directorate" }, "sourceIds": ["chart-2025"] },
-    { "id": "area-doctorado-ingenieria", "parentId": "direccion-postgrados", "kind": "academic-area", "name": { "es": "Área Académica Doctorado en Ingeniería", "en": "Academic Area: Doctorate in Engineering" }, "sourceIds": ["chart-2025"] },
-    { "id": "doctorado-docinade", "parentId": "direccion-postgrados", "kind": "academic-area", "name": { "es": "Doctorado en Ciencias Naturales para el Desarrollo (DOCINADE)", "en": "Doctorate in Natural Sciences for Development (DOCINADE)" }, "sourceIds": ["chart-2025"] },
-    { "id": "area-gerencia-proyectos", "parentId": "direccion-postgrados", "kind": "academic-area", "name": { "es": "Área Académica de Gerencia de Proyectos", "en": "Academic Area of Project Management" }, "sourceIds": ["chart-2025"] },
-    { "id": "area-agroforestal", "parentId": "direccion-postgrados", "kind": "academic-area", "name": { "es": "Área Académica Agroforestal", "en": "Agroforestry Academic Area" }, "sourceIds": ["chart-2025"] },
-    { "id": "area-analitica-negocio", "parentId": "direccion-postgrados", "kind": "academic-area", "name": { "es": "Área Académica de Analítica de Negocio", "en": "Academic Area of Business Analytics" }, "sourceIds": ["chart-2025"] },
-    { "id": "editorial-tecnologica", "parentId": "vicerrectoria-investigacion-extension", "kind": "unit", "name": { "es": "Editorial Tecnológica", "en": "TEC Press" }, "sourceIds": ["chart-2025"] },
-    { "id": "consejo-editorial", "parentId": null, "kind": "council", "name": { "es": "Consejo Editorial", "en": "Editorial Council" }, "relation": { "es": "Coordinación con Editorial Tecnológica", "en": "Coordinates with TEC Press" }, "sourceIds": ["chart-2025"] },
-    { "id": "centro-vinculacion", "parentId": "vicerrectoria-investigacion-extension", "kind": "center", "name": { "es": "Centro de Vinculación", "en": "Engagement Center" }, "sourceIds": ["chart-2025"] },
-    { "id": "campus-san-carlos", "parentId": null, "kind": "campus", "name": { "es": "Campus Tecnológico Local San Carlos", "en": "San Carlos Local Technological Campus" }, "sourceIds": ["chart-2025"] },
-    { "id": "direccion-san-carlos", "parentId": "rectoria", "kind": "direction", "name": { "es": "Dirección del Campus Tecnológico Local San Carlos", "en": "San Carlos Local Technological Campus Directorate" }, "relation": { "es": "Coordinación con el Campus Tecnológico Local San Carlos", "en": "Coordinates with the San Carlos Local Technological Campus" }, "sourceIds": ["chart-2025"] },
-    { "id": "consejo-campus-san-carlos", "parentId": null, "kind": "governance", "name": { "es": "Consejo Asesor de Campus", "en": "Campus Advisory Council" }, "relation": { "es": "Asesora a la Dirección del Campus Tecnológico Local San Carlos", "en": "Advises the San Carlos Local Technological Campus Directorate" }, "sourceIds": ["chart-2025"] },
-    { "id": "devesa", "parentId": "direccion-san-carlos", "kind": "department", "name": { "es": "DEVESA", "en": "DEVESA" }, "sourceIds": ["chart-2025"] },
-    { "id": "departamento-administrativo-sc", "parentId": "direccion-san-carlos", "kind": "department", "name": { "es": "Departamento Administrativo", "en": "Administrative Department" }, "sourceIds": ["chart-2025"] },
-    { "id": "campus-san-jose", "parentId": null, "kind": "campus", "name": { "es": "Campus Tecnológico Local San José", "en": "San José Local Technological Campus" }, "sourceIds": ["chart-2025"] },
-    { "id": "direccion-san-jose", "parentId": "rectoria", "kind": "direction", "name": { "es": "Dirección del Campus Tecnológico Local San José", "en": "San José Local Technological Campus Directorate" }, "relation": { "es": "Coordinación con el Campus Tecnológico Local San José", "en": "Coordinates with the San José Local Technological Campus" }, "sourceIds": ["chart-2025"] },
-    { "id": "consejo-campus-san-jose", "parentId": null, "kind": "governance", "name": { "es": "Consejo Asesor de Campus", "en": "Campus Advisory Council" }, "relation": { "es": "Asesora a la Dirección del Campus Tecnológico Local San José", "en": "Advises the San José Local Technological Campus Directorate" }, "sourceIds": ["chart-2025"] },
-    { "id": "gestion-administrativa-sj", "parentId": "direccion-san-jose", "kind": "unit", "name": { "es": "Unidad de Gestión Administrativa", "en": "Administrative Management Unit" }, "sourceIds": ["chart-2025"] },
-    { "id": "centro-limon", "parentId": null, "kind": "academic-center", "name": { "es": "Centro Académico de Limón", "en": "Limón Academic Center" }, "sourceIds": ["chart-2025", "centers"] },
-    { "id": "direccion-limon", "parentId": "rectoria", "kind": "direction", "name": { "es": "Dirección del Centro Académico de Limón", "en": "Limón Academic Center Directorate" }, "relation": { "es": "Coordinación con el Centro Académico de Limón", "en": "Coordinates with the Limón Academic Center" }, "sourceIds": ["chart-2025", "centers"] },
-    { "id": "centro-alajuela", "parentId": null, "kind": "academic-center", "name": { "es": "Centro Académico de Alajuela", "en": "Alajuela Academic Center" }, "sourceIds": ["chart-2025", "centers"] },
-    { "id": "direccion-alajuela", "parentId": "rectoria", "kind": "direction", "name": { "es": "Dirección del Centro Académico de Alajuela", "en": "Alajuela Academic Center Directorate" }, "relation": { "es": "Coordinación con el Centro Académico de Alajuela", "en": "Coordinates with the Alajuela Academic Center" }, "sourceIds": ["chart-2025", "centers"] }
+    {
+      "id": "asamblea-institucional",
+      "parentId": null,
+      "kind": "governance",
+      "name": {
+        "es": "Asamblea Institucional",
+        "en": "Institutional Assembly"
+      },
+      "sourceIds": ["chart-2025", "statute"],
+      "sourceLabels": ["pdf-1"]
+    },
+    {
+      "id": "consejo-institucional",
+      "parentId": "asamblea-institucional",
+      "kind": "governance",
+      "name": {
+        "es": "Consejo Institucional",
+        "en": "Institutional Council"
+      },
+      "sourceIds": ["chart-2025", "statute"],
+      "sourceLabels": ["pdf-4"]
+    },
+    {
+      "id": "secretaria-consejo",
+      "parentId": "consejo-institucional",
+      "kind": "office",
+      "name": {
+        "es": "Secretaría del Consejo Institucional",
+        "en": "Institutional Council Secretariat"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-7"]
+    },
+    {
+      "id": "tribunal-institucional-electoral",
+      "parentId": "consejo-institucional",
+      "kind": "governance",
+      "name": {
+        "es": "Tribunal Institucional Electoral",
+        "en": "Institutional Electoral Tribunal"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-6"]
+    },
+    {
+      "id": "auditoria-interna",
+      "parentId": "consejo-institucional",
+      "kind": "office",
+      "name": {
+        "es": "Auditoría Interna",
+        "en": "Internal Audit"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-10"]
+    },
+    {
+      "id": "rectoria",
+      "parentId": "consejo-institucional",
+      "kind": "executive",
+      "name": {
+        "es": "Rectoría",
+        "en": "Rector's Office"
+      },
+      "sourceIds": ["chart-2025", "statute"],
+      "sourceLabels": ["pdf-12"]
+    },
+    {
+      "id": "consejo-rectoria",
+      "parentId": "rectoria",
+      "kind": "governance",
+      "name": {
+        "es": "Consejo de Rectoría",
+        "en": "Rector's Council"
+      },
+      "sourceIds": ["chart-2025", "statute"],
+      "sourceLabels": ["pdf-14"]
+    },
+    {
+      "id": "planificacion-institucional",
+      "parentId": "rectoria",
+      "kind": "office",
+      "name": {
+        "es": "Oficina de Planificación Institucional",
+        "en": "Office of Institutional Planning"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-19"]
+    },
+    {
+      "id": "tic",
+      "parentId": "rectoria",
+      "kind": "department",
+      "name": {
+        "es": "Departamento de Administración de Tecnologías de Información y Comunicaciones",
+        "en": "Information and Communications Technology Administration Department"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-20"]
+    },
+    {
+      "id": "comunicacion-mercadeo",
+      "parentId": "rectoria",
+      "kind": "office",
+      "name": {
+        "es": "Oficina de Comunicación y Mercadeo",
+        "en": "Office of Communications and Marketing"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-21"]
+    },
+    {
+      "id": "ingenieria",
+      "parentId": "rectoria",
+      "kind": "office",
+      "name": {
+        "es": "Oficina de Ingeniería",
+        "en": "Office of Engineering"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-22"]
+    },
+    {
+      "id": "asesoria-legal",
+      "parentId": "rectoria",
+      "kind": "office",
+      "name": {
+        "es": "Oficina de Asesoría Legal",
+        "en": "Legal Counsel's Office"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-23"]
+    },
+    {
+      "id": "equidad-genero",
+      "parentId": "rectoria",
+      "kind": "office",
+      "name": {
+        "es": "Oficina de Equidad de Género",
+        "en": "Gender Equity Office"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-24"]
+    },
+    {
+      "id": "acoso-laboral",
+      "parentId": "rectoria",
+      "kind": "office",
+      "name": {
+        "es": "Unidad Especializada de Investigación contra el Acoso Laboral",
+        "en": "Specialized Workplace Harassment Investigation Unit"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-92"]
+    },
+    {
+      "id": "vicerrectoria-administracion",
+      "parentId": "rectoria",
+      "kind": "vice-rectorate",
+      "name": {
+        "es": "Vicerrectoría de Administración",
+        "en": "Vice Rectorate for Administration"
+      },
+      "sourceIds": ["chart-2025", "statute"],
+      "sourceLabels": ["pdf-26"]
+    },
+    {
+      "id": "consejo-vra",
+      "parentId": "vicerrectoria-administracion",
+      "kind": "governance",
+      "name": {
+        "es": "Consejo de Vicerrectoría de Administración",
+        "en": "Administration Vice Rectorate Council"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-30"]
+    },
+    {
+      "id": "financiero-contable",
+      "parentId": "vicerrectoria-administracion",
+      "kind": "department",
+      "name": {
+        "es": "Departamento Financiero Contable",
+        "en": "Financial and Accounting Department"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-35"]
+    },
+    {
+      "id": "talento-humano",
+      "parentId": "vicerrectoria-administracion",
+      "kind": "department",
+      "name": {
+        "es": "Departamento de Gestión del Talento Humano",
+        "en": "Human Talent Management Department"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-41"]
+    },
+    {
+      "id": "aprovisionamiento",
+      "parentId": "vicerrectoria-administracion",
+      "kind": "department",
+      "name": {
+        "es": "Departamento de Aprovisionamiento",
+        "en": "Procurement Department"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-47"]
+    },
+    {
+      "id": "mantenimiento",
+      "parentId": "vicerrectoria-administracion",
+      "kind": "department",
+      "name": {
+        "es": "Departamento Administrativo del Mantenimiento",
+        "en": "Maintenance Administration Department"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-53"]
+    },
+    {
+      "id": "servicios-generales",
+      "parentId": "vicerrectoria-administracion",
+      "kind": "department",
+      "name": {
+        "es": "Departamento de Servicios Generales",
+        "en": "General Services Department"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-57"]
+    },
+    {
+      "id": "gestion-ambiental",
+      "parentId": "vicerrectoria-administracion",
+      "kind": "unit",
+      "name": {
+        "es": "Unidad de Gestión Ambiental y Seguridad Laboral",
+        "en": "Environmental Management and Occupational Safety Unit"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-62"]
+    },
+    {
+      "id": "vicerrectoria-vida-estudiantil",
+      "parentId": "rectoria",
+      "kind": "vice-rectorate",
+      "name": {
+        "es": "Vicerrectoría de Vida Estudiantil y Servicios Académicos",
+        "en": "Vice Rectorate for Student Life and Academic Services"
+      },
+      "sourceIds": ["chart-2025", "statute"],
+      "sourceLabels": ["pdf-25"]
+    },
+    {
+      "id": "consejo-viesa",
+      "parentId": "vicerrectoria-vida-estudiantil",
+      "kind": "governance",
+      "name": {
+        "es": "Consejo de Vicerrectoría de Vida Estudiantil y Servicios Académicos",
+        "en": "Student Life and Academic Services Vice Rectorate Council"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-29"]
+    },
+    {
+      "id": "admision-registro",
+      "parentId": "vicerrectoria-vida-estudiantil",
+      "kind": "department",
+      "name": {
+        "es": "Departamento de Admisión y Registro",
+        "en": "Admissions and Records Department"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-36"]
+    },
+    {
+      "id": "orientacion-psicologia",
+      "parentId": "vicerrectoria-vida-estudiantil",
+      "kind": "department",
+      "name": {
+        "es": "Departamento de Orientación y Psicología",
+        "en": "Guidance and Psychology Department"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-42"]
+    },
+    {
+      "id": "becas-gestion-social",
+      "parentId": "vicerrectoria-vida-estudiantil",
+      "kind": "department",
+      "name": {
+        "es": "Departamento de Becas y Gestión Social",
+        "en": "Scholarships and Social Management Department"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-48"]
+    },
+    {
+      "id": "servicios-bibliotecarios",
+      "parentId": "vicerrectoria-vida-estudiantil",
+      "kind": "department",
+      "name": {
+        "es": "Departamento de Servicios Bibliotecarios",
+        "en": "Library Services Department"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-54"]
+    },
+    {
+      "id": "clinica-salud",
+      "parentId": "vicerrectoria-vida-estudiantil",
+      "kind": "department",
+      "name": {
+        "es": "Departamento Clínica de Atención Integral en Salud",
+        "en": "Comprehensive Health Care Clinic Department"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-58"]
+    },
+    {
+      "id": "cultura-deporte",
+      "parentId": "vicerrectoria-vida-estudiantil",
+      "kind": "department",
+      "name": {
+        "es": "Departamento de Cultura y Deporte",
+        "en": "Culture and Sports Department"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-60"]
+    },
+    {
+      "id": "vicerrectoria-docencia",
+      "parentId": "rectoria",
+      "kind": "vice-rectorate",
+      "name": {
+        "es": "Vicerrectoría de Docencia",
+        "en": "Vice Rectorate for Academic Affairs"
+      },
+      "sourceIds": ["chart-2025", "statute"],
+      "sourceLabels": ["pdf-28"]
+    },
+    {
+      "id": "consejo-docencia",
+      "parentId": "vicerrectoria-docencia",
+      "kind": "governance",
+      "name": {
+        "es": "Consejo de Vicerrectoría de Docencia",
+        "en": "Academic Affairs Vice Rectorate Council"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-31"]
+    },
+    {
+      "id": "desarrollo-academico",
+      "parentId": "vicerrectoria-docencia",
+      "kind": "center",
+      "name": {
+        "es": "Centro de Desarrollo Académico",
+        "en": "Center for Academic Development"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-33"]
+    },
+    {
+      "id": "escuela-administracion-empresas",
+      "parentId": "vicerrectoria-docencia",
+      "kind": "school",
+      "name": {
+        "es": "Escuela de Administración de Empresas",
+        "en": "School of Business Administration"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-37"]
+    },
+    {
+      "id": "escuela-arquitectura-urbanismo",
+      "parentId": "vicerrectoria-docencia",
+      "kind": "school",
+      "name": {
+        "es": "Escuela de Arquitectura y Urbanismo",
+        "en": "School of Architecture and Urbanism"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-38"]
+    },
+    {
+      "id": "escuela-ati",
+      "parentId": "vicerrectoria-docencia",
+      "kind": "school",
+      "name": {
+        "es": "Escuela de Administración de Tecnologías de Información",
+        "en": "School of Information Technology Administration"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-39"]
+    },
+    {
+      "id": "escuela-agronomia",
+      "parentId": "vicerrectoria-docencia",
+      "kind": "school",
+      "name": {
+        "es": "Escuela de Agronomía",
+        "en": "School of Agronomy"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-43"]
+    },
+    {
+      "id": "escuela-biologia",
+      "parentId": "vicerrectoria-docencia",
+      "kind": "school",
+      "name": {
+        "es": "Escuela de Biología",
+        "en": "School of Biology"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-44"]
+    },
+    {
+      "id": "escuela-computadores",
+      "parentId": "vicerrectoria-docencia",
+      "kind": "school",
+      "name": {
+        "es": "Escuela de Ingeniería en Computadores",
+        "en": "School of Computer Engineering"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-45"]
+    },
+    {
+      "id": "escuela-ciencias-lenguaje",
+      "parentId": "vicerrectoria-docencia",
+      "kind": "school",
+      "name": {
+        "es": "Escuela de Ciencias de Lenguaje",
+        "en": "School of Language Sciences"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-49"]
+    },
+    {
+      "id": "escuela-ciencias-sociales",
+      "parentId": "vicerrectoria-docencia",
+      "kind": "school",
+      "name": {
+        "es": "Escuela de Ciencias Sociales",
+        "en": "School of Social Sciences"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-50"]
+    },
+    {
+      "id": "escuela-mecatronica",
+      "parentId": "vicerrectoria-docencia",
+      "kind": "school",
+      "name": {
+        "es": "Escuela de Ingeniería Mecatrónica",
+        "en": "School of Mechatronics Engineering"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-51"]
+    },
+    {
+      "id": "escuela-educacion-tecnica",
+      "parentId": "vicerrectoria-docencia",
+      "kind": "school",
+      "name": {
+        "es": "Escuela de Educación Técnica",
+        "en": "School of Technical Education"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-55"]
+    },
+    {
+      "id": "escuela-ciencias-naturales-exactas",
+      "parentId": "vicerrectoria-docencia",
+      "kind": "school",
+      "name": {
+        "es": "Escuela de Ciencias Naturales y Exactas",
+        "en": "School of Natural and Exact Sciences"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-56"]
+    },
+    {
+      "id": "escuela-electromecanica",
+      "parentId": "vicerrectoria-docencia",
+      "kind": "school",
+      "name": {
+        "es": "Escuela de Ingeniería Electromecánica",
+        "en": "School of Electromechanical Engineering"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-59"]
+    },
+    {
+      "id": "escuela-diseno-industrial",
+      "parentId": "vicerrectoria-docencia",
+      "kind": "school",
+      "name": {
+        "es": "Escuela de Diseño Industrial",
+        "en": "School of Industrial Design"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-64"]
+    },
+    {
+      "id": "escuela-fisica",
+      "parentId": "vicerrectoria-docencia",
+      "kind": "school",
+      "name": {
+        "es": "Escuela de Física",
+        "en": "School of Physics"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-61"]
+    },
+    {
+      "id": "escuela-ingenieria-agricola",
+      "parentId": "vicerrectoria-docencia",
+      "kind": "school",
+      "name": {
+        "es": "Escuela de Ingeniería Agrícola",
+        "en": "School of Agricultural Engineering"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-89"]
+    },
+    {
+      "id": "escuela-agronegocios",
+      "parentId": "vicerrectoria-docencia",
+      "kind": "school",
+      "name": {
+        "es": "Escuela de Ingeniería en Agronegocios",
+        "en": "School of Agribusiness Engineering"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-90"]
+    },
+    {
+      "id": "escuela-ciencia-materiales",
+      "parentId": "vicerrectoria-docencia",
+      "kind": "school",
+      "name": {
+        "es": "Escuela de Ciencia e Ingeniería de los Materiales",
+        "en": "School of Materials Science and Engineering"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-65"]
+    },
+    {
+      "id": "escuela-idiomas-ciencias-sociales",
+      "parentId": "vicerrectoria-docencia",
+      "kind": "school",
+      "name": {
+        "es": "Escuela de Idiomas y Ciencias Sociales",
+        "en": "School of Languages and Social Sciences"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-66"]
+    },
+    {
+      "id": "escuela-computacion",
+      "parentId": "vicerrectoria-docencia",
+      "kind": "school",
+      "name": {
+        "es": "Escuela de Ingeniería en Computación",
+        "en": "School of Computer Science Engineering"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-67"]
+    },
+    {
+      "id": "escuela-construccion",
+      "parentId": "vicerrectoria-docencia",
+      "kind": "school",
+      "name": {
+        "es": "Escuela de Ingeniería en Construcción",
+        "en": "School of Construction Engineering"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-91"]
+    },
+    {
+      "id": "escuela-electronica",
+      "parentId": "vicerrectoria-docencia",
+      "kind": "school",
+      "name": {
+        "es": "Escuela de Ingeniería en Electrónica",
+        "en": "School of Electronic Engineering"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-85"]
+    },
+    {
+      "id": "escuela-forestal",
+      "parentId": "vicerrectoria-docencia",
+      "kind": "school",
+      "name": {
+        "es": "Escuela de Ingeniería Forestal",
+        "en": "School of Forestry Engineering"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-86"]
+    },
+    {
+      "id": "escuela-seguridad-laboral",
+      "parentId": "vicerrectoria-docencia",
+      "kind": "school",
+      "name": {
+        "es": "Escuela de Ingeniería en Seguridad Laboral e Higiene Ambiental",
+        "en": "School of Occupational Safety and Environmental Hygiene Engineering"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-68"]
+    },
+    {
+      "id": "escuela-produccion-industrial",
+      "parentId": "vicerrectoria-docencia",
+      "kind": "school",
+      "name": {
+        "es": "Escuela de Producción Industrial",
+        "en": "School of Industrial Production"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-70"]
+    },
+    {
+      "id": "escuela-matematica",
+      "parentId": "vicerrectoria-docencia",
+      "kind": "school",
+      "name": {
+        "es": "Escuela de Matemática",
+        "en": "School of Mathematics"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-69"]
+    },
+    {
+      "id": "escuela-quimica",
+      "parentId": "vicerrectoria-docencia",
+      "kind": "school",
+      "name": {
+        "es": "Escuela Química",
+        "en": "School of Chemistry"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-81"]
+    },
+    {
+      "id": "vicerrectoria-investigacion-extension",
+      "parentId": "rectoria",
+      "kind": "vice-rectorate",
+      "name": {
+        "es": "Vicerrectoría de Investigación y Extensión",
+        "en": "Vice Rectorate for Research and Outreach"
+      },
+      "sourceIds": ["chart-2025", "statute"],
+      "sourceLabels": ["pdf-27"]
+    },
+    {
+      "id": "consejo-vie",
+      "parentId": "vicerrectoria-investigacion-extension",
+      "kind": "governance",
+      "name": {
+        "es": "Consejo de Vicerrectoría de Investigación y Extensión",
+        "en": "Research and Outreach Vice Rectorate Council"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-32"]
+    },
+    {
+      "id": "direccion-investigacion",
+      "parentId": "vicerrectoria-investigacion-extension",
+      "kind": "direction",
+      "name": {
+        "es": "Dirección de Investigación",
+        "en": "Research Directorate"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-40"]
+    },
+    {
+      "id": "direccion-extension",
+      "parentId": "vicerrectoria-investigacion-extension",
+      "kind": "direction",
+      "name": {
+        "es": "Dirección de Extensión",
+        "en": "Outreach Directorate"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-46"]
+    },
+    {
+      "id": "direccion-cooperacion",
+      "parentId": "vicerrectoria-investigacion-extension",
+      "kind": "direction",
+      "name": {
+        "es": "Dirección de Cooperación y Asuntos Internacionales",
+        "en": "International Cooperation and Affairs Directorate"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-52"]
+    },
+    {
+      "id": "tec-digital",
+      "parentId": "vicerrectoria-docencia",
+      "kind": "unit",
+      "name": {
+        "es": "TEC Digital",
+        "en": "TEC Digital"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-63"]
+    },
+    {
+      "id": "direccion-postgrados",
+      "parentId": "vicerrectoria-investigacion-extension",
+      "kind": "direction",
+      "name": {
+        "es": "Dirección de Postgrados",
+        "en": "Graduate Studies Directorate"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-88"]
+    },
+    {
+      "id": "postgrados",
+      "parentId": null,
+      "kind": "council",
+      "name": {
+        "es": "Consejo de Postgrados",
+        "en": "Graduate Studies Council"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-83"]
+    },
+    {
+      "id": "area-doctorado-ingenieria",
+      "parentId": "direccion-postgrados",
+      "kind": "academic-area",
+      "name": {
+        "es": "Área Académica Doctorado en Ingeniería",
+        "en": "Academic Area: Doctorate in Engineering"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-84"]
+    },
+    {
+      "id": "doctorado-docinade",
+      "parentId": "direccion-postgrados",
+      "kind": "academic-area",
+      "name": {
+        "es": "Doctorado en Ciencias Naturales para el Desarrollo (DOCINADE)",
+        "en": "Doctorate in Natural Sciences for Development (DOCINADE)"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-71"]
+    },
+    {
+      "id": "area-gerencia-proyectos",
+      "parentId": "direccion-postgrados",
+      "kind": "academic-area",
+      "name": {
+        "es": "Área Académica de Gerencia de Proyectos",
+        "en": "Academic Area of Project Management"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-72"]
+    },
+    {
+      "id": "area-agroforestal",
+      "parentId": "direccion-postgrados",
+      "kind": "academic-area",
+      "name": {
+        "es": "Área Académica Agroforestal",
+        "en": "Agroforestry Academic Area"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-73"]
+    },
+    {
+      "id": "area-analitica-negocio",
+      "parentId": "direccion-postgrados",
+      "kind": "academic-area",
+      "name": {
+        "es": "Área Académica de Analítica de Negocio",
+        "en": "Academic Area of Business Analytics"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-74"]
+    },
+    {
+      "id": "editorial-tecnologica",
+      "parentId": "vicerrectoria-investigacion-extension",
+      "kind": "unit",
+      "name": {
+        "es": "Editorial Tecnológica",
+        "en": "TEC Press"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-75"]
+    },
+    {
+      "id": "consejo-editorial",
+      "parentId": null,
+      "kind": "council",
+      "name": {
+        "es": "Consejo Editorial",
+        "en": "Editorial Council"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-79"]
+    },
+    {
+      "id": "centro-vinculacion",
+      "parentId": "vicerrectoria-investigacion-extension",
+      "kind": "center",
+      "name": {
+        "es": "Centro de Vinculación",
+        "en": "Engagement Center"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-80"]
+    },
+    {
+      "id": "campus-san-carlos",
+      "parentId": null,
+      "kind": "campus",
+      "name": {
+        "es": "Campus Tecnológico Local San Carlos",
+        "en": "San Carlos Local Technological Campus"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-87"]
+    },
+    {
+      "id": "direccion-san-carlos",
+      "parentId": "rectoria",
+      "kind": "direction",
+      "name": {
+        "es": "Dirección del Campus Tecnológico Local San Carlos",
+        "en": "San Carlos Local Technological Campus Directorate"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-15", "pdf-76"]
+    },
+    {
+      "id": "consejo-campus-san-carlos",
+      "parentId": null,
+      "kind": "governance",
+      "name": {
+        "es": "Consejo Asesor de Campus de San Carlos",
+        "en": "San Carlos Campus Advisory Council"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-78"]
+    },
+    {
+      "id": "devesa",
+      "parentId": "direccion-san-carlos",
+      "kind": "department",
+      "name": {
+        "es": "DEVESA",
+        "en": "DEVESA"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-98"]
+    },
+    {
+      "id": "departamento-administrativo-sc",
+      "parentId": "direccion-san-carlos",
+      "kind": "department",
+      "name": {
+        "es": "Departamento Administrativo",
+        "en": "Administrative Department"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-97"]
+    },
+    {
+      "id": "campus-san-jose",
+      "parentId": null,
+      "kind": "campus",
+      "name": {
+        "es": "Campus Tecnológico Local San José",
+        "en": "San José Local Technological Campus"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-82"]
+    },
+    {
+      "id": "direccion-san-jose",
+      "parentId": "rectoria",
+      "kind": "direction",
+      "name": {
+        "es": "Dirección del Campus Tecnológico Local San José",
+        "en": "San José Local Technological Campus Directorate"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-16", "pdf-77"]
+    },
+    {
+      "id": "consejo-campus-san-jose",
+      "parentId": null,
+      "kind": "governance",
+      "name": {
+        "es": "Consejo Asesor de Campus de San José",
+        "en": "San José Campus Advisory Council"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-95"]
+    },
+    {
+      "id": "gestion-administrativa-sj",
+      "parentId": "direccion-san-jose",
+      "kind": "unit",
+      "name": {
+        "es": "Unidad de Gestión Administrativa",
+        "en": "Administrative Management Unit"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-99"]
+    },
+    {
+      "id": "centro-limon",
+      "parentId": null,
+      "kind": "academic-center",
+      "name": {
+        "es": "Centro Académico de Limón",
+        "en": "Limón Academic Center"
+      },
+      "sourceIds": ["chart-2025", "centers"],
+      "sourceLabels": ["pdf-93"]
+    },
+    {
+      "id": "direccion-limon",
+      "parentId": "rectoria",
+      "kind": "direction",
+      "name": {
+        "es": "Dirección del Centro Académico de Limón",
+        "en": "Limón Academic Center Directorate"
+      },
+      "sourceIds": ["chart-2025", "centers"],
+      "sourceLabels": ["pdf-17"]
+    },
+    {
+      "id": "centro-alajuela",
+      "parentId": null,
+      "kind": "academic-center",
+      "name": {
+        "es": "Centro Académico de Alajuela",
+        "en": "Alajuela Academic Center"
+      },
+      "sourceIds": ["chart-2025", "centers"],
+      "sourceLabels": ["pdf-94"]
+    },
+    {
+      "id": "direccion-alajuela",
+      "parentId": "rectoria",
+      "kind": "direction",
+      "name": {
+        "es": "Dirección del Centro Académico de Alajuela",
+        "en": "Alajuela Academic Center Directorate"
+      },
+      "sourceIds": ["chart-2025", "centers"],
+      "sourceLabels": ["pdf-18"]
+    },
+    {
+      "id": "consejo-investigacion-extension",
+      "parentId": null,
+      "kind": "council",
+      "name": {
+        "es": "Consejo de Investigación y Extensión",
+        "en": "Research and Outreach Council"
+      },
+      "sourceIds": ["chart-2025"],
+      "sourceLabels": ["pdf-34"]
+    }
+  ],
+  "mapa": [
+    {
+      "id": "gobierno",
+      "nombre": {
+        "es": "Gobierno",
+        "en": "Governance"
+      },
+      "grupos": [
+        {
+          "origen": "asamblea-institucional",
+          "destinos": ["consejo-institucional"],
+          "accion": {
+            "es": "Gobierno institucional",
+            "en": "Institutional governance"
+          },
+          "tipo": "structure"
+        },
+        {
+          "origen": "consejo-institucional",
+          "destinos": ["rectoria", "secretaria-consejo"],
+          "accion": {
+            "es": "Dependencias",
+            "en": "Units"
+          },
+          "tipo": "reporting"
+        },
+        {
+          "origen": "consejo-institucional",
+          "destinos": ["tribunal-institucional-electoral", "auditoria-interna"],
+          "accion": {
+            "es": "Independencia funcional",
+            "en": "Functional independence"
+          },
+          "tipo": "independence"
+        }
+      ]
+    },
+    {
+      "id": "rectoria",
+      "nombre": {
+        "es": "Rectoría",
+        "en": "Rector's office"
+      },
+      "grupos": [
+        {
+          "origen": "rectoria",
+          "destinos": [
+            "vicerrectoria-administracion",
+            "vicerrectoria-vida-estudiantil",
+            "vicerrectoria-docencia",
+            "vicerrectoria-investigacion-extension"
+          ],
+          "accion": {
+            "es": "Vicerrectorías",
+            "en": "Vice rectorates"
+          },
+          "tipo": "reporting"
+        },
+        {
+          "origen": "rectoria",
+          "destinos": [
+            "planificacion-institucional",
+            "tic",
+            "comunicacion-mercadeo",
+            "ingenieria",
+            "asesoria-legal",
+            "equidad-genero",
+            "acoso-laboral"
+          ],
+          "accion": {
+            "es": "Oficinas y unidades",
+            "en": "Offices and units"
+          },
+          "tipo": "reporting"
+        },
+        {
+          "origen": "rectoria",
+          "destinos": [
+            "direccion-san-carlos",
+            "direccion-san-jose",
+            "direccion-limon",
+            "direccion-alajuela"
+          ],
+          "accion": {
+            "es": "Direcciones de campus y centros",
+            "en": "Campus and center directorates"
+          },
+          "tipo": "reporting"
+        },
+        {
+          "origen": "consejo-rectoria",
+          "destinos": ["rectoria"],
+          "accion": {
+            "es": "Coordina con",
+            "en": "Coordinates with"
+          },
+          "tipo": "coordination"
+        },
+        {
+          "origen": "vicerrectoria-administracion",
+          "destinos": [
+            "vicerrectoria-vida-estudiantil",
+            "vicerrectoria-docencia",
+            "vicerrectoria-investigacion-extension"
+          ],
+          "accion": {
+            "es": "Coordinación entre vicerrectorías",
+            "en": "Coordination between vice rectorates"
+          },
+          "tipo": "coordination"
+        }
+      ]
+    },
+    {
+      "id": "administracion",
+      "nombre": {
+        "es": "Administración",
+        "en": "Administration"
+      },
+      "grupos": [
+        {
+          "origen": "vicerrectoria-administracion",
+          "destinos": [
+            "financiero-contable",
+            "talento-humano",
+            "aprovisionamiento",
+            "mantenimiento",
+            "servicios-generales",
+            "gestion-ambiental"
+          ],
+          "accion": {
+            "es": "Dependencias",
+            "en": "Units"
+          },
+          "tipo": "reporting"
+        },
+        {
+          "origen": "consejo-vra",
+          "destinos": ["vicerrectoria-administracion"],
+          "accion": {
+            "es": "Coordina con",
+            "en": "Coordinates with"
+          },
+          "tipo": "coordination"
+        }
+      ]
+    },
+    {
+      "id": "vida-estudiantil",
+      "nombre": {
+        "es": "Vida estudiantil",
+        "en": "Student life"
+      },
+      "grupos": [
+        {
+          "origen": "vicerrectoria-vida-estudiantil",
+          "destinos": [
+            "admision-registro",
+            "orientacion-psicologia",
+            "becas-gestion-social",
+            "servicios-bibliotecarios",
+            "clinica-salud",
+            "cultura-deporte"
+          ],
+          "accion": {
+            "es": "Dependencias",
+            "en": "Units"
+          },
+          "tipo": "reporting"
+        },
+        {
+          "origen": "consejo-viesa",
+          "destinos": ["vicerrectoria-vida-estudiantil"],
+          "accion": {
+            "es": "Coordina con",
+            "en": "Coordinates with"
+          },
+          "tipo": "coordination"
+        }
+      ]
+    },
+    {
+      "id": "docencia",
+      "nombre": {
+        "es": "Docencia",
+        "en": "Academic affairs"
+      },
+      "grupos": [
+        {
+          "origen": "vicerrectoria-docencia",
+          "destinos": [
+            "escuela-administracion-empresas",
+            "escuela-arquitectura-urbanismo",
+            "escuela-ati",
+            "escuela-agronomia",
+            "escuela-biologia",
+            "escuela-computadores",
+            "escuela-ciencias-lenguaje",
+            "escuela-ciencias-sociales",
+            "escuela-mecatronica",
+            "escuela-educacion-tecnica",
+            "escuela-ciencias-naturales-exactas",
+            "escuela-electromecanica",
+            "escuela-diseno-industrial",
+            "escuela-fisica",
+            "escuela-ingenieria-agricola",
+            "escuela-agronegocios",
+            "escuela-ciencia-materiales",
+            "escuela-idiomas-ciencias-sociales",
+            "escuela-computacion",
+            "escuela-construccion",
+            "escuela-electronica",
+            "escuela-forestal",
+            "escuela-seguridad-laboral",
+            "escuela-produccion-industrial",
+            "escuela-matematica",
+            "escuela-quimica"
+          ],
+          "accion": {
+            "es": "Escuelas",
+            "en": "Schools"
+          },
+          "tipo": "reporting"
+        },
+        {
+          "origen": "vicerrectoria-docencia",
+          "destinos": ["desarrollo-academico", "tec-digital"],
+          "accion": {
+            "es": "Apoyo académico",
+            "en": "Academic support"
+          },
+          "tipo": "reporting"
+        },
+        {
+          "origen": "consejo-docencia",
+          "destinos": ["vicerrectoria-docencia"],
+          "accion": {
+            "es": "Consejo de vicerrectoría",
+            "en": "Vice rectorate council"
+          },
+          "tipo": "advisory"
+        }
+      ]
+    },
+    {
+      "id": "investigacion",
+      "nombre": {
+        "es": "Investigación y extensión",
+        "en": "Research and outreach"
+      },
+      "grupos": [
+        {
+          "origen": "vicerrectoria-investigacion-extension",
+          "destinos": [
+            "direccion-investigacion",
+            "direccion-extension",
+            "direccion-cooperacion",
+            "direccion-postgrados",
+            "editorial-tecnologica",
+            "centro-vinculacion"
+          ],
+          "accion": {
+            "es": "Dependencias",
+            "en": "Units"
+          },
+          "tipo": "reporting"
+        },
+        {
+          "origen": "consejo-vie",
+          "destinos": ["vicerrectoria-investigacion-extension"],
+          "accion": {
+            "es": "Coordina con",
+            "en": "Coordinates with"
+          },
+          "tipo": "coordination"
+        },
+        {
+          "origen": "consejo-investigacion-extension",
+          "destinos": ["direccion-investigacion", "direccion-extension"],
+          "accion": {
+            "es": "Coordina con",
+            "en": "Coordinates with"
+          },
+          "tipo": "coordination"
+        },
+        {
+          "origen": "direccion-postgrados",
+          "destinos": [
+            "area-doctorado-ingenieria",
+            "doctorado-docinade",
+            "area-gerencia-proyectos",
+            "area-agroforestal",
+            "area-analitica-negocio"
+          ],
+          "accion": {
+            "es": "Áreas de posgrado",
+            "en": "Graduate academic areas"
+          },
+          "tipo": "reporting"
+        },
+        {
+          "origen": "direccion-postgrados",
+          "destinos": ["postgrados"],
+          "accion": {
+            "es": "Coordina con",
+            "en": "Coordinates with"
+          },
+          "tipo": "coordination"
+        },
+        {
+          "origen": "editorial-tecnologica",
+          "destinos": ["consejo-editorial"],
+          "accion": {
+            "es": "Coordina con",
+            "en": "Coordinates with"
+          },
+          "tipo": "coordination"
+        }
+      ]
+    },
+    {
+      "id": "campus",
+      "nombre": {
+        "es": "Campus y centros",
+        "en": "Campuses and centers"
+      },
+      "grupos": [
+        {
+          "origen": "campus-san-carlos",
+          "destinos": ["direccion-san-carlos"],
+          "accion": {
+            "es": "Organización local",
+            "en": "Local organization"
+          },
+          "tipo": "structure"
+        },
+        {
+          "origen": "direccion-san-carlos",
+          "destinos": ["devesa", "departamento-administrativo-sc"],
+          "accion": {
+            "es": "Dependencias",
+            "en": "Units"
+          },
+          "tipo": "reporting"
+        },
+        {
+          "origen": "consejo-campus-san-carlos",
+          "destinos": ["direccion-san-carlos"],
+          "accion": {
+            "es": "Coordina con",
+            "en": "Coordinates with"
+          },
+          "tipo": "coordination"
+        },
+        {
+          "origen": "campus-san-jose",
+          "destinos": ["direccion-san-jose"],
+          "accion": {
+            "es": "Organización local",
+            "en": "Local organization"
+          },
+          "tipo": "structure"
+        },
+        {
+          "origen": "direccion-san-jose",
+          "destinos": ["gestion-administrativa-sj"],
+          "accion": {
+            "es": "Dependencias",
+            "en": "Units"
+          },
+          "tipo": "reporting"
+        },
+        {
+          "origen": "consejo-campus-san-jose",
+          "destinos": ["direccion-san-jose"],
+          "accion": {
+            "es": "Coordina con",
+            "en": "Coordinates with"
+          },
+          "tipo": "coordination"
+        },
+        {
+          "origen": "centro-limon",
+          "destinos": ["direccion-limon"],
+          "accion": {
+            "es": "Organización local",
+            "en": "Local organization"
+          },
+          "tipo": "structure"
+        },
+        {
+          "origen": "centro-alajuela",
+          "destinos": ["direccion-alajuela"],
+          "accion": {
+            "es": "Organización local",
+            "en": "Local organization"
+          },
+          "tipo": "structure"
+        }
+      ]
+    }
   ]
 }

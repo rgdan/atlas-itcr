@@ -1,8 +1,8 @@
 export const metadata = {
-  title: "Institución TEC · TEC Atlas",
+  title: "Institución ITCR · ITCR Atlas",
   openGraph: {
-    title: "Institución TEC · TEC Atlas",
-    images: [`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/og/tec.png`],
+    title: "Institución ITCR · ITCR Atlas",
+    images: [`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/og/itcr.png`],
   },
 };
 export default function Layout({ children }) {

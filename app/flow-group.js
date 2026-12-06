@@ -1,15 +1,29 @@
-import { useId } from "react";
+import { useEffect, useId, useRef } from "react";
 import { flowLayout } from "../assets/js/diagram.js";
 
-export default function FlowGroup({ source, action, targets }) {
+export default function FlowGroup({
+  source,
+  action,
+  targets,
+  columns = targets.length,
+  relation = "reporting",
+  nodeHeight = 96,
+}) {
   const marker = `arrow-${useId().replaceAll(":", "")}`;
-  const layout = flowLayout(targets.length);
+  const layout = flowLayout(targets.length, columns, nodeHeight);
+  const viewport = useRef(null);
+  useEffect(() => {
+    const box = viewport.current;
+    box.scrollLeft = (box.scrollWidth - box.clientWidth) / 2;
+  }, [layout.width]);
   return (
     <div
       className={`flow-scroll${targets.length > 3 ? " flow-wide" : ""}`}
       tabIndex="0"
       role="region"
       aria-label={action}
+      data-relation={relation}
+      ref={viewport}
     >
       <div
         className="flow-canvas"
@@ -39,16 +53,22 @@ export default function FlowGroup({ source, action, targets }) {
         </svg>
         <div
           className="flow-source"
-          style={{ left: layout.source.x, top: layout.source.y }}
+          style={{
+            left: layout.source.x,
+            top: layout.source.y,
+            height: nodeHeight,
+          }}
         >
           {source}
         </div>
-        <span className="flow-action">{action}</span>
+        <span className="flow-action" style={{ top: layout.actionY }}>
+          {action}
+        </span>
         {layout.targets.map((target, index) => (
           <div
             key={index}
             className="flow-target"
-            style={{ left: target.x, top: target.y }}
+            style={{ left: target.x, top: target.y, height: nodeHeight }}
           >
             {targets[index]}
           </div>

@@ -1,15 +1,32 @@
-export function flowLayout(count) {
+export function flowLayout(count, columns = count, nodeHeight = 96) {
   if (!Number.isInteger(count) || count < 1)
     throw new Error("A diagram needs at least one target.");
-  const width = Math.max(520, count * 180 + (count - 1) * 16 + 48);
-  const start = (width - (count * 180 + (count - 1) * 16)) / 2;
+  if (!Number.isInteger(columns) || columns < 1)
+    throw new Error("A diagram needs at least one column.");
+  if (!Number.isInteger(nodeHeight) || nodeHeight < 44)
+    throw new Error("Diagram nodes must have a usable height.");
+  columns = Math.min(columns, count);
+  const rows = Math.ceil(count / columns);
+  const gap = rows > 1 ? 40 : 16;
+  const width = Math.max(520, columns * 180 + (columns - 1) * gap + 48);
+  const start = (width - (columns * 180 + (columns - 1) * gap)) / 2;
+  const sourceBottom = 20 + nodeHeight;
+  const branch = sourceBottom + 42;
+  const targetTop = sourceBottom + 78;
   return {
     width,
-    height: 314,
+    height: targetTop + nodeHeight + 24 + (rows - 1) * (nodeHeight + 34),
+    nodeHeight,
+    actionY: branch - 13,
     source: { x: width / 2 - 120, y: 20 },
     targets: Array.from({ length: count }, (_, index) => {
-      const x = start + index * 196;
-      return { x, y: 194, path: `M${width / 2} 116V158H${x + 90}V186` };
+      const x = start + (index % columns) * (180 + gap);
+      const y = targetTop + Math.floor(index / columns) * (nodeHeight + 34);
+      const path =
+        rows > 1
+          ? `M${width / 2} ${sourceBottom}V${branch}H${x - 12}V${y + nodeHeight / 2}H${x - 8}`
+          : `M${width / 2} ${sourceBottom}V${branch}H${x + 90}V${y - 8}`;
+      return { x, y, path };
     }),
   };
 }
