@@ -1,0 +1,17 @@
+# TEC institutional structure sources
+
+The summary in `data/tec.json` is based on the TEC's institutional organization chart, which states that it was updated in **December 2025**. It is a dated snapshot, not a claim that every unit or reporting relationship has been reverified as of December 2026. The chart is the source for the unit names and their displayed organization. This data intentionally includes the principal governance bodies, vice rectorates, selected key offices and units, and local campuses/academic centers only.
+
+The chart distinguishes appointment, external advisory, coordination, functional independence, unit-level dependence, advisory roles, and technical/administrative deconcentration. The node tree captures the clear principal affiliations needed for a readable summary; `relation` records explicit non-hierarchical relationships where useful. Campus and academic-center labels are separate from director roles because the diagram shows them as locations connected through coordination; campus advisory councils are labeled as advisory relationships rather than reporting units. Selected units shown under campus directors are included. Omitted graphical details and small units are not inferred.
+
+## Official sources
+
+- [Organigrama institucional del TEC, actualizado a diciembre de 2025](https://www.tec.ac.cr/sites/default/files/media/doc/organigrama-tec-2025.pdf). Primary source for names, branches, and the chart legend. Local source copy supplied for this task: `/home/dani/Downloads/organigrama-tec-2025.pdf`.
+- [Estatuto Orgánico del Instituto Tecnológico de Costa Rica](https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica). Official institutional rules for governance and vice rectorate roles; used as supporting context, not to expand the chart's hierarchy.
+- [Funciones del Director del Centro Académico y del Consejo de Centro](https://www.tec.ac.cr/funciones-director-centro-academico-funciones-consejo-centro). Official context for academic-center directors and councils.
+
+Sources checked on 2026-12-06. Translation of Spanish titles into English is descriptive; use the Spanish title as the institution's official name.
+
+## Data integrity check
+
+The JSON contains **56 nodes**. Every node ID is unique, every non-null parent reference points to an existing ID, each node has at least one resolvable `sourceIds` entry, and all parent chains terminate without cycles. The four principal branches under Rectoría are the vice rectorates for Administration, Student Life and Academic Services, Academic Affairs (Docencia), and Research and Outreach (Investigación y Extensión). Campus and academic-center directors also appear under Rectoría, coordinating with the separate campus/location entries. This structure and its descendants reflect the diagram's displayed main branches, not a complete inventory of TEC dependencies.
