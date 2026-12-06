@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import FlowGroup from "../flow-group";
 import { useLanguage } from "../preferences";
 import content from "../../data/contenido.json";
 import translations from "../../data/me-en.json";
@@ -24,33 +25,6 @@ const actions = {
   Asesora: "Advises",
   "Da directrices": "Sets guidelines for",
 };
-const sources = [
-  [
-    "Reglamento Superior · Gaceta 1003 (PDF)",
-    "https://www.tec.ac.cr/sites/default/files/media/doc/gaceta_no_1003-2022.pdf",
-  ],
-  [
-    "Reformas · Gaceta 984 (PDF)",
-    "https://www.tec.ac.cr/sites/default/files/media/doc/gaceta_no_984-2022.pdf",
-  ],
-  [
-    "Reglamento y reformas posteriores",
-    "https://www.tec.ac.cr/reglamento-superior-federacion-estudiantes-instituto-tecnologico-costa-rica",
-  ],
-  ["Gacetas del ITCR", "https://www.tec.ac.cr/gacetas-digitales-tec"],
-  [
-    "Molina Jiménez, Iván (2018). Párvulos guerrilleros. Las huelgas estudiantiles de 1980 en el Instituto Tecnológico de Costa Rica · Diálogos, 19(2), 1–35 · DOI: 10.15517/dre.v19i2.32283",
-    "https://archivo.revistas.ucr.ac.cr/index.php/dialogos/article/download/32283/33131?inline=1",
-  ],
-  [
-    "ITCR · Financiamiento de las universidades públicas y FEES",
-    "https://www.tec.ac.cr/fees",
-  ],
-  [
-    "UCR · Motivos de la movilización por la educación pública · 19 de octubre de 2026",
-    "https://www.ucr.ac.cr/noticias/2026/10/19/por-que-marchamos-este-20-de-octubre-conozca-lo-que-esta-en-juego-para-costa-rica/",
-  ],
-];
 export default function Movement() {
   const { lang, t } = useLanguage();
   const [view, setView] = useState("elecciones");
@@ -72,10 +46,13 @@ export default function Movement() {
   const choose = (id) => {
     if (!content.organos.some((o) => o.id === id)) return;
     setSelected(id);
-    const v = content.mapa.find((m) =>
-      m.grupos.some((g) => g.origen === id || g.destinos.includes(id)),
-    );
-    if (v) setView(v.id);
+    setView((current) => {
+      const contains = (m) =>
+        m.grupos.some((g) => g.origen === id || g.destinos.includes(id));
+      return contains(content.mapa.find((m) => m.id === current))
+        ? current
+        : content.mapa.find(contains).id;
+    });
   };
   useEffect(() => {
     const hash = () => {
@@ -166,12 +143,8 @@ export default function Movement() {
     <main id="main" className="wrap">
       <div className="page-top">
         <Link href="/">← {t("Elegir estructura", "Choose a structure")}</Link>
-        <span>01 / ME</span>
       </div>
       <section className="page-hero">
-        <p className="eyebrow">
-          TEC ATLAS / {t("MOVIMIENTO ESTUDIANTIL", "STUDENT MOVEMENT")}
-        </p>
         <h1>
           {t(
             "El movimiento estudiantil del ITCR.",
@@ -188,12 +161,10 @@ export default function Movement() {
           <a href="#organizacion">{t("Organización", "Organization")}</a>
           <a href="#asociaciones">{t("Asociaciones", "Associations")}</a>
           <a href="#historia">{t("Historia", "History")}</a>
-          <a href="#fuentes">{t("Fuentes", "Sources")}</a>
         </nav>
       </section>
       <section id="organizacion" className="section">
         <div className="section-title">
-          <span>01 /</span>
           <div>
             <h2>{t("Cómo se organiza", "How it is organized")}</h2>
             <p>
@@ -213,7 +184,16 @@ export default function Movement() {
             <button
               key={m.id}
               aria-pressed={view === m.id}
-              onClick={() => setView(m.id)}
+              onClick={() => {
+                setView(m.id);
+                if (
+                  !m.grupos.some(
+                    (g) =>
+                      g.origen === selected || g.destinos.includes(selected),
+                  )
+                )
+                  setSelected(m.grupos[0].origen);
+              }}
             >
               {lang === "es"
                 ? m.nombre
@@ -221,28 +201,38 @@ export default function Movement() {
             </button>
           ))}
         </div>
-        <div className="relationships">
+        <div
+          className="diagram"
+          aria-label={t("Diagrama de relaciones", "Relationship diagram")}
+        >
           {map.grupos.map((g, i) => (
-            <div className="relationship" key={i}>
-              <button
-                aria-pressed={selected === g.origen}
-                onClick={() => choose(g.origen)}
-              >
-                {name(content.organos.find((o) => o.id === g.origen))}
-              </button>
-              <span>→ {lang === "es" ? g.accion : actions[g.accion]}</span>
-              <div>
-                {g.destinos.map((id) => (
-                  <button
-                    key={id}
-                    aria-pressed={selected === id}
-                    onClick={() => choose(id)}
-                  >
-                    {name(content.organos.find((o) => o.id === id))}
-                  </button>
-                ))}
-              </div>
-            </div>
+            <FlowGroup
+              key={i}
+              source={
+                <button
+                  className="map-node"
+                  aria-pressed={selected === g.origen}
+                  onClick={() => choose(g.origen)}
+                >
+                  {lang === "es"
+                    ? content.organos.find((o) => o.id === g.origen).corto
+                    : name(content.organos.find((o) => o.id === g.origen))}
+                </button>
+              }
+              action={lang === "es" ? g.accion : actions[g.accion]}
+              targets={g.destinos.map((id) => (
+                <button
+                  className="map-node"
+                  key={id}
+                  aria-pressed={selected === id}
+                  onClick={() => choose(id)}
+                >
+                  {lang === "es"
+                    ? content.organos.find((o) => o.id === id).corto
+                    : name(content.organos.find((o) => o.id === id))}
+                </button>
+              ))}
+            />
           ))}
         </div>
         <div
@@ -294,7 +284,6 @@ export default function Movement() {
       </section>
       <section id="asociaciones" className="section">
         <div className="section-title">
-          <span>02 /</span>
           <div>
             <h2>{t("Asociaciones", "Associations")}</h2>
             <p>
@@ -377,7 +366,6 @@ export default function Movement() {
       </section>
       <section id="historia" className="section">
         <div className="section-title">
-          <span>03 /</span>
           <div>
             <h2>{t("Historia", "History")}</h2>
             <p>
@@ -401,27 +389,6 @@ export default function Movement() {
             </li>
           ))}
         </ol>
-      </section>
-      <section id="fuentes" className="section">
-        <div className="section-title">
-          <span>04 /</span>
-          <div>
-            <h2>{t("Fuentes", "Sources")}</h2>
-            <p>
-              {t(
-                "Referencia normativa de 2022. Consultá la versión vigente antes de realizar un trámite.",
-                "Regulatory reference from 2022. Check the current version before taking action.",
-              )}
-            </p>
-          </div>
-        </div>
-        <ul className="source-list">
-          {sources.map(([title, url]) => (
-            <li key={url}>
-              <a href={url}>{title} ↗</a>
-            </li>
-          ))}
-        </ul>
       </section>
     </main>
   );

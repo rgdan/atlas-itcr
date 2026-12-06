@@ -115,14 +115,7 @@ export function Preferences({ children }) {
       </header>
       {children}
       <footer className="wrap footer">
-        <span>
-          TEC Atlas /{" "}
-          {t(
-            "Proyecto estudiantil independiente",
-            "Independent student project",
-          )}
-        </span>
-        <span>ITCR · Costa Rica</span>
+        {t("Sin afiliación con el TEC.", "Not affiliated with TEC.")}
       </footer>
     </Context.Provider>
   );

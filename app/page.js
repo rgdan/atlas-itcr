@@ -16,25 +16,8 @@ export default function Home() {
   }, []);
   return (
     <main id="main" className="wrap home">
-      <div className="eyebrow">
-        <span>01 / {t("Punto de partida", "Starting point")}</span>
-        <span>TEC · COSTA RICA</span>
-      </div>
-      <h1>
-        {t(
-          "Entendé cómo se organiza el TEC.",
-          "Understand how TEC is organized.",
-        )}
-      </h1>
-      <p className="intro">
-        {t(
-          "Dos estructuras, una comunidad. Elegí por dónde querés empezar.",
-          "Two structures, one community. Choose where you want to start.",
-        )}
-      </p>
       <div className="choices">
         <Link className="choice" href="/me/">
-          <span className="number">01 / ME</span>
           <div>
             <h2>{t("Movimiento estudiantil", "Student movement")}</h2>
             <p>
@@ -49,7 +32,6 @@ export default function Home() {
           </span>
         </Link>
         <Link className="choice" href="/tec/">
-          <span className="number">02 / TEC</span>
           <div>
             <h2>{t("Institución TEC", "TEC institution")}</h2>
             <p>
