@@ -1,5 +1,5 @@
 {
-  "name": "itcr-atlas",
+  "name": "atlas-itcr",
   "version": "2.0.0",
   "private": true,
   "packageManager": "pnpm@12.16.1",

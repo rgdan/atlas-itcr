@@ -1,4 +1,4 @@
-# ITCR Atlas
+# Atlas ITCR
 
 Guía estudiantil independiente de la organización del ITCR y su movimiento estudiantil. El sitio ofrece contenido en español e inglés y preferencias de tema claro, oscuro o del sistema.
 

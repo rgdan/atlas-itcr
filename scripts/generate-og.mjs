@@ -1,96 +1,27 @@
-import { createElement as h } from "react";
-import { ImageResponse } from "next/og.js";
-import { writeFile } from "node:fs/promises";
-import assert from "node:assert/strict";
+import { createElement as h } from 'react';
+import { ImageResponse } from 'next/og.js';
+import { writeFile } from 'node:fs/promises';
+import assert from 'node:assert/strict';
 
 const pages = [
-  ["atlas", "ITCR Atlas", "Movimiento estudiantil e institución"],
-  ["me", "Movimiento estudiantil", "Órganos, asociaciones e historia del ITCR"],
-  ["itcr", "Organización del ITCR", "Órganos, escuelas, oficinas y campus"],
+  ['atlas', 'Atlas ITCR', 'Movimiento estudiantil · Institución', '#bec2ff'],
+  ['me', 'Movimiento\nestudiantil', 'Atlas ITCR', '#bec2ff'],
+  ['itcr', 'Organigrama\ninstitucional', 'Atlas ITCR', '#edb86a'],
 ];
-for (const [file, title, subtitle] of pages) {
-  const image = new ImageResponse(
-    h(
-      "div",
-      {
-        style: {
-          width: 1200,
-          height: 630,
-          display: "flex",
-          flexDirection: "column",
-          padding: 64,
-          background: "#f4f7fb",
-          color: "#18263d",
-          fontFamily: "sans-serif",
-        },
-      },
-      h("div", { style: { fontSize: 28, color: "#245fd3" } }, "ITCR Atlas"),
-      h(
-        "div",
-        {
-          style: {
-            display: "flex",
-            position: "relative",
-            height: 180,
-            marginTop: 30,
-          },
-        },
-        h(
-          "svg",
-          { width: 1050, height: 180, viewBox: "0 0 1050 180" },
-          h("path", {
-            d: "M525 60V95M310 95H740M310 95V120M525 95V120M740 95V120",
-            stroke: "#7a90b1",
-            strokeWidth: 3,
-            fill: "none",
-          }),
-          h("rect", {
-            x: 455,
-            y: 10,
-            width: 140,
-            height: 50,
-            rx: 12,
-            fill: "#245fd3",
-          }),
-          ...[240, 455, 670].map((x) =>
-            h("rect", {
-              key: x,
-              x,
-              y: 120,
-              width: 140,
-              height: 50,
-              rx: 12,
-              fill: "#e9f0ff",
-              stroke: "#b8cbed",
-              strokeWidth: 2,
-            }),
-          ),
-        ),
-      ),
-      h(
-        "div",
-        {
-          style: {
-            fontSize: 64,
-            fontWeight: 700,
-            marginTop: 30,
-            lineHeight: 1.1,
-            maxWidth: 1050,
-          },
-        },
-        title,
-      ),
-      h(
-        "div",
-        { style: { fontSize: 29, color: "#53657e", marginTop: 20 } },
-        subtitle,
-      ),
-    ),
-    { width: 1200, height: 630 },
-  );
-  const bytes = Buffer.from(await image.arrayBuffer());
-  assert.equal(bytes.subarray(1, 4).toString(), "PNG");
-  assert.equal(bytes.readUInt32BE(16), 1200);
-  assert.equal(bytes.readUInt32BE(20), 630);
-  await writeFile(new URL(`../public/og/${file}.png`, import.meta.url), bytes);
+for (const [file, title, subtitle, accent] of pages) {
+  const tree = h('svg', { width: 560, height: 560, viewBox: '0 0 560 560', style: { position: 'absolute', right: -25, top: 25 } },
+    h('path', { d: 'M280 38V140H100V290H55M280 140H455V290H515M280 140V390M100 290V460H180M455 290V460H380', fill: 'none', stroke: accent, strokeWidth: 2 }),
+    ...[[280,38],[100,140],[455,140],[55,290],[515,290],[280,390],[180,460],[380,460]].map(([cx,cy], i) => h('circle', { key: i, cx, cy, r: i===0?15:9, fill: i===0?accent:'#171c2d', stroke: accent, strokeWidth: 3 })));
+  const response = new ImageResponse(h('div', { style: { display: 'flex', position: 'relative', width: 1200, height: 630, padding: 64, background: '#171c2d', color: '#f4f4f7', fontFamily: 'sans-serif', flexDirection: 'column' } },
+    h('div', { style: { display:'flex', alignItems:'center', gap:14, fontSize:26, fontWeight:700 } }, h('span', { style:{ width:12,height:12,borderRadius:6,background:accent } }), 'Atlas ITCR'),
+    tree,
+    h('div', { style: { display:'flex', flexDirection:'column', marginTop:'auto', maxWidth:800 } },
+      h('div', { style: { fontSize: file==='atlas'?110:80, letterSpacing:-5, lineHeight:1.05, fontWeight:800, whiteSpace:'pre-wrap' } }, title),
+      h('div', { style: { fontSize:25, marginTop:30, color:'#b8bdcf' } }, subtitle))),
+    { width:1200,height:630 });
+  const bytes=Buffer.from(await response.arrayBuffer());
+  assert.equal(bytes.subarray(1,4).toString(),'PNG');
+  assert.equal(bytes.readUInt32BE(16),1200);
+  assert.equal(bytes.readUInt32BE(20),630);
+  await writeFile(new URL(`../public/og/${file}.png`, import.meta.url),bytes);
 }

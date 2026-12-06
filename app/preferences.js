@@ -25,7 +25,8 @@ export function Preferences({ children }) {
   useEffect(() => {
     try {
       setLang(localStorage.getItem("atlas-language") === "en" ? "en" : "es");
-      setTheme(localStorage.getItem("atlas-theme") || "system");
+      const savedTheme = localStorage.getItem("atlas-theme");
+      setTheme(["light", "dark"].includes(savedTheme) ? savedTheme : "system");
     } catch {}
   }, []);
   useEffect(() => {
@@ -49,7 +50,7 @@ export function Preferences({ children }) {
   useEffect(() => {
     const sync = (e) => {
       if (e.key === "atlas-theme") {
-        const value = e.newValue || "system";
+        const value = ["light", "dark"].includes(e.newValue) ? e.newValue : "system";
         setTheme(value);
         document.querySelector('meta[name="color-scheme"]').content =
           value === "system" ? "light dark" : value;
@@ -73,14 +74,13 @@ export function Preferences({ children }) {
               stroke="currentColor"
               strokeWidth="1.6"
             >
-              <rect x="8" y="2" width="8" height="6" rx="1.5" />
-              <path d="M12 8v5M4 13h16M4 13v3m8-3v3m8-3v3" />
-              <rect x="1" y="16" width="6" height="5" rx="1" />
-              <rect x="9" y="16" width="6" height="5" rx="1" />
-              <rect x="17" y="16" width="6" height="5" rx="1" />
+              <path d="m4 20 8-16 8 16M7 14h10" />
+              <circle cx="4" cy="20" r="2" fill="currentColor" />
+              <circle cx="12" cy="4" r="2" fill="currentColor" />
+              <circle cx="20" cy="20" r="2" fill="currentColor" />
             </svg>
           </span>
-          ITCR Atlas
+          Atlas ITCR
         </Link>
         <div className="header-controls">
           <div className="languages" aria-label={t("Idioma", "Language")}>
