@@ -66,7 +66,21 @@ export function Preferences({ children }) {
       </a>
       <header className="header wrap">
         <Link className="brand" href="/">
-          TEC Atlas<span>↗</span>
+          <span className="brand-mark" aria-hidden="true">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.6"
+            >
+              <rect x="8" y="2" width="8" height="6" rx="1.5" />
+              <path d="M12 8v5M4 13h16M4 13v3m8-3v3m8-3v3" />
+              <rect x="1" y="16" width="6" height="5" rx="1" />
+              <rect x="9" y="16" width="6" height="5" rx="1" />
+              <rect x="17" y="16" width="6" height="5" rx="1" />
+            </svg>
+          </span>
+          TEC Atlas
         </Link>
         <div className="header-controls">
           <div className="languages" aria-label={t("Idioma", "Language")}>

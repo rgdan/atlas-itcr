@@ -12,4 +12,4 @@ GitHub Actions ejecuta pruebas y publica `out/` en GitHub Pages. El flujo toma e
 
 ## Datos y fuentes
 
-`data/contenido.json` contiene los órganos y relaciones del movimiento estudiantil; `data/asociaciones.json` contiene el directorio. Los nombres de usuario de Instagram se validan antes de publicar y los enlaces de asociaciones se derivan de nombre, carrera y sede. Los datos institucionales y su alcance están documentados en [las fuentes del TEC](docs/tec-sources.md). Consultá la normativa vigente antes de realizar trámites.
+`data/contenido.json` contiene los órganos y relaciones del movimiento estudiantil; `data/asociaciones.json` contiene el directorio. Los nombres de usuario de Instagram se validan antes de publicar y los enlaces de asociaciones se derivan de nombre, carrera y sede. El organigrama institucional se muestra completo desde el PDF original, con zoom, desplazamiento y búsqueda. La conversión vectorial y el índice están documentados en [las fuentes del TEC](docs/tec-sources.md). Consultá la normativa vigente antes de realizar trámites.

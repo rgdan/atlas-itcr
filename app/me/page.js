@@ -235,6 +235,12 @@ export default function Movement() {
             />
           ))}
         </div>
+        <p className="diagram-hint">
+          {t(
+            "Deslizá el diagrama hacia los lados para ver todos los órganos.",
+            "Scroll the diagram sideways to see every body.",
+          )}
+        </p>
         <div
           className="organ-detail"
           tabIndex="-1"

@@ -1,5 +1,13 @@
 # TEC institutional structure sources
 
+The website displays the **complete December 2025 chart**, not a reconstructed or reduced tree. `public/diagrams/tec-2025.pdf` is an unchanged copy of the supplied official PDF. `public/diagrams/tec-2025.svg` is a vector conversion of its full page, including all branches, the relationship legend, campus sections, and original credits. The chart retains its official Spanish labels; the surrounding interface and search aliases are bilingual.
+
+`data/tec-chart.json` indexes all 91 organization labels extracted with Poppler `pdftotext -bbox-layout`. The document heading, legend explanations, date, and credits remain in the image but are excluded from unit search. Each index entry stores its original page coordinates so search can highlight the actual label without inventing a reporting relationship. Repeated campus roles include their location in search results.
+
+To replace the source, copy the new PDF, convert the whole page with `pdftocairo -svg`, and regenerate the label coordinates from that same PDF. The image and index must describe the same document. `pnpm test` checks region bounds, bilingual search aliases, and the presence of the complete PDF/SVG assets.
+
+## Supplemental research data
+
 The summary in `data/tec.json` is based on the TEC's institutional organization chart, which states that it was updated in **December 2025**. It is a dated snapshot, not a claim that every unit or reporting relationship has been reverified as of December 2026. The chart is the source for the unit names and their displayed organization. This data includes the principal governance bodies, vice rectorates, selected key offices and units, all 26 legible schools under Docencia, all five legible postgraduate academic areas, and campus/academic-center organization shown in the chart.
 
 The chart distinguishes appointment, external advisory, coordination, functional independence, unit-level dependence, advisory roles, and technical/administrative deconcentration. The node tree captures the clear principal affiliations needed for a readable summary; `relation` records explicit non-hierarchical relationships where useful. Campus and academic-center labels are separate from director roles because the diagram shows them as locations connected through coordination; campus advisory councils are labeled as advisory relationships rather than reporting units. Selected units shown under campus directors are included. Omitted graphical details and small units are not inferred.
