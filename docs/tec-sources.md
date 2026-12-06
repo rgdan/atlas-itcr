@@ -1,6 +1,6 @@
 # ITCR institutional structure
 
-The institutional page uses native node diagrams rendered by the same `FlowGroup` component as the student movement. It does not display a PDF or an image of the source. All labels and relationships are transcribed from the December 2025 chart; this is a dated structure, not a claim of December 2026 currency.
+The institutional page uses native node diagrams. Government is a single connected six-body graph; the other branches use the same relationship diagrams as the student movement. Phone diagrams stack readable nodes vertically. It does not display a PDF or an image of the source. All labels and relationships are transcribed from the December 2025 chart; this is a dated structure, not a claim of December 2026 currency.
 
 `data/tec.json` contains 89 distinct bodies and seven diagram views: government, rectorate, administration, student life, academic affairs, research/outreach, and campuses/centers. All 26 schools, five postgraduate areas, offices, councils, campus units and academic centers shown in the source are represented. Coordination, advisory and functional independence relationships are labeled separately from reporting links.
 
