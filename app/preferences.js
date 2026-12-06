@@ -1,6 +1,7 @@
 "use client";
-import { createContext, useContext, useEffect, useState } from "react";
+import { createContext, useContext, useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 const Context = createContext();
 export const useLanguage = () => useContext(Context);
@@ -20,6 +21,16 @@ const icons = {
   dark: <path d="M20.8 13.1A9 9 0 0 1 10.9 3.2a9 9 0 1 0 9.9 9.9Z" />,
 };
 export function Preferences({ children }) {
+  const pathname = usePathname();
+  const previousPath = useRef(pathname);
+  useEffect(() => {
+    if (previousPath.current !== pathname) {
+      const main = document.querySelector("main");
+      main?.setAttribute("tabindex", "-1");
+      main?.focus({ preventScroll: true });
+    }
+    previousPath.current = pathname;
+  }, [pathname]);
   const [lang, setLang] = useState("es");
   const [theme, setTheme] = useState("system");
   useEffect(() => {
@@ -40,6 +51,8 @@ export function Preferences({ children }) {
   }
   function changeTheme(value) {
     setTheme(value);
+    document.documentElement.style.colorScheme =
+      value === "system" ? "light dark" : value;
     document.querySelector('meta[name="color-scheme"]').content =
       value === "system" ? "light dark" : value;
     try {
@@ -50,8 +63,12 @@ export function Preferences({ children }) {
   useEffect(() => {
     const sync = (e) => {
       if (e.key === "atlas-theme") {
-        const value = ["light", "dark"].includes(e.newValue) ? e.newValue : "system";
+        const value = ["light", "dark"].includes(e.newValue)
+          ? e.newValue
+          : "system";
         setTheme(value);
+        document.documentElement.style.colorScheme =
+          value === "system" ? "light dark" : value;
         document.querySelector('meta[name="color-scheme"]').content =
           value === "system" ? "light dark" : value;
       }

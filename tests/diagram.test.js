@@ -22,3 +22,16 @@ test("all student relationships fit their canvas with stable connector endpoints
   }
   for (const count of [0, -1, 1.5, NaN]) assert.throws(() => flowLayout(count));
 });
+
+test("compact relationship diagrams stack every target inside a phone canvas",()=>{
+  for(const count of [1,3,4,26]){
+    const layout=flowLayout(count,3,120,true);
+    assert.equal(layout.width,320);
+    assert.ok(layout.source.x>=0 && layout.source.x+240<=320);
+    for(const [index,node] of layout.targets.entries()){
+      assert.ok(node.x>=0 && node.x+180<=320);
+      assert.ok(node.y+120<=layout.height);
+      if(index)assert.ok(node.y>=layout.targets[index-1].y+120);
+    }
+  }
+});

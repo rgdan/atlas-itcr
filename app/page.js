@@ -1,69 +1,54 @@
 "use client";
+import { ViewTransition } from "react";
 import Link from "next/link";
 import { useEffect } from "react";
 import { useLanguage } from "./preferences";
 
-function StructurePreview({ institutional = false }) {
-  const { t } = useLanguage();
+function PortalMap({ institution, t }) {
+  const labels = institution
+    ? [
+        t("Asamblea Institucional", "Institutional Assembly"),
+        t("Consejo Institucional", "Institutional Council"),
+        t("Rectoría", "Rector's Office"),
+        t("Vicerrectorías", "Vice-rectorates"),
+        t("Campus y centros", "Campuses & centers"),
+      ]
+    : [
+        t("Estudiantado", "Students"),
+        t("Asamblea Plebiscitaria", "Plebiscitary Assembly"),
+        t("Consejo Ejecutivo", "Executive Council"),
+        t("Consejos regionales", "Regional councils"),
+        t("Fiscalía", "Comptroller"),
+      ];
   return (
-    <svg
-      className="selector-preview"
-      viewBox="0 0 440 250"
-      fill="none"
-      aria-hidden="true"
-    >
-      <path
-        className="preview-line"
-        d="M220 85V126M85 126H355M85 126V161M220 126V161M355 126V161"
-      />
-      <rect
-        className="preview-root"
-        x="150"
-        y="30"
-        width="140"
-        height="55"
-        rx="13"
-      />
-      {[25, 160, 295].map((x) => (
-        <rect
-          className="preview-node"
-          key={x}
-          x={x}
-          y="161"
-          width="120"
-          height="50"
-          rx="11"
+    <div className="portal-map" aria-hidden="true">
+      <svg viewBox="0 0 560 280" fill="none">
+        <path d="M38 30H170Q190 30 190 50V100Q190 120 210 120H350" />
+        <path
+          d={
+            institution
+              ? "M350 120V220Q350 240 330 240H270M350 120V60Q350 40 370 40H470"
+              : "M190 120V220Q190 240 210 240H270M190 120H250Q270 120 270 100V60Q270 40 290 40H470"
+          }
         />
-      ))}
-      <text x="220" y="64" textAnchor="middle">
-        {institutional ? "ITCR" : "ME"}
-      </text>
-      {(institutional
-        ? [
-            t("Docencia", "Teaching"),
-            t("Vida estudiantil", "Student life"),
-            t("Investigación", "Research"),
-          ]
-        : [
-            t("Asambleas", "Assemblies"),
-            t("Consejos", "Councils"),
-            t("Asociaciones", "Associations"),
-          ]
-      ).map((label, index) => (
-        <text
-          className="preview-label"
-          key={label}
-          x={85 + index * 135}
-          y="191"
-          textAnchor="middle"
-        >
-          {label}
-        </text>
-      ))}
-    </svg>
+        {[
+          [38, 30],
+          [190, 120],
+          [350, 120],
+          [270, 240],
+          [470, 40],
+        ].map(([x, y], i) => (
+          <circle key={i} cx={x} cy={y} r={i === 2 ? 11 : 6} />
+        ))}
+      </svg>
+      <span className="portal-station station-one">{labels[0]}</span>
+      <span className="portal-station station-two">{labels[1]}</span>
+      <span className="portal-station station-three">{labels[2]}</span>
+      <span className="portal-station station-four">{labels[3]}</span>
+      <span className="portal-station station-five">{labels[4]}</span>
+    </div>
   );
 }
-
 export default function Home() {
   const { t } = useLanguage();
   useEffect(() => {
@@ -77,45 +62,62 @@ export default function Home() {
       );
   }, []);
   return (
-    <main
-      id="main"
-      className="wrap home"
-      aria-label={t("Elegí una estructura", "Choose a structure")}
-    >
-      <div className="choices">
-        <Link className="choice choice-me" href="/me/">
-          <StructurePreview />
-          <div className="choice-copy">
-            <h1>{t("Movimiento estudiantil", "Student movement")}</h1>
-            <p>
-              {t(
-                "Órganos, asociaciones e historia.",
-                "Bodies, associations and history.",
-              )}
-            </p>
-            <span className="choice-action">
-              {t("Ver organización", "View organization")}{" "}
-              <span aria-hidden="true">→</span>
-            </span>
-          </div>
-        </Link>
-        <Link className="choice choice-tec" href="/itcr/">
-          <StructurePreview institutional />
-          <div className="choice-copy">
-            <h2>{t("Institución ITCR", "ITCR institution")}</h2>
-            <p>
-              {t(
-                "El organigrama institucional completo.",
-                "The complete institutional organization chart.",
-              )}
-            </p>
-            <span className="choice-action">
-              {t("Ver organigrama", "View organization chart")}{" "}
-              <span aria-hidden="true">→</span>
-            </span>
-          </div>
-        </Link>
-      </div>
-    </main>
+    <ViewTransition enter="route-in" exit="route-out" default="none">
+      <main id="main" className="home wrap">
+        <h1 className="sr-only">Atlas ITCR</h1>
+        <div className="portals">
+          <Link href="/me/" className="portal portal-me">
+            <div className="portal-top">
+              <span className="portal-tag">ME</span>
+              <span className="portal-arrow" aria-hidden="true">
+                ↗
+              </span>
+            </div>
+            <h2>
+              {t("Movimiento", "Student")}
+              <br />
+              {t("estudiantil", "movement")}
+            </h2>
+            <PortalMap t={t} />
+            <div className="portal-bottom">
+              <span>
+                {t(
+                  "Órganos · Asociaciones · Historia",
+                  "Bodies · Associations · History",
+                )}
+              </span>
+              <span>
+                {t("Explorar", "Explore")} <span aria-hidden="true">→</span>
+              </span>
+            </div>
+          </Link>
+          <Link href="/itcr/" className="portal portal-itcr">
+            <div className="portal-top">
+              <span className="portal-tag">ITCR</span>
+              <span className="portal-arrow" aria-hidden="true">
+                ↗
+              </span>
+            </div>
+            <h2>
+              {t("La", "The")}
+              <br />
+              {t("institución", "institution")}
+            </h2>
+            <PortalMap institution t={t} />
+            <div className="portal-bottom">
+              <span>
+                {t(
+                  "Gobierno · Escuelas · Campus",
+                  "Governance · Schools · Campuses",
+                )}
+              </span>
+              <span>
+                {t("Explorar", "Explore")} <span aria-hidden="true">→</span>
+              </span>
+            </div>
+          </Link>
+        </div>
+      </main>
+    </ViewTransition>
   );
 }

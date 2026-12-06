@@ -1,20 +1,19 @@
 "use client";
+import { ViewTransition } from "react";
 import { useEffect, useState } from "react";
-import Link from "next/link";
-import FlowGroup from "../flow-group";
+import AtlasExplorer from "../atlas-explorer";
 import { useLanguage } from "../preferences";
 import content from "../../data/contenido.json";
 import translations from "../../data/me-en.json";
 import history from "../../data/history.json";
 import associations from "../../data/asociaciones.json";
+import careers from "../../data/careers-en.json";
 import {
   associationId,
   filterAssociations,
   validateAssociations,
 } from "../../assets/js/directory.js";
-
 const entries = validateAssociations(associations);
-import careers from "../../data/careers-en.json";
 const actions = {
   Elige: "Elects",
   "Elige los directorios": "Elects the boards of",
@@ -25,377 +24,188 @@ const actions = {
   Asesora: "Advises",
   "Da directrices": "Sets guidelines for",
 };
+const nodes = content.organos.map((o) => ({
+  id: o.id,
+  short: o.sigla,
+  name: { es: o.nombre, en: translations[o.id][0] },
+  role: { es: o.rol, en: translations[o.id][1] },
+  powers: { es: o.poderes, en: translations[o.id][2] },
+  articles: o.articulos,
+  instagram: o.instagram,
+}));
+const views = content.mapa.map((v, i) => ({
+  id: v.id,
+  name: { es: v.nombre, en: ["Elections", "Oversight", "Coordination"][i] },
+  groups: v.grupos.map((g) => ({
+    source: g.origen,
+    targets: g.destinos,
+    action: { es: g.accion, en: actions[g.accion] },
+    kind: v.id === "coordinacion" ? "coordination" : "reporting",
+  })),
+}));
+const campuses = [...new Set(entries.map((e) => e.sede))].sort((a, b) =>
+  a.localeCompare(b, "es"),
+);
 export default function Movement() {
   const { lang, t } = useLanguage();
-  const [view, setView] = useState("elecciones");
-  const [selected, setSelected] = useState("ce");
   const [search, setSearch] = useState("");
-  const [sede, setSede] = useState("");
-  const [grouped, setGrouped] = useState(false);
-  const [status, setStatus] = useState("");
-  const organ = content.organos.find((o) => o.id === selected);
-  const map = content.mapa.find((m) => m.id === view);
+  const [campus, setCampus] = useState("");
   const filtered = filterAssociations(
     entries.map((e) => ({
       ...e,
       escuela_o_departamento: `${e.escuela_o_departamento} ${careers[e.carrera] || ""}`,
     })),
-    { search, sede },
+    { search, sede: campus },
   );
-  const name = (o) => (lang === "en" ? translations[o.id][0] : o.nombre);
-  const choose = (id) => {
-    if (!content.organos.some((o) => o.id === id)) return;
-    setSelected(id);
-    setView((current) => {
-      const contains = (m) =>
-        m.grupos.some((g) => g.origen === id || g.destinos.includes(id));
-      return contains(content.mapa.find((m) => m.id === current))
-        ? current
-        : content.mapa.find(contains).id;
-    });
-  };
   useEffect(() => {
-    const hash = () => {
-      let id;
-      try {
-        id = decodeURIComponent(location.hash.slice(1));
-      } catch {
-        return;
-      }
-      if (
-        id.startsWith("organo-") &&
-        content.organos.some((o) => o.id === id.slice(7))
-      ) {
-        choose(id.slice(7));
-        setTimeout(() => {
-          const detail = document.getElementById(id);
-          detail?.scrollIntoView({ block: "center" });
-          detail?.focus({ preventScroll: true });
-        }, 50);
-      }
-      if (id.startsWith("asociacion-")) {
+    const reveal = () => {
+      if (location.hash.startsWith("#asociacion-")) {
         setSearch("");
-        setSede("");
-        setTimeout(() => {
-          const card = document.getElementById(id);
-          card?.scrollIntoView({ block: "center" });
-          card?.focus({ preventScroll: true });
-        }, 50);
+        setCampus("");
+        setTimeout(
+          () =>
+            document
+              .getElementById(location.hash.slice(1))
+              ?.scrollIntoView({ block: "center" }),
+          50,
+        );
       }
     };
-    hash();
-    window.addEventListener("hashchange", hash);
-    return () => window.removeEventListener("hashchange", hash);
+    reveal();
+    window.addEventListener("hashchange", reveal);
+    return () => window.removeEventListener("hashchange", reveal);
   }, []);
-  async function copy(id) {
-    const url = new URL(location.href);
-    url.hash = id;
-    try {
-      if (navigator.clipboard?.writeText)
-        await navigator.clipboard.writeText(url.href);
-      else {
-        const field = document.createElement("textarea");
-        field.value = url.href;
-        field.style.cssText = "position:fixed;opacity:0";
-        document.body.append(field);
-        field.select();
-        const copied = document.execCommand("copy");
-        field.remove();
-        if (!copied) throw new Error("copy failed");
-      }
-      setStatus(t("Enlace copiado.", "Link copied."));
-    } catch {
-      setStatus(t("No se pudo copiar el enlace.", "Could not copy the link."));
-    }
-  }
-  const sites = [...new Set(entries.map((e) => e.sede))].sort((a, b) =>
-    a.localeCompare(b, "es"),
-  );
-  const card = (e) => (
-    <article
-      className="association"
-      id={associationId(e)}
-      key={associationId(e)}
-      tabIndex="-1"
-    >
-      <div className="association-top">
-        <span>{e.sede}</span>
-        <button
-          onClick={() => copy(associationId(e))}
-          aria-label={`${t("Copiar enlace de", "Copy link to")} ${e.nombre}`}
-        >
-          ↗
-        </button>
-      </div>
-      <h3>{e.nombre}</h3>
-      <p>{lang === "en" ? careers[e.carrera] || e.carrera : e.carrera}</p>
-      {!e.activa && <p>{t("Inactiva", "Inactive")}</p>}
-      {e.instagram ? (
-        <a href={`https://instagram.com/${encodeURIComponent(e.instagram)}`}>
-          @{e.instagram} ↗
-        </a>
-      ) : (
-        <span>{t("Instagram sin registrar", "Instagram not listed")}</span>
-      )}
-    </article>
-  );
   return (
-    <main id="main" className="wrap">
-      <div className="page-top">
-        <Link href="/">← {t("Elegir estructura", "Choose a structure")}</Link>
-      </div>
-      <section className="page-hero">
-        <h1>
-          {t(
-            "El movimiento estudiantil del ITCR.",
-            "The ITCR student movement.",
-          )}
-        </h1>
-        <p className="intro">
-          {t(
-            "Órganos, funciones y relaciones del movimiento estudiantil.",
-            "Bodies, functions and relationships of the student movement.",
-          )}
-        </p>
-        <nav className="section-nav" aria-label={t("Secciones", "Sections")}>
-          <a href="#organizacion">{t("Organización", "Organization")}</a>
-          <a href="#asociaciones">{t("Asociaciones", "Associations")}</a>
-          <a href="#historia">{t("Historia", "History")}</a>
-        </nav>
-      </section>
-      <section id="organizacion" className="section">
-        <div className="section-title">
-          <div>
-            <h2>{t("Cómo se organiza", "How it is organized")}</h2>
-            <p>
-              {t(
-                "Elegí una relación y seleccioná un órgano para conocer su función.",
-                "Choose a relationship and select a body to learn about its role.",
-              )}
-            </p>
-          </div>
-        </div>
-        <div
-          className="tabs"
-          role="group"
-          aria-label={t("Relaciones", "Relationships")}
-        >
-          {content.mapa.map((m, i) => (
-            <button
-              key={m.id}
-              aria-pressed={view === m.id}
-              onClick={() => {
-                setView(m.id);
-                if (
-                  !m.grupos.some(
-                    (g) =>
-                      g.origen === selected || g.destinos.includes(selected),
-                  )
-                )
-                  setSelected(m.grupos[0].origen);
-              }}
-            >
-              {lang === "es"
-                ? m.nombre
-                : ["Elections", "Oversight", "Coordination"][i]}
-            </button>
-          ))}
-        </div>
-        <div
-          className="diagram"
-          aria-label={t("Diagrama de relaciones", "Relationship diagram")}
-        >
-          {map.grupos.map((g, i) => (
-            <FlowGroup
-              key={i}
-              source={
-                <button
-                  className="map-node"
-                  aria-pressed={selected === g.origen}
-                  onClick={() => choose(g.origen)}
-                >
-                  {lang === "es"
-                    ? content.organos.find((o) => o.id === g.origen).corto
-                    : name(content.organos.find((o) => o.id === g.origen))}
-                </button>
-              }
-              action={lang === "es" ? g.accion : actions[g.accion]}
-              targets={g.destinos.map((id) => (
-                <button
-                  className="map-node"
-                  key={id}
-                  aria-pressed={selected === id}
-                  onClick={() => choose(id)}
-                >
-                  {lang === "es"
-                    ? content.organos.find((o) => o.id === id).corto
-                    : name(content.organos.find((o) => o.id === id))}
-                </button>
-              ))}
-            />
-          ))}
-        </div>
-        <p className="diagram-hint">
-          {t(
-            "Deslizá el diagrama hacia los lados para ver todos los órganos.",
-            "Scroll the diagram sideways to see every body.",
-          )}
-        </p>
-        <div
-          className="organ-detail"
-          tabIndex="-1"
-          aria-live="polite"
-          id={`organo-${organ.id}`}
-        >
-          <div>
-            <span className="label">
-              {t("ÓRGANO SELECCIONADO", "SELECTED BODY")} /{" "}
-              {organ.sigla || "ME"}
-            </span>
-            <h3>{name(organ)}</h3>
-            <p>{lang === "es" ? organ.rol : translations[organ.id][1]}</p>
-            {organ.instagram?.map((profile) => (
-              <a
-                key={profile.usuario}
-                href={`https://instagram.com/${profile.usuario}`}
-              >
-                {profile.nombre} ↗
-              </a>
-            ))}
-          </div>
-          <div>
-            <span className="label">{t("FUNCIONES", "FUNCTIONS")}</span>
-            <ul>
-              {(lang === "es" ? organ.poderes : translations[organ.id][2]).map(
-                (p) => (
-                  <li key={p}>{p}</li>
-                ),
-              )}
-            </ul>
-            <p className="label">
-              {t("ARTÍCULOS", "ARTICLES")} {organ.articulos}
-            </p>
-          </div>
-        </div>
-        <details className="index">
-          <summary>{t("Ver todos los órganos", "See all bodies")}</summary>
-          <div>
-            {content.organos.map((o) => (
-              <button key={o.id} onClick={() => choose(o.id)}>
-                {name(o)} ↗
-              </button>
-            ))}
-          </div>
-        </details>
-      </section>
-      <section id="asociaciones" className="section">
-        <div className="section-title">
-          <div>
-            <h2>{t("Asociaciones", "Associations")}</h2>
-            <p>
-              {t(
-                "Las asociaciones de carrera integran la Federación de Estudiantes.",
-                "Degree associations make up the Student Federation.",
-              )}
-            </p>
-          </div>
-        </div>
-        <div className="filters">
-          <label>
-            {t("Nombre o carrera", "Name or degree")}
-            <input
-              type="search"
-              value={search}
-              onChange={(e) => setSearch(e.target.value)}
-              placeholder={t("Buscar asociación…", "Search associations…")}
-            />
-          </label>
-          <label>
-            {t("Sede", "Campus")}
-            <select value={sede} onChange={(e) => setSede(e.target.value)}>
-              <option value="">{t("Todas las sedes", "All campuses")}</option>
-              {sites.map((s) => (
-                <option key={s}>{s}</option>
-              ))}
-            </select>
-          </label>
-          <div
-            className="tabs"
-            role="group"
-            aria-label={t("Vista del directorio", "Directory view")}
+    <ViewTransition enter="route-in" exit="route-out" default="none">
+      <main id="main">
+        <AtlasExplorer mode="me" nodes={nodes} views={views} initial="ce">
+          <nav
+            className="section-nav"
+            aria-label={t("Movimiento estudiantil", "Student movement")}
           >
-            <button aria-pressed={!grouped} onClick={() => setGrouped(false)}>
-              {t("Todas juntas", "All together")}
-            </button>
-            <button aria-pressed={grouped} onClick={() => setGrouped(true)}>
-              {t("Por sede", "By campus")}
-            </button>
-          </div>
-        </div>
-        <div className="results-bar">
-          <p role="status">
-            {filtered.length} {t("asociaciones", "associations")}
-          </p>
-          {(search || sede) && (
-            <button
-              onClick={() => {
-                setSearch("");
-                setSede("");
-              }}
-            >
-              {t("Limpiar filtros", "Clear filters")}
-            </button>
-          )}
-        </div>
-        <p role="status">
-          {status ||
-            (!filtered.length
-              ? t(
-                  "No hay coincidencias. Probá otra búsqueda.",
-                  "No matches. Try another search.",
-                )
-              : "")}
-        </p>
-        {grouped ? (
-          sites.map((s) => {
-            const group = filtered.filter((e) => e.sede === s);
-            return group.length ? (
-              <div key={s}>
-                <h3 className="campus">{s}</h3>
-                <div className="association-grid">{group.map(card)}</div>
-              </div>
-            ) : null;
-          })
-        ) : (
-          <div className="association-grid">{filtered.map(card)}</div>
-        )}
-      </section>
-      <section id="historia" className="section">
-        <div className="section-title">
-          <div>
-            <h2>{t("Historia", "History")}</h2>
+            <a href="#organizacion">{t("Diagrama", "Diagram")}</a>
+            <a href="#asociaciones">{t("Asociaciones", "Associations")}</a>
+            <a href="#historia">{t("Historia", "History")}</a>
+          </nav>
+        </AtlasExplorer>
+        <section className="directory wrap" id="asociaciones">
+          <div className="section-heading">
+            <h2>
+              {t("Asociaciones", "Associations")}
+              <span className="heading-dot">.</span>
+            </h2>
             <p>
               {t(
-                "Reconocimiento profesional y participación estudiantil.",
-                "Professional recognition and student participation.",
+                "Encontrá tu asociación de carrera.",
+                "Find your degree association.",
               )}
             </p>
           </div>
-        </div>
-        <ol className="timeline">
-          {history.map((item) => (
-            <li key={item.date}>
-              <span>
-                {item.date === "2026" ? t("Actualidad", "Today") : item.date}
-              </span>
-              <div>
-                <h3>{item[lang][0]}</h3>
-                <p>{item[lang][1]}</p>
-              </div>
-            </li>
-          ))}
-        </ol>
-      </section>
-    </main>
+          <div className="directory-tools">
+            <label>
+              {t("Carrera o asociación", "Degree or association")}
+              <input
+                type="search"
+                value={search}
+                onChange={(e) => setSearch(e.target.value)}
+                placeholder={t(
+                  "Buscar en el directorio…",
+                  "Search the directory…",
+                )}
+              />
+            </label>
+            <label>
+              {t("Campus o centro", "Campus or center")}
+              <select
+                value={campus}
+                onChange={(e) => setCampus(e.target.value)}
+              >
+                <option value="">{t("Todos", "All")}</option>
+                {campuses.map((c) => (
+                  <option key={c}>{c}</option>
+                ))}
+              </select>
+            </label>
+            <span role="status">
+              {filtered.length} {t("asociaciones", "associations")}
+            </span>
+          </div>
+          <div className="association-list">
+            {filtered.map((e) => (
+              <article
+                className="association"
+                id={associationId(e)}
+                key={associationId(e)}
+                tabIndex="-1"
+              >
+                <div className="association-name">
+                  <h3>
+                    {e.nombre === "Nombre por confirmar"
+                      ? t("Nombre no registrado", "Name not listed")
+                      : e.nombre}
+                  </h3>
+                  <span>
+                    {e.sede}
+                    {!e.activa && ` · ${t("Inactiva", "Inactive")}`}
+                  </span>
+                </div>
+                <p>
+                  {lang === "en" ? careers[e.carrera] || e.carrera : e.carrera}
+                </p>
+                {e.instagram ? (
+                  <a
+                    href={`https://instagram.com/${encodeURIComponent(e.instagram)}`}
+                    aria-label={`@${e.instagram}, ${e.nombre} Instagram`}
+                  >
+                    @{e.instagram}
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                ) : (
+                  <span className="unlisted">
+                    {t("Sin Instagram registrado", "Instagram not listed")}
+                  </span>
+                )}
+              </article>
+            ))}
+          </div>
+          {!filtered.length && (
+            <p className="empty-state">
+              {t(
+                "No hay asociaciones con esos filtros.",
+                "No associations match these filters.",
+              )}
+            </p>
+          )}
+        </section>
+        <section className="history wrap" id="historia">
+          <div className="section-heading">
+            <h2>
+              {t("Historia", "History")}
+              <span className="heading-dot">.</span>
+            </h2>
+            <p>
+              {t(
+                "La representación se construyó en las aulas y en las calles.",
+                "Representation was built in classrooms and on the streets.",
+              )}
+            </p>
+          </div>
+          <div className="timeline">
+            {history.map((event, i) => (
+              <article className="history-event" key={event.date}>
+                <div className="event-date">
+                  <span>{event.date}</span>
+                  <span className="event-point" aria-hidden="true" />
+                </div>
+                <div>
+                  <h3>{event[lang][0]}</h3>
+                  <p>{event[lang][1]}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+      </main>
+    </ViewTransition>
   );
 }

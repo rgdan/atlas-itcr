@@ -22,12 +22,23 @@ export default function Layout({ children }) {
         <meta name="color-scheme" content="light dark" />
         <script
           dangerouslySetInnerHTML={{
-            __html: `try{var t=localStorage.getItem('atlas-theme');if(t==='light'||t==='dark')document.querySelector('meta[name="color-scheme"]').content=t;var l=localStorage.getItem('atlas-language');if(l==='en')document.documentElement.lang=l}catch(e){}`,
+            __html: `try{var t=localStorage.getItem('atlas-theme');if(t==='light'||t==='dark'){document.querySelector('meta[name="color-scheme"]').content=t;document.documentElement.style.colorScheme=t;}var l=localStorage.getItem('atlas-language');if(l==='en')document.documentElement.lang=l}catch(e){}`,
           }}
         />
       </head>
       <body>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebSite", name: "Atlas ITCR", url: siteUrl, inLanguage: ["es", "en"] }).replace(/</g, "\\u003c") }} />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "WebSite",
+              name: "Atlas ITCR",
+              url: siteUrl,
+              inLanguage: ["es", "en"],
+            }).replace(/</g, "\\u003c"),
+          }}
+        />
         <Preferences>{children}</Preferences>
       </body>
     </html>
