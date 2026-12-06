@@ -1,50 +1,15 @@
-<div align="center">
-  <img src="assets/favicon.svg" alt="" width="48" height="48">
-  <h1>ME ITCR</h1>
-  <p>Movimiento estudiantil del Instituto Tecnológico de Costa Rica.</p>
-  <p>Organización · Asociaciones · Historia</p>
-</div>
+# TEC Atlas
 
-![Vista del sitio en tema oscuro: introducción y diagrama de la organización estudiantil.](docs/screenshot.png)
+Guía estudiantil independiente de la organización del TEC y su movimiento estudiantil. El sitio ofrece contenido en español e inglés y preferencias de tema claro, oscuro o del sistema.
 
-Una guía para conocer los órganos del movimiento estudiantil y consultar la historia del movimiento. Proyecto estudiantil, no oficial.
+## Desarrollo
 
-HTML, CSS y JavaScript, sin dependencias de producción. Incluye temas claro y oscuro, un diagrama interactivo y búsqueda de asociaciones por nombre, carrera, escuela o sede.
+Requiere Node.js 22 y pnpm. Ejecutá `pnpm install`, `pnpm dev` y abrí la dirección indicada. `pnpm test` valida el directorio y sus relaciones; `pnpm build` genera el sitio estático en `out/`. Para revisarlo localmente, ejecutá `pnpm serve` después de compilar.
 
-## Abrir en su computadora
+## Publicación
 
-Use pnpm 12.16.1.
+GitHub Actions ejecuta pruebas y publica `out/` en GitHub Pages. El flujo toma el nombre del repositorio para `NEXT_PUBLIC_BASE_PATH` y el propietario para `NEXT_PUBLIC_SITE_URL`. Para compilar para otro destino, definí esas variables: por ejemplo, `NEXT_PUBLIC_BASE_PATH=/repositorio NEXT_PUBLIC_SITE_URL=https://usuario.github.io pnpm build`. Para una página en la raíz del dominio, dejá `NEXT_PUBLIC_BASE_PATH` vacío. El archivo `.nojekyll` permite servir los recursos de Next.js.
 
-```sh
-pnpm install
-pnpm serve
-```
+## Datos y fuentes
 
-Abra <http://localhost:4173>.
-
-## Dónde editar
-
-| Archivo | Contenido |
-| --- | --- |
-| [`data/asociaciones.json`](data/asociaciones.json) | Asociaciones, carreras, sedes y perfiles de Instagram. |
-| [`data/contenido.json`](data/contenido.json) | Órganos, relaciones y perfiles de la Federación. |
-| [`index.html`](index.html) | Estructura e historia. |
-| [`assets/css/styles.css`](assets/css/styles.css) | Paleta, temas y diseño adaptable. |
-| [`assets/js/`](assets/js/) | Diagrama, directorio y cambio de tema. |
-
-En las asociaciones, escriba el usuario de Instagram sin `@` y deje los datos desconocidos como `""`.
-
-## Pruebas
-
-```sh
-pnpm test
-```
-
-## Publicar en GitHub Pages
-
-En el repositorio, seleccione **Settings → Pages → Build and deployment → Source → GitHub Actions**.
-
-El [flujo de despliegue](.github/workflows/deploy-pages.yml) ejecuta las pruebas y publica el sitio con cada push a `main`. También puede ejecutarlo desde **Actions → Deploy to GitHub Pages → Run workflow**.
-
-Solo se publican `index.html`, `assets/` y `data/`.
-
+`data/contenido.json` contiene los órganos y relaciones del movimiento estudiantil; `data/asociaciones.json` contiene el directorio. Los nombres de usuario de Instagram se validan antes de publicar y los enlaces de asociaciones se derivan de nombre, carrera y sede. Los datos institucionales y su alcance están documentados en [las fuentes del TEC](docs/tec-sources.md). Consultá la normativa vigente antes de realizar trámites.
