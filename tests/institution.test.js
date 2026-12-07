@@ -9,7 +9,7 @@ const source = JSON.parse(
   await readFile(new URL("../data/tec-chart.json", import.meta.url)),
 );
 const evidence = JSON.parse(
-  await readFile(new URL("../docs/tec-evidence.json", import.meta.url)),
+  await readFile(new URL("../data/tec-evidence.json", import.meta.url)),
 );
 
 test("every label in the institutional chart is represented by a native diagram node", () => {

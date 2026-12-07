@@ -2,7 +2,7 @@
 
 The institutional page uses interactive node diagrams for 110 bodies and units across seven views. The structure combines the original institutional inventory with additional units verified against ITCR material; it should not be treated as a complete inventory of every unit.
 
-`data/tec.json` contains the website's names, descriptions, links and diagram relationships. Research records are kept separately in `docs/tec-evidence.json`, keyed by node ID. `data/tec-chart.json` retains the original label inventory for regression tests. The interface supports Spanish and English.
+`data/tec.json` contains the website's names, descriptions, links and diagram relationships. Research records are kept separately in `data/tec-evidence.json`, keyed by node ID. `data/tec-chart.json` retains the original label inventory for regression tests. The interface supports Spanish and English.
 
 The additional units include six under Servicios Generales, units in procurement, finance, maintenance and human resources, and postgraduate units attached to individual schools. The Dirección de Posgrado's academic areas are distinct from those school units. DOCINADE is an academic area, not a listing of every postgraduate program. The sources for each addition are recorded in `tec-evidence.json`.
 

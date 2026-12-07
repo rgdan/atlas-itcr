@@ -16,7 +16,7 @@ test('English content covers every student body and degree', async () => {
 
 test('institutional tree has valid bilingual nodes, sources and no cycles', async () => {
   const data = await read('tec');
-  const evidence = JSON.parse(await readFile(new URL('../docs/tec-evidence.json', import.meta.url)));
+  const evidence = JSON.parse(await readFile(new URL('../data/tec-evidence.json', import.meta.url)));
   const nodes = new Map(data.nodes.map(node => [node.id, node]));
   const sources = new Set(evidence.sources.map(source => source.id));
   assert.equal(nodes.size, data.nodes.length);
@@ -46,7 +46,7 @@ test('institutional tree has valid bilingual nodes, sources and no cycles', asyn
 
 test('institutional abbreviations have official evidence and identify the correct bodies', async () => {
   const { nodes } = await read('tec');
-  const evidence = JSON.parse(await readFile(new URL('../docs/tec-evidence.json', import.meta.url)));
+  const evidence = JSON.parse(await readFile(new URL('../data/tec-evidence.json', import.meta.url)));
   for (const node of nodes) {
     if (!node.short) {
       assert.ok(!evidence.nodes[node.id].shortSource, node.id);
