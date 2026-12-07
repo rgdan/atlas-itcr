@@ -69,6 +69,11 @@
       "id": "posgrado-materiales",
       "title": "posgrado-materiales",
       "url": "https://www.tec.ac.cr/reglamento-funcionamiento-unidad-interna-posgrado-escuela-ciencia-ingenieria-materiales-uip-ecim"
+    },
+    {
+      "id": "posgrado-dual",
+      "title": "Organización de los programas de posgrado",
+      "url": "https://www.tec.ac.cr/sites/default/files/media/doc/minuta-n-433-2025.pdf"
     }
   ],
   "nodes": {
@@ -688,7 +693,8 @@
     "direccion-postgrados": {
       "roleSource": "https://www.tec.ac.cr/organizacion-vicerrectoria-investigacion-extension",
       "sourceIds": [
-        "chart-2025"
+        "chart-2025",
+        "posgrado-dual"
       ],
       "sourceLabels": [
         "pdf-88"
@@ -713,7 +719,7 @@
       ]
     },
     "doctorado-docinade": {
-      "roleSource": "https://www.tec.ac.cr/sites/default/files/media/doc/itcr-una-uned-docinade_postgrados2019-08-22-090822%20%281%29.pdf#page=2",
+      "roleSource": "https://www.tec.ac.cr/sobre-maestria-ciencia-tecnologia-sostenibilidad",
       "sourceIds": [
         "chart-2025"
       ],

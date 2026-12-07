@@ -939,13 +939,13 @@
       "id": "direccion-postgrados",
       "website": "https://www.tec.ac.cr/posgrados",
       "role": {
-        "es": "Coordina los programas de posgrado y apoya su admisión, gestión académica y aseguramiento de la calidad.",
-        "en": "Coordinates postgraduate programs and supports admissions, academic management and quality assurance."
+        "es": "Coordina los posgrados del ITCR. Las áreas académicas de posgrado están adscritas a esta Dirección; las unidades internas de posgrado pertenecen a sus respectivas escuelas.",
+        "en": "Coordinates postgraduate studies across ITCR. Postgraduate academic areas report to this directorate; internal postgraduate units belong to their respective schools."
       },
       "parentId": "vicerrectoria-investigacion-extension",
       "kind": "direction",
       "name": {
-        "es": "Dirección de Postgrados",
+        "es": "Dirección de Posgrado",
         "en": "Graduate Studies Directorate"
       }
     },
@@ -958,7 +958,7 @@
       "parentId": null,
       "kind": "council",
       "name": {
-        "es": "Consejo de Postgrados",
+        "es": "Consejo de Posgrado",
         "en": "Graduate Studies Council"
       }
     },
@@ -978,10 +978,9 @@
     },
     {
       "id": "doctorado-docinade",
-      "website": "https://www.tec.ac.cr/doctorado-ciencias-naturales-desarrollo",
       "role": {
-        "es": "Forma investigadores de alto nivel en ciencias naturales y áreas relacionadas mediante un posgrado interuniversitario del ITCR, la UNA y la UNED.",
-        "en": "Trains high-level researchers in natural and related sciences through a joint postgraduate program of ITCR, UNA and UNED."
+        "es": "Coordina el Doctorado en Ciencias Naturales para el Desarrollo y participa en la Maestría en Ciencia y Tecnología para la Sostenibilidad.",
+        "en": "Coordinates the Doctorate in Natural Sciences for Development and participates in the Master’s in Science and Technology for Sustainability."
       },
       "parentId": "direccion-postgrados",
       "kind": "academic-area",
@@ -1849,8 +1848,8 @@
             "area-analitica-negocio"
           ],
           "accion": {
-            "es": "Áreas de posgrado",
-            "en": "Graduate academic areas"
+            "es": "Áreas académicas adscritas",
+            "en": "Affiliated academic areas"
           },
           "tipo": "reporting"
         },
