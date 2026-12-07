@@ -30,6 +30,11 @@
   "nodes": [
     {
       "id": "asamblea-institucional",
+      "role": {
+        "es": "Ejerce la máxima autoridad institucional mediante la Asamblea Institucional Plebiscitaria y la Asamblea Institucional Representativa; esta última define políticas generales y reforma e interpreta el Estatuto Orgánico.",
+        "en": "Exercises the institution’s highest authority through the Plebiscitary and Representative Institutional Assemblies; the latter sets general policies and amends and interprets the Organic Statute."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": null,
       "kind": "governance",
       "name": {
@@ -41,6 +46,11 @@
     },
     {
       "id": "consejo-institucional",
+      "role": {
+        "es": "Fija directrices para orientar y fiscalizar la ejecución de las políticas generales definidas por la AIR; aprueba planes, presupuesto y reglamentos, y decide asuntos académicos y organizativos que le asigna el Estatuto.",
+        "en": "Sets directions to guide and oversee implementation of general policies defined by the Representative Assembly; approves plans, budgets and regulations, and decides academic and organizational matters assigned by the Statute."
+      },
+      "roleSource": "https://www.tec.ac.cr/consejo-institucional",
       "short": "CI",
       "shortSource": "https://www.tec.ac.cr/admision-restringida",
       "parentId": "asamblea-institucional",
@@ -54,6 +64,11 @@
     },
     {
       "id": "secretaria-consejo",
+      "role": {
+        "es": "Brinda apoyo administrativo y documental al Consejo Institucional y sus sesiones.",
+        "en": "Provides administrative and records support for the Institutional Council and its proceedings."
+      },
+      "roleSource": "https://www.tec.ac.cr/consejo-institucional",
       "parentId": "consejo-institucional",
       "kind": "office",
       "name": {
@@ -65,6 +80,11 @@
     },
     {
       "id": "tribunal-institucional-electoral",
+      "role": {
+        "es": "Organiza y fiscaliza las elecciones y consultas institucionales conforme a la normativa electoral.",
+        "en": "Organizes and oversees institutional elections and referenda under the electoral rules."
+      },
+      "roleSource": "https://www.tec.ac.cr/tribunal-institucional-electoral",
       "short": "TIE",
       "shortSource": "https://tec.ac.cr/tribunal-institucional-electoral",
       "parentId": "consejo-institucional",
@@ -78,6 +98,11 @@
     },
     {
       "id": "auditoria-interna",
+      "role": {
+        "es": "Realiza auditoría interna independiente y asesora sobre controles y rendición de cuentas institucional.",
+        "en": "Conducts independent internal audit and advises on institutional controls and accountability."
+      },
+      "roleSource": "https://www.tec.ac.cr/reglamento-organizacion-funcionamiento-auditoria-interna-instituto-tecnologico-costa-rica",
       "parentId": "consejo-institucional",
       "kind": "office",
       "name": {
@@ -89,6 +114,11 @@
     },
     {
       "id": "rectoria",
+      "role": {
+        "es": "Dirige la administración ejecutiva institucional, representa a la institución y ejecuta acuerdos de sus órganos de gobierno.",
+        "en": "Leads the institution’s executive administration, represents the institution and implements governing-body decisions."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "consejo-institucional",
       "kind": "executive",
       "name": {
@@ -100,6 +130,11 @@
     },
     {
       "id": "consejo-rectoria",
+      "role": {
+        "es": "Coordina la gestión ejecutiva y asesora a la persona rectora en los asuntos sometidos al Consejo.",
+        "en": "Coordinates executive work and advises the Rector on matters brought before the council."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "rectoria",
       "kind": "governance",
       "name": {
@@ -111,6 +146,11 @@
     },
     {
       "id": "planificacion-institucional",
+      "role": {
+        "es": "Apoya la planificación institucional, el desarrollo organizacional y el seguimiento de planes.",
+        "en": "Supports institutional planning, organizational development and monitoring of plans."
+      },
+      "roleSource": "https://www.tec.ac.cr/oficina-planificacion-institucional-opi-0",
       "short": "OPI",
       "shortSource": "https://www.tec.ac.cr/oficina-planificacion-institucional-opi-0",
       "parentId": "rectoria",
@@ -124,6 +164,11 @@
     },
     {
       "id": "tic",
+      "role": {
+        "es": "Administra los servicios y la infraestructura institucional de tecnologías de información y comunicación.",
+        "en": "Manages institutional information and communications technology services and infrastructure."
+      },
+      "roleSource": "https://www.tec.ac.cr/departamento-administracion-tecnologias-informacion-comunicaciones-datic",
       "short": "DATIC",
       "shortSource": "https://www.tec.ac.cr/departamento-administracion-tecnologias-informacion-comunicaciones-datic",
       "parentId": "rectoria",
@@ -137,6 +182,11 @@
     },
     {
       "id": "comunicacion-mercadeo",
+      "role": {
+        "es": "Coordina la comunicación y el mercadeo internos y externos para apoyar la imagen institucional y la transferencia de conocimiento.",
+        "en": "Coordinates internal and external communications and marketing to support the institution’s public image and knowledge transfer."
+      },
+      "roleSource": "https://www.tec.ac.cr/oficina-comunicacion-mercadeo/quienes-somos",
       "short": "OCM",
       "shortSource": "https://www.tec.ac.cr/oficina-comunicacion-mercadeo/quienes-somos",
       "parentId": "rectoria",
@@ -150,6 +200,11 @@
     },
     {
       "id": "ingenieria",
+      "role": {
+        "es": "Coordina la planificación técnica, el diseño y la supervisión de proyectos de infraestructura institucional.",
+        "en": "Coordinates technical planning, design and oversight of institutional infrastructure projects."
+      },
+      "roleSource": "https://www.tec.ac.cr/oficina-ingenieria",
       "parentId": "rectoria",
       "kind": "office",
       "name": {
@@ -161,6 +216,11 @@
     },
     {
       "id": "asesoria-legal",
+      "role": {
+        "es": "Asesora jurídicamente a las autoridades y dependencias en asuntos institucionales.",
+        "en": "Provides legal advice to institutional authorities and units on institutional matters."
+      },
+      "roleSource": "https://www.tec.ac.cr/oficina-asesoria-legal",
       "parentId": "rectoria",
       "kind": "office",
       "name": {
@@ -172,6 +232,11 @@
     },
     {
       "id": "equidad-genero",
+      "role": {
+        "es": "Promueve la equidad de género y brinda orientación y atención ante discriminación y violencia por razones de género.",
+        "en": "Promotes gender equity and provides guidance and action on gender-based discrimination and violence."
+      },
+      "roleSource": "https://www.tec.ac.cr/oficina-equidad-genero",
       "short": "OEG",
       "shortSource": "https://www.tec.ac.cr/oficina-equidad-genero-celebra-25-anos-construyendo-igualdad",
       "parentId": "rectoria",
@@ -185,6 +250,11 @@
     },
     {
       "id": "acoso-laboral",
+      "role": {
+        "es": "Investiga denuncias de acoso laboral conforme al procedimiento institucional.",
+        "en": "Investigates workplace harassment complaints under the institutional procedure."
+      },
+      "roleSource": "https://www.tec.ac.cr/unecal",
       "short": "UNECAL",
       "shortSource": "https://www.tec.ac.cr/unecal",
       "parentId": "rectoria",
@@ -198,6 +268,11 @@
     },
     {
       "id": "vicerrectoria-administracion",
+      "role": {
+        "es": "Planifica, dirige y evalúa los servicios y recursos administrativos bajo su competencia.",
+        "en": "Plans, directs and evaluates administrative services and resources under its authority."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "short": "VAD",
       "shortSource": "https://www.tec.ac.cr/sites/default/files/media/doc/eval-pao-junio-25.pdf#page=34",
       "parentId": "rectoria",
@@ -211,6 +286,11 @@
     },
     {
       "id": "consejo-vra",
+      "role": {
+        "es": "Asesora a la persona vicerrectora, coordina las actividades de la Vicerrectoría y atiende consultas de órganos superiores.",
+        "en": "Advises the Vice Rector, coordinates the Vice Rectorate’s activities and responds to queries from senior bodies."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "vicerrectoria-administracion",
       "kind": "governance",
       "name": {
@@ -222,6 +302,11 @@
     },
     {
       "id": "financiero-contable",
+      "role": {
+        "es": "Gestiona la contabilidad institucional, la información financiera, la ejecución presupuestaria y los pagos.",
+        "en": "Manages institutional accounting, financial reporting, budget execution and payments."
+      },
+      "roleSource": "https://www.tec.ac.cr/departamento-financiero-contable",
       "short": "DFC",
       "shortSource": "https://www.tec.ac.cr/sites/default/files/media/doc/s3434-art-11-creacion-plazas-2026-fees-sci-1038-2025.pdf#page=18",
       "parentId": "vicerrectoria-administracion",
@@ -235,6 +320,11 @@
     },
     {
       "id": "talento-humano",
+      "role": {
+        "es": "Administra procesos de gestión de personas, incluidos selección, expedientes laborales, remuneraciones y desarrollo del personal.",
+        "en": "Administers human-resource processes, including recruitment, employment records, compensation and staff development."
+      },
+      "roleSource": "https://www.tec.ac.cr/departamento-gestion-talento-humano",
       "short": "GTH",
       "shortSource": "https://tec.ac.cr/hoyeneltec/2025/06/02/tec-celebra-50-anos-su-departamento-gestion-talento-humano",
       "parentId": "vicerrectoria-administracion",
@@ -248,6 +338,11 @@
     },
     {
       "id": "aprovisionamiento",
+      "role": {
+        "es": "Gestiona las compras institucionales y los procesos de contratación y proveedores.",
+        "en": "Conducts institutional procurement and manages purchasing and supplier processes."
+      },
+      "roleSource": "https://www.tec.ac.cr/departamento-aprovisionamiento",
       "parentId": "vicerrectoria-administracion",
       "kind": "department",
       "name": {
@@ -259,6 +354,11 @@
     },
     {
       "id": "mantenimiento",
+      "role": {
+        "es": "Planifica y mantiene edificios, instalaciones y equipos de los campus y centros atendidos, mediante labores preventivas y correctivas.",
+        "en": "Plans and maintains buildings, facilities and equipment at the campuses and centers it serves through preventive and corrective work."
+      },
+      "roleSource": "https://www.tec.ac.cr/departamento-administracion-mantenimiento",
       "parentId": "vicerrectoria-administracion",
       "kind": "department",
       "name": {
@@ -270,6 +370,11 @@
     },
     {
       "id": "servicios-generales",
+      "role": {
+        "es": "Brinda servicios operativos comunes, incluidos transporte, seguridad, limpieza y logística.",
+        "en": "Provides shared operational services, including transport, security, cleaning and logistics."
+      },
+      "roleSource": "https://www.tec.ac.cr/departamento-servicios-generales",
       "parentId": "vicerrectoria-administracion",
       "kind": "department",
       "name": {
@@ -281,6 +386,11 @@
     },
     {
       "id": "gestion-ambiental",
+      "role": {
+        "es": "Diseña y ejecuta programas de gestión ambiental, seguridad laboral y regencia química institucional.",
+        "en": "Designs and carries out programs for environmental management, occupational safety and institutional chemical oversight."
+      },
+      "roleSource": "https://www.tec.ac.cr/unidad-institucional-gestion-ambiental-seguridad-laboral-gasel",
       "short": "GASEL",
       "shortSource": "https://www.tec.ac.cr/reglamento-administracion-bienes-instituto-tecnologico-costa-rica-1",
       "parentId": "vicerrectoria-administracion",
@@ -294,6 +404,11 @@
     },
     {
       "id": "vicerrectoria-vida-estudiantil",
+      "role": {
+        "es": "Coordina la vida estudiantil y los servicios de apoyo académico que favorecen el acceso, bienestar y éxito del estudiantado.",
+        "en": "Coordinates student life and academic support services that promote student access, wellbeing and success."
+      },
+      "roleSource": "https://www.tec.ac.cr/vicerrectoria-vida-estudiantil-servicios-academicos",
       "short": "VIESA",
       "shortSource": "https://www.tec.ac.cr/vicerrectoria-vida-estudiantil-servicios-academicos",
       "parentId": "rectoria",
@@ -307,6 +422,11 @@
     },
     {
       "id": "consejo-viesa",
+      "role": {
+        "es": "Procura que los servicios estudiantiles y el apoyo a la gestión académica favorezcan la formación integral; promueve la participación estudiantil en las políticas de la Vicerrectoría.",
+        "en": "Ensures student services and academic support foster holistic education; promotes student participation in the Vice Rectorate’s policies."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "vicerrectoria-vida-estudiantil",
       "kind": "governance",
       "name": {
@@ -318,6 +438,11 @@
     },
     {
       "id": "admision-registro",
+      "role": {
+        "es": "Administra la admisión, matrícula, expedientes académicos y trámites estudiantiles relacionados.",
+        "en": "Administers admission, enrollment, academic records and related student procedures."
+      },
+      "roleSource": "https://www.tec.ac.cr/admision-registro-0",
       "short": "DAR",
       "shortSource": "https://www.tec.ac.cr/sites/default/files/media/doc/manual-documentos-de-primer-ingreso-2027.pdf#page=1",
       "parentId": "vicerrectoria-vida-estudiantil",
@@ -331,6 +456,11 @@
     },
     {
       "id": "orientacion-psicologia",
+      "role": {
+        "es": "Desarrolla acciones de formación integral, investigación educativa y sociocultural, y programas de atracción, admisión, permanencia, graduación y equiparación de oportunidades.",
+        "en": "Carries out student development, educational and sociocultural research, and programs for recruitment, admission, retention, graduation and equal opportunities."
+      },
+      "roleSource": "https://www.tec.ac.cr/departamento-orientacion-psicologia-dop",
       "short": "DOP",
       "shortSource": "https://tec.ac.cr/departamento-orientacion-psicologia-dop",
       "parentId": "vicerrectoria-vida-estudiantil",
@@ -344,6 +474,11 @@
     },
     {
       "id": "becas-gestion-social",
+      "role": {
+        "es": "Gestiona las becas estudiantiles de grado y los programas asociados de apoyo social y residencias.",
+        "en": "Manages degree-program scholarships and associated social-support and residence programs."
+      },
+      "roleSource": "https://www.tec.ac.cr/sites/default/files/media/doc/rectoria-informe-labores-2025.pdf",
       "short": "DBGS",
       "shortSource": "https://www.tec.ac.cr/retiro-justificado-especial",
       "parentId": "vicerrectoria-vida-estudiantil",
@@ -357,6 +492,11 @@
     },
     {
       "id": "servicios-bibliotecarios",
+      "role": {
+        "es": "Ofrece recursos bibliográficos, acceso a información, formación en alfabetización informacional y apoyo a la investigación.",
+        "en": "Provides library resources, information access, information-literacy training and research support."
+      },
+      "roleSource": "https://tec.ac.cr/servicios-sibitec",
       "parentId": "vicerrectoria-vida-estudiantil",
       "kind": "department",
       "name": {
@@ -368,6 +508,11 @@
     },
     {
       "id": "clinica-salud",
+      "role": {
+        "es": "Brinda atención directa y preventiva en medicina, odontología, enfermería, nutrición y psicología a estudiantes y personal.",
+        "en": "Provides direct and preventive care in medicine, dentistry, nursing, nutrition and psychology to students and staff."
+      },
+      "roleSource": "https://www.tec.ac.cr/en/clinica-atencion-integral-salud",
       "short": "CAIS",
       "shortSource": "https://tec.ac.cr/clinica-tec-ofrece-atencion-accesible-comunidad-institucional?page=145",
       "parentId": "vicerrectoria-vida-estudiantil",
@@ -381,6 +526,11 @@
     },
     {
       "id": "cultura-deporte",
+      "role": {
+        "es": "Contribuye a la formación integral mediante docencia, investigación, extensión y acción social en cultura, deporte y recreación; coordina grupos y espacios culturales y deportivos.",
+        "en": "Contributes to holistic education through teaching, research, outreach and social action in culture, sport and recreation; coordinates student groups and cultural and sports facilities."
+      },
+      "roleSource": "https://www.tec.ac.cr/sites/default/files/2026-05/oferta-academica-2026-2027.pdf#page=14",
       "parentId": "vicerrectoria-vida-estudiantil",
       "kind": "department",
       "name": {
@@ -392,6 +542,11 @@
     },
     {
       "id": "vicerrectoria-docencia",
+      "role": {
+        "es": "Coordina la docencia, el desarrollo curricular y la mejora del proceso de enseñanza-aprendizaje.",
+        "en": "Coordinates teaching, curriculum development and improvement of the teaching-learning process."
+      },
+      "roleSource": "https://www.tec.ac.cr/vicerrectoria-docencia",
       "short": "ViDa",
       "shortSource": "https://tecdigital.tec.ac.cr/servicios/ViDa-R-002-2025.pdf#page=1",
       "parentId": "rectoria",
@@ -405,6 +560,11 @@
     },
     {
       "id": "consejo-docencia",
+      "role": {
+        "es": "Aprueba planes de estudio de pregrado y grado, se pronuncia sobre cambios de carreras y coordina cursos de servicio entre departamentos.",
+        "en": "Approves undergraduate and degree study plans, reviews proposed program changes and coordinates service courses across departments."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "vicerrectoria-docencia",
       "kind": "governance",
       "name": {
@@ -416,6 +576,11 @@
     },
     {
       "id": "desarrollo-academico",
+      "role": {
+        "es": "Coordina programas de capacitación docente y apoya la planificación académica y la mejora de la enseñanza.",
+        "en": "Coordinates faculty-development programs and supports academic planning and teaching improvement."
+      },
+      "roleSource": "https://www.tec.ac.cr/reglamentos/reglamento-funcionamiento-centro-desarrollo-academico-ceda-0",
       "short": "CEDA",
       "shortSource": "https://www.tec.ac.cr/centro-desarrollo-academico-ceda",
       "parentId": "vicerrectoria-docencia",
@@ -429,6 +594,11 @@
     },
     {
       "id": "escuela-administracion-empresas",
+      "role": {
+        "es": "Ofrece enseñanza, investigación y extensión en Administración de Empresas.",
+        "en": "Offers teaching, research and outreach in Business Administration."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "vicerrectoria-docencia",
       "kind": "school",
       "name": {
@@ -440,6 +610,11 @@
     },
     {
       "id": "escuela-arquitectura-urbanismo",
+      "role": {
+        "es": "Ofrece enseñanza, investigación y extensión en Arquitectura y Urbanismo.",
+        "en": "Offers teaching, research and outreach in Architecture and Urbanism."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "vicerrectoria-docencia",
       "kind": "school",
       "name": {
@@ -451,6 +626,11 @@
     },
     {
       "id": "escuela-ati",
+      "role": {
+        "es": "Ofrece enseñanza, investigación y extensión en Administración de Tecnologías de Información.",
+        "en": "Offers teaching, research and outreach in Information Technology Administration."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "vicerrectoria-docencia",
       "kind": "school",
       "name": {
@@ -462,6 +642,11 @@
     },
     {
       "id": "escuela-agronomia",
+      "role": {
+        "es": "Ofrece enseñanza, investigación y extensión en Agronomía.",
+        "en": "Offers teaching, research and outreach in Agronomy."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "vicerrectoria-docencia",
       "kind": "school",
       "name": {
@@ -473,6 +658,11 @@
     },
     {
       "id": "escuela-biologia",
+      "role": {
+        "es": "Ofrece enseñanza, investigación y extensión en Biología.",
+        "en": "Offers teaching, research and outreach in Biology."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "vicerrectoria-docencia",
       "kind": "school",
       "name": {
@@ -484,6 +674,11 @@
     },
     {
       "id": "escuela-computadores",
+      "role": {
+        "es": "Ofrece enseñanza, investigación y extensión en Ingeniería en Computadores.",
+        "en": "Offers teaching, research and outreach in Computer Engineering."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "vicerrectoria-docencia",
       "kind": "school",
       "name": {
@@ -495,6 +690,11 @@
     },
     {
       "id": "escuela-ciencias-lenguaje",
+      "role": {
+        "es": "Ofrece enseñanza, investigación y extensión en Ciencias de Lenguaje.",
+        "en": "Offers teaching, research and outreach in Language Sciences."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "vicerrectoria-docencia",
       "kind": "school",
       "name": {
@@ -506,6 +706,11 @@
     },
     {
       "id": "escuela-ciencias-sociales",
+      "role": {
+        "es": "Ofrece enseñanza, investigación y extensión en Ciencias Sociales.",
+        "en": "Offers teaching, research and outreach in Social Sciences."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "vicerrectoria-docencia",
       "kind": "school",
       "name": {
@@ -517,6 +722,11 @@
     },
     {
       "id": "escuela-mecatronica",
+      "role": {
+        "es": "Ofrece enseñanza, investigación y extensión en Ingeniería Mecatrónica.",
+        "en": "Offers teaching, research and outreach in Mechatronics Engineering."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "vicerrectoria-docencia",
       "kind": "school",
       "name": {
@@ -528,6 +738,11 @@
     },
     {
       "id": "escuela-educacion-tecnica",
+      "role": {
+        "es": "Ofrece enseñanza, investigación y extensión en Educación Técnica.",
+        "en": "Offers teaching, research and outreach in Technical Education."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "vicerrectoria-docencia",
       "kind": "school",
       "name": {
@@ -539,6 +754,11 @@
     },
     {
       "id": "escuela-ciencias-naturales-exactas",
+      "role": {
+        "es": "Ofrece enseñanza, investigación y extensión en Ciencias Naturales y Exactas.",
+        "en": "Offers teaching, research and outreach in Natural and Exact Sciences."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "vicerrectoria-docencia",
       "kind": "school",
       "name": {
@@ -550,6 +770,11 @@
     },
     {
       "id": "escuela-electromecanica",
+      "role": {
+        "es": "Ofrece enseñanza, investigación y extensión en Ingeniería Electromecánica.",
+        "en": "Offers teaching, research and outreach in Electromechanical Engineering."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "vicerrectoria-docencia",
       "kind": "school",
       "name": {
@@ -561,6 +786,11 @@
     },
     {
       "id": "escuela-diseno-industrial",
+      "role": {
+        "es": "Ofrece enseñanza, investigación y extensión en Diseño Industrial.",
+        "en": "Offers teaching, research and outreach in Industrial Design."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "vicerrectoria-docencia",
       "kind": "school",
       "name": {
@@ -572,6 +802,11 @@
     },
     {
       "id": "escuela-fisica",
+      "role": {
+        "es": "Ofrece enseñanza, investigación y extensión en Física.",
+        "en": "Offers teaching, research and outreach in Physics."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "vicerrectoria-docencia",
       "kind": "school",
       "name": {
@@ -583,6 +818,11 @@
     },
     {
       "id": "escuela-ingenieria-agricola",
+      "role": {
+        "es": "Ofrece enseñanza, investigación y extensión en Ingeniería Agrícola.",
+        "en": "Offers teaching, research and outreach in Agricultural Engineering."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "vicerrectoria-docencia",
       "kind": "school",
       "name": {
@@ -594,6 +834,11 @@
     },
     {
       "id": "escuela-agronegocios",
+      "role": {
+        "es": "Ofrece enseñanza, investigación y extensión en Ingeniería en Agronegocios.",
+        "en": "Offers teaching, research and outreach in Agribusiness Engineering."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "vicerrectoria-docencia",
       "kind": "school",
       "name": {
@@ -605,6 +850,11 @@
     },
     {
       "id": "escuela-ciencia-materiales",
+      "role": {
+        "es": "Ofrece enseñanza, investigación y extensión en Ciencia e Ingeniería de los Materiales.",
+        "en": "Offers teaching, research and outreach in Materials Science and Engineering."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "vicerrectoria-docencia",
       "kind": "school",
       "name": {
@@ -616,6 +866,11 @@
     },
     {
       "id": "escuela-idiomas-ciencias-sociales",
+      "role": {
+        "es": "Ofrece enseñanza, investigación y extensión en Idiomas y Ciencias Sociales.",
+        "en": "Offers teaching, research and outreach in Languages and Social Sciences."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "vicerrectoria-docencia",
       "kind": "school",
       "name": {
@@ -627,6 +882,11 @@
     },
     {
       "id": "escuela-computacion",
+      "role": {
+        "es": "Ofrece enseñanza, investigación y extensión en Ingeniería en Computación.",
+        "en": "Offers teaching, research and outreach in Computer Science Engineering."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "vicerrectoria-docencia",
       "kind": "school",
       "name": {
@@ -638,6 +898,11 @@
     },
     {
       "id": "escuela-construccion",
+      "role": {
+        "es": "Ofrece enseñanza, investigación y extensión en Ingeniería en Construcción.",
+        "en": "Offers teaching, research and outreach in Construction Engineering."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "vicerrectoria-docencia",
       "kind": "school",
       "name": {
@@ -649,6 +914,11 @@
     },
     {
       "id": "escuela-electronica",
+      "role": {
+        "es": "Ofrece enseñanza, investigación y extensión en Ingeniería en Electrónica.",
+        "en": "Offers teaching, research and outreach in Electronic Engineering."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "vicerrectoria-docencia",
       "kind": "school",
       "name": {
@@ -660,6 +930,11 @@
     },
     {
       "id": "escuela-forestal",
+      "role": {
+        "es": "Ofrece enseñanza, investigación y extensión en Ingeniería Forestal.",
+        "en": "Offers teaching, research and outreach in Forestry Engineering."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "vicerrectoria-docencia",
       "kind": "school",
       "name": {
@@ -671,6 +946,11 @@
     },
     {
       "id": "escuela-seguridad-laboral",
+      "role": {
+        "es": "Ofrece enseñanza, investigación y extensión en Ingeniería en Seguridad Laboral e Higiene Ambiental.",
+        "en": "Offers teaching, research and outreach in Occupational Safety and Environmental Hygiene Engineering."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "vicerrectoria-docencia",
       "kind": "school",
       "name": {
@@ -682,6 +962,11 @@
     },
     {
       "id": "escuela-produccion-industrial",
+      "role": {
+        "es": "Ofrece enseñanza, investigación y extensión en Producción Industrial.",
+        "en": "Offers teaching, research and outreach in Industrial Production."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "vicerrectoria-docencia",
       "kind": "school",
       "name": {
@@ -693,6 +978,11 @@
     },
     {
       "id": "escuela-matematica",
+      "role": {
+        "es": "Ofrece enseñanza, investigación y extensión en Matemática.",
+        "en": "Offers teaching, research and outreach in Mathematics."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "vicerrectoria-docencia",
       "kind": "school",
       "name": {
@@ -704,6 +994,11 @@
     },
     {
       "id": "escuela-quimica",
+      "role": {
+        "es": "Ofrece enseñanza, investigación y extensión en Química.",
+        "en": "Offers teaching, research and outreach in Chemistry."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "vicerrectoria-docencia",
       "kind": "school",
       "name": {
@@ -715,6 +1010,11 @@
     },
     {
       "id": "vicerrectoria-investigacion-extension",
+      "role": {
+        "es": "Planifica, coordina y evalúa la investigación y extensión, vinculándolas con la docencia y las necesidades nacionales.",
+        "en": "Plans, coordinates and evaluates research and outreach, linking them with teaching and national needs."
+      },
+      "roleSource": "https://www.tec.ac.cr/vicerrectoria-investigacion-extension",
       "short": "VIE",
       "shortSource": "https://www.tec.ac.cr/organizacion-vicerrectoria-investigacion-extension",
       "parentId": "rectoria",
@@ -728,6 +1028,11 @@
     },
     {
       "id": "consejo-vie",
+      "role": {
+        "es": "Asesora a la persona vicerrectora, coordina las actividades de la Vicerrectoría y atiende consultas de órganos superiores.",
+        "en": "Advises the Vice Rector, coordinates the Vice Rectorate’s activities and responds to queries from senior bodies."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "vicerrectoria-investigacion-extension",
       "kind": "governance",
       "name": {
@@ -739,6 +1044,11 @@
     },
     {
       "id": "direccion-investigacion",
+      "role": {
+        "es": "Apoya proyectos de investigación mediante convocatorias, seguimiento y divulgación de resultados.",
+        "en": "Supports research projects through calls, project follow-up and dissemination of results."
+      },
+      "roleSource": "https://www.tec.ac.cr/organizacion-vicerrectoria-investigacion-extension",
       "parentId": "vicerrectoria-investigacion-extension",
       "kind": "direction",
       "name": {
@@ -750,6 +1060,11 @@
     },
     {
       "id": "direccion-extension",
+      "role": {
+        "es": "Asesora unidades académicas en propuestas de extensión y da seguimiento y evalúa proyectos y programas de extensión.",
+        "en": "Advises academic units on outreach proposals and monitors and evaluates outreach projects and programs."
+      },
+      "roleSource": "https://tec.ac.cr/reglamento-funciones-especificas-direccion-extension",
       "parentId": "vicerrectoria-investigacion-extension",
       "kind": "direction",
       "name": {
@@ -761,6 +1076,11 @@
     },
     {
       "id": "direccion-cooperacion",
+      "role": {
+        "es": "Promueve la cooperación internacional y apoya la obtención de recursos para labores académicas, de investigación y extensión.",
+        "en": "Promotes international cooperation and helps secure resources for academic, research and outreach work."
+      },
+      "roleSource": "https://www.tec.ac.cr/organizacion-vicerrectoria-investigacion-extension",
       "short": "DCAI",
       "shortSource": "https://www.tec.ac.cr/convocatoria-programa-cooperacion-triangular-agencia-espanola-cooperacion-internacional-desarrollo",
       "parentId": "vicerrectoria-investigacion-extension",
@@ -774,6 +1094,11 @@
     },
     {
       "id": "tec-digital",
+      "role": {
+        "es": "Brinda soporte, asistencia, capacitación y recursos educativos digitales para el proceso de enseñanza-aprendizaje.",
+        "en": "Provides support, training and digital learning resources for teaching and learning."
+      },
+      "roleSource": "https://www.tec.ac.cr/tec-digital",
       "parentId": "vicerrectoria-docencia",
       "kind": "unit",
       "name": {
@@ -785,6 +1110,11 @@
     },
     {
       "id": "direccion-postgrados",
+      "role": {
+        "es": "Coordina los programas de posgrado y apoya su admisión, gestión académica y aseguramiento de la calidad.",
+        "en": "Coordinates postgraduate programs and supports admissions, academic management and quality assurance."
+      },
+      "roleSource": "https://www.tec.ac.cr/organizacion-vicerrectoria-investigacion-extension",
       "parentId": "vicerrectoria-investigacion-extension",
       "kind": "direction",
       "name": {
@@ -796,6 +1126,11 @@
     },
     {
       "id": "postgrados",
+      "role": {
+        "es": "Analiza y decide asuntos académicos y administrativos de los posgrados; aprueba sus planes de estudio y se pronuncia sobre la creación o modificación de programas.",
+        "en": "Reviews and decides academic and administrative matters for postgraduate programs; approves their study plans and reviews proposed program creation or changes."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": null,
       "kind": "council",
       "name": {
@@ -807,6 +1142,11 @@
     },
     {
       "id": "area-doctorado-ingenieria",
+      "role": {
+        "es": "Forma investigadores de alto nivel en ingeniería mediante un programa doctoral conjunto del ITCR y la Universidad de Costa Rica.",
+        "en": "Trains high-level engineering researchers through a joint doctoral program of ITCR and the University of Costa Rica."
+      },
+      "roleSource": "https://www.tec.ac.cr/doctorado-academico-ingenieria",
       "parentId": "direccion-postgrados",
       "kind": "academic-area",
       "name": {
@@ -818,6 +1158,11 @@
     },
     {
       "id": "doctorado-docinade",
+      "role": {
+        "es": "Forma investigadores de alto nivel en ciencias naturales y áreas relacionadas mediante un posgrado interuniversitario del ITCR, la UNA y la UNED.",
+        "en": "Trains high-level researchers in natural and related sciences through a joint postgraduate program of ITCR, UNA and UNED."
+      },
+      "roleSource": "https://www.tec.ac.cr/sites/default/files/media/doc/itcr-una-uned-docinade_postgrados2019-08-22-090822%20%281%29.pdf#page=2",
       "parentId": "direccion-postgrados",
       "kind": "academic-area",
       "name": {
@@ -829,6 +1174,11 @@
     },
     {
       "id": "area-gerencia-proyectos",
+      "role": {
+        "es": "Ofrece la Maestría en Gerencia de Proyectos y gestiona su proceso de admisión.",
+        "en": "Offers the Master’s in Project Management and manages its admissions process."
+      },
+      "roleSource": "https://www.tec.ac.cr/reglamento-admision-maestria-gerencia-proyectos-area-academica-gerencia-proyectos",
       "parentId": "direccion-postgrados",
       "kind": "academic-area",
       "name": {
@@ -840,6 +1190,11 @@
     },
     {
       "id": "area-agroforestal",
+      "role": {
+        "es": "Ejecuta programas académicos multidisciplinarios en el campo agroforestal.",
+        "en": "Delivers multidisciplinary academic programs in agroforestry."
+      },
+      "roleSource": "https://tec.ac.cr/area-academica-agroforestal",
       "parentId": "direccion-postgrados",
       "kind": "academic-area",
       "name": {
@@ -851,6 +1206,11 @@
     },
     {
       "id": "area-analitica-negocio",
+      "role": {
+        "es": "Desarrolla el programa académico de Analítica de Negocio, un área interdisciplinaria creada por el Consejo Institucional.",
+        "en": "Develops the Business Analytics academic program, an interdisciplinary area established by the Institutional Council."
+      },
+      "roleSource": "https://www.tec.ac.cr/sites/default/files/media/doc/s3430-art-10-creacion-area-academica-analitica-negocio-sci-937-2025.pdf",
       "parentId": "direccion-postgrados",
       "kind": "academic-area",
       "name": {
@@ -862,6 +1222,11 @@
     },
     {
       "id": "editorial-tecnologica",
+      "role": {
+        "es": "Publica y difunde conocimiento científico y tecnológico mediante libros, revistas y otros productos editoriales.",
+        "en": "Publishes and disseminates scientific and technological knowledge through books, journals and other editorial products."
+      },
+      "roleSource": "https://tec.ac.cr/editorial-tecnologica-costa-rica-conmemora-48-anos-servicio-conocimiento-cientifico-tecnologico",
       "parentId": "vicerrectoria-investigacion-extension",
       "kind": "unit",
       "name": {
@@ -873,6 +1238,11 @@
     },
     {
       "id": "consejo-editorial",
+      "role": {
+        "es": "Orienta la línea editorial y valora propuestas de publicación de la Editorial Tecnológica.",
+        "en": "Provides editorial direction and evaluates publication proposals for the Editorial Tecnológica."
+      },
+      "roleSource": "https://www.tec.ac.cr/organizacion-vicerrectoria-investigacion-extension",
       "parentId": null,
       "kind": "council",
       "name": {
@@ -884,6 +1254,11 @@
     },
     {
       "id": "centro-vinculacion",
+      "role": {
+        "es": "Apoya la vinculación con sectores productivos y sociedad civil, la transferencia tecnológica y la gestión de propiedad intelectual.",
+        "en": "Supports engagement with productive sectors and civil society, technology transfer and intellectual-property management."
+      },
+      "roleSource": "https://www.tec.ac.cr/organizacion-vicerrectoria-investigacion-extension",
       "parentId": "vicerrectoria-investigacion-extension",
       "kind": "center",
       "name": {
@@ -895,6 +1270,11 @@
     },
     {
       "id": "campus-san-carlos",
+      "role": {
+        "es": "Desarrolla la presencia académica y administrativa institucional en la región de San Carlos.",
+        "en": "Provides the institution’s academic and administrative presence in the San Carlos region."
+      },
+      "roleSource": "https://www.tec.ac.cr/campus-tecnologico-local-san-carlos",
       "parentId": null,
       "kind": "campus",
       "name": {
@@ -906,6 +1286,11 @@
     },
     {
       "id": "direccion-san-carlos",
+      "role": {
+        "es": "Dirige la gestión académica y administrativa del campus local conforme a las competencias institucionales.",
+        "en": "Directs academic and administrative management of the local campus within its institutional remit."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "rectoria",
       "kind": "direction",
       "name": {
@@ -917,6 +1302,11 @@
     },
     {
       "id": "consejo-campus-san-carlos",
+      "role": {
+        "es": "Asesora a la Dirección del campus, coordina sus actividades y conoce asuntos de interés del Campus San Carlos.",
+        "en": "Advises the campus director, coordinates campus activities and considers matters concerning the San Carlos campus."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": null,
       "kind": "governance",
       "name": {
@@ -928,6 +1318,11 @@
     },
     {
       "id": "devesa",
+      "role": {
+        "es": "Ofrece servicios estudiantiles y académicos en el Campus San Carlos, como admisión, becas, orientación, atención en salud y biblioteca.",
+        "en": "Provides student and academic services at the San Carlos campus, including admissions, scholarships, guidance, health care and library services."
+      },
+      "roleSource": "https://www.tec.ac.cr/departamento-vida-estudiantil-servicios-academicos-devesa",
       "parentId": "direccion-san-carlos",
       "kind": "department",
       "name": {
@@ -939,6 +1334,11 @@
     },
     {
       "id": "departamento-administrativo-sc",
+      "role": {
+        "es": "Brinda servicios institucionales en San Carlos, incluidos alimentación, transporte, vigilancia, mantenimiento, limpieza y apoyo administrativo.",
+        "en": "Provides institutional services in San Carlos, including food, transport, security, maintenance, cleaning and administrative support."
+      },
+      "roleSource": "https://revistas.tec.ac.cr/index.php/ventana/article/view/4724",
       "parentId": "direccion-san-carlos",
       "kind": "department",
       "name": {
@@ -950,6 +1350,11 @@
     },
     {
       "id": "campus-san-jose",
+      "role": {
+        "es": "Desarrolla la presencia académica y administrativa institucional en su Campus Tecnológico Local San José.",
+        "en": "Provides the institution’s academic and administrative presence at its San José local campus."
+      },
+      "roleSource": "https://www.tec.ac.cr/campus-tecnologico-local-san-jose",
       "parentId": null,
       "kind": "campus",
       "name": {
@@ -961,6 +1366,11 @@
     },
     {
       "id": "direccion-san-jose",
+      "role": {
+        "es": "Dirige la gestión académica y administrativa del campus local conforme a las competencias institucionales.",
+        "en": "Directs academic and administrative management of the local campus within its institutional remit."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": "rectoria",
       "kind": "direction",
       "name": {
@@ -972,6 +1382,11 @@
     },
     {
       "id": "consejo-campus-san-jose",
+      "role": {
+        "es": "Asesora a la Dirección del campus, coordina sus actividades y conoce asuntos de interés del Campus San José.",
+        "en": "Advises the campus director, coordinates campus activities and considers matters concerning the San José campus."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "parentId": null,
       "kind": "governance",
       "name": {
@@ -983,6 +1398,11 @@
     },
     {
       "id": "gestion-administrativa-sj",
+      "role": {
+        "es": "Gestiona procesos administrativos y servicios de apoyo del Campus Tecnológico Local San José.",
+        "en": "Manages administrative processes and support services at the San José Local Technological Campus."
+      },
+      "roleSource": "https://www.tec.ac.cr/sites/default/files/media/doc/acta-aprobada-3461.pdf#page=23",
       "parentId": "direccion-san-jose",
       "kind": "unit",
       "name": {
@@ -994,6 +1414,11 @@
     },
     {
       "id": "centro-limon",
+      "role": {
+        "es": "Imparte programas académicos y apoya la docencia en el Centro Académico de Limón.",
+        "en": "Delivers academic programs and supports teaching activities at the Limón Academic Center."
+      },
+      "roleSource": "https://www.tec.ac.cr/centro-academico-limon",
       "parentId": null,
       "kind": "academic-center",
       "name": {
@@ -1005,6 +1430,11 @@
     },
     {
       "id": "direccion-limon",
+      "role": {
+        "es": "Coordina las actividades del recinto, apoya su planificación local y lo articula con el resto de la institución.",
+        "en": "Coordinates academic center activities, provides local planning and serves as a link with the rest of the institution."
+      },
+      "roleSource": "https://www.tec.ac.cr/funciones-director-centro-academico-funciones-consejo-centro",
       "parentId": "rectoria",
       "kind": "direction",
       "name": {
@@ -1016,6 +1446,11 @@
     },
     {
       "id": "centro-alajuela",
+      "role": {
+        "es": "Imparte programas académicos y apoya la docencia en el Centro Académico de Alajuela.",
+        "en": "Delivers academic programs and supports teaching activities at the Alajuela Academic Center."
+      },
+      "roleSource": "https://www.tec.ac.cr/centro-academico-alajuela",
       "parentId": null,
       "kind": "academic-center",
       "name": {
@@ -1027,6 +1462,11 @@
     },
     {
       "id": "direccion-alajuela",
+      "role": {
+        "es": "Coordina las actividades del recinto, apoya su planificación local y lo articula con el resto de la institución.",
+        "en": "Coordinates academic center activities, provides local planning and serves as a link with the rest of the institution."
+      },
+      "roleSource": "https://www.tec.ac.cr/funciones-director-centro-academico-funciones-consejo-centro",
       "parentId": "rectoria",
       "kind": "direction",
       "name": {
@@ -1038,6 +1478,11 @@
     },
     {
       "id": "consejo-investigacion-extension",
+      "role": {
+        "es": "Aprueba proyectos de investigación y extensión, establece las normas para su gestión y asesora sobre su coordinación con la docencia.",
+        "en": "Approves research and outreach projects, sets rules for their management and advises on coordination with teaching."
+      },
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
       "short": "CIE",
       "shortSource": "https://www.tec.ac.cr/reglamento-programas-investigacion-extension-instituto-tecnologico-costa-rica",
       "parentId": null,
