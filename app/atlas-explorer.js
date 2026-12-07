@@ -270,9 +270,6 @@ export default function AtlasExplorer({
                         <li key={power}>{power}</li>
                       ))}
                     </ul>
-                    <span className="article-reference">
-                      {t("Artículos", "Articles")} {node.articles}
-                    </span>
                   </>
                 ) : (
                   <>

@@ -57,10 +57,10 @@
     {
       "id": "cer",
       "instagram": [
-        { "nombre": "San José", "usuario": "feitecsjo" },
-        { "nombre": "San Carlos", "usuario": "feitecsc" },
-        { "nombre": "Limón", "usuario": "feitecli" },
-        { "nombre": "Alajuela", "usuario": "feitecal" }
+        { "nombre": "San José · @feitecsjo", "usuario": "feitecsjo" },
+        { "nombre": "San Carlos · @feitecsc", "usuario": "feitecsc" },
+        { "nombre": "Limón · @feitecli", "usuario": "feitecli" },
+        { "nombre": "Alajuela · @feitecal", "usuario": "feitecal" }
       ],
       "sigla": "CER",
       "nombre": "Consejos Ejecutivos Regionales",

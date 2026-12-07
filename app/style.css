@@ -642,12 +642,9 @@ input::placeholder {
   outline-color: var(--route);
 }
 .node-code {
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 800;
-  letter-spacing: 0.1em;
   color: var(--route);
-}
-.atlas-itcr .node-code {
   position: absolute;
   top: -9px;
   right: 10px;
@@ -730,12 +727,6 @@ input::placeholder {
 }
 .selection-info li + li {
   margin-top: 7px;
-}
-.article-reference {
-  font-size: 10px;
-  color: var(--muted);
-  display: block;
-  margin-top: 15px;
 }
 .selection .connection-row {
   margin-top: 9px;
@@ -1417,9 +1408,6 @@ input::placeholder {
 }
 .portal-bottom {
   font-size: 13px;
-}
-.node-code {
-  font-size: 11px;
 }
 .selection-info ul {
   font-size: 14px;

@@ -81,12 +81,6 @@ export default function Home() {
             <PortalMap t={t} />
             <div className="portal-bottom">
               <span>
-                {t(
-                  "Órganos · Asociaciones · Historia",
-                  "Bodies · Associations · History",
-                )}
-              </span>
-              <span>
                 {t("Explorar", "Explore")} <span aria-hidden="true">→</span>
               </span>
             </div>
@@ -105,12 +99,6 @@ export default function Home() {
             </h2>
             <PortalMap institution t={t} />
             <div className="portal-bottom">
-              <span>
-                {t(
-                  "Gobierno · Escuelas · Campus",
-                  "Governance · Schools · Campuses",
-                )}
-              </span>
               <span>
                 {t("Explorar", "Explore")} <span aria-hidden="true">→</span>
               </span>
