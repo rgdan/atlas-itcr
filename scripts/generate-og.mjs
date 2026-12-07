@@ -4,8 +4,8 @@ import { writeFile } from "node:fs/promises";
 import assert from "node:assert/strict";
 
 const pages = [
-  ["atlas", "Atlas ITCR", "Movimiento estudiantil · Institución", "#b6a8ff"],
-  ["me", "Movimiento\nestudiantil", "Atlas ITCR", "#b6a8ff"],
+  ["atlas", "Atlas ITCR", "Movimiento estudiantil · Institución", "#81cbbb"],
+  ["me", "Movimiento\nestudiantil", "Atlas ITCR", "#81cbbb"],
   ["itcr", "Organigrama\ninstitucional", "Atlas ITCR", "#edbd69"],
 ];
 for (const [file, title, subtitle, accent] of pages) {
