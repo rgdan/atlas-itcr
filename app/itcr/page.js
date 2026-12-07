@@ -37,9 +37,6 @@ export default function Institution() {
           <span className="key-dotted">
             {t("Independencia funcional", "Functional independence")}
           </span>
-          <time dateTime="2025-12">
-            {t("Organigrama · diciembre 2025", "Chart · December 2025")}
-          </time>
         </div>
       </main>
     </ViewTransition>

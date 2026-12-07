@@ -1,0 +1,1039 @@
+{
+  "sources": [
+    {
+      "id": "chart-2025",
+      "title": "Organigrama institucional del TEC (actualizado a diciembre de 2025)",
+      "url": "https://www.tec.ac.cr/sites/default/files/media/doc/organigrama-tec-2025.pdf"
+    },
+    {
+      "id": "statute",
+      "title": "Estatuto Orgánico del Instituto Tecnológico de Costa Rica",
+      "url": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica"
+    },
+    {
+      "id": "centers",
+      "title": "Funciones del Director del Centro Académico y del Consejo de Centro",
+      "url": "https://www.tec.ac.cr/funciones-director-centro-academico-funciones-consejo-centro"
+    },
+    {
+      "id": "dsg-web",
+      "title": "dsg-web",
+      "url": "https://www.tec.ac.cr/departamento-servicios-generales"
+    },
+    {
+      "id": "compras-web",
+      "title": "compras-web",
+      "url": "https://tec.ac.cr/departamento-aprovisionamiento"
+    },
+    {
+      "id": "finanzas",
+      "title": "finanzas",
+      "url": "https://www.tec.ac.cr/reglamento-especifico-estructura-funcionamiento-departamento-financiero-contable-instituto"
+    },
+    {
+      "id": "mantenimiento-web",
+      "title": "mantenimiento-web",
+      "url": "https://www.tec.ac.cr/departamento-administracion-mantenimiento"
+    },
+    {
+      "id": "talento",
+      "title": "talento",
+      "url": "https://www.tec.ac.cr/sites/default/files/media/doc/minuta-873-2024.pdf#page=4"
+    },
+    {
+      "id": "posgrado-computacion",
+      "title": "posgrado-computacion",
+      "url": "https://www.tec.ac.cr/unidad-posgrados-computacion"
+    },
+    {
+      "id": "posgrado-empresas",
+      "title": "posgrado-empresas",
+      "url": "https://www.tec.ac.cr/unidad-posgrado-escuela-administracion-empresas"
+    },
+    {
+      "id": "posgrado-industrial",
+      "title": "posgrado-industrial",
+      "url": "https://www.tec.ac.cr/dennis-ricardo-arias-ramirez"
+    },
+    {
+      "id": "posgrado-sociales",
+      "title": "posgrado-sociales",
+      "url": "https://www.tec.ac.cr/sites/default/files/media/doc/acta-aprobada-3464.pdf#page=44"
+    },
+    {
+      "id": "posgrado-electromecanica",
+      "title": "posgrado-electromecanica",
+      "url": "https://www.tec.ac.cr/reglamento-funcionamiento-consejo-unidad-posgrado-escuela-ingenieria-electromecanica"
+    },
+    {
+      "id": "posgrado-materiales",
+      "title": "posgrado-materiales",
+      "url": "https://www.tec.ac.cr/reglamento-funcionamiento-unidad-interna-posgrado-escuela-ciencia-ingenieria-materiales-uip-ecim"
+    }
+  ],
+  "nodes": {
+    "asamblea-institucional": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025",
+        "statute"
+      ],
+      "sourceLabels": [
+        "pdf-1"
+      ]
+    },
+    "consejo-institucional": {
+      "roleSource": "https://www.tec.ac.cr/consejo-institucional",
+      "shortSource": "https://www.tec.ac.cr/admision-restringida",
+      "sourceIds": [
+        "chart-2025",
+        "statute"
+      ],
+      "sourceLabels": [
+        "pdf-4"
+      ]
+    },
+    "secretaria-consejo": {
+      "roleSource": "https://www.tec.ac.cr/consejo-institucional",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-7"
+      ]
+    },
+    "tribunal-institucional-electoral": {
+      "roleSource": "https://www.tec.ac.cr/tribunal-institucional-electoral",
+      "shortSource": "https://tec.ac.cr/tribunal-institucional-electoral",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-6"
+      ]
+    },
+    "auditoria-interna": {
+      "roleSource": "https://www.tec.ac.cr/reglamento-organizacion-funcionamiento-auditoria-interna-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-10"
+      ]
+    },
+    "rectoria": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025",
+        "statute"
+      ],
+      "sourceLabels": [
+        "pdf-12"
+      ]
+    },
+    "consejo-rectoria": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025",
+        "statute"
+      ],
+      "sourceLabels": [
+        "pdf-14"
+      ]
+    },
+    "planificacion-institucional": {
+      "roleSource": "https://www.tec.ac.cr/oficina-planificacion-institucional-opi-0",
+      "shortSource": "https://www.tec.ac.cr/oficina-planificacion-institucional-opi-0",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-19"
+      ]
+    },
+    "tic": {
+      "roleSource": "https://www.tec.ac.cr/departamento-administracion-tecnologias-informacion-comunicaciones-datic",
+      "shortSource": "https://www.tec.ac.cr/departamento-administracion-tecnologias-informacion-comunicaciones-datic",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-20"
+      ]
+    },
+    "comunicacion-mercadeo": {
+      "roleSource": "https://www.tec.ac.cr/oficina-comunicacion-mercadeo/quienes-somos",
+      "shortSource": "https://www.tec.ac.cr/oficina-comunicacion-mercadeo/quienes-somos",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-21"
+      ]
+    },
+    "ingenieria": {
+      "roleSource": "https://www.tec.ac.cr/oficina-ingenieria",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-22"
+      ]
+    },
+    "asesoria-legal": {
+      "roleSource": "https://www.tec.ac.cr/oficina-asesoria-legal",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-23"
+      ]
+    },
+    "equidad-genero": {
+      "roleSource": "https://www.tec.ac.cr/oficina-equidad-genero",
+      "shortSource": "https://www.tec.ac.cr/oficina-equidad-genero-celebra-25-anos-construyendo-igualdad",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-24"
+      ]
+    },
+    "acoso-laboral": {
+      "roleSource": "https://www.tec.ac.cr/unecal",
+      "shortSource": "https://www.tec.ac.cr/unecal",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-92"
+      ]
+    },
+    "vicerrectoria-administracion": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "shortSource": "https://www.tec.ac.cr/sites/default/files/media/doc/eval-pao-junio-25.pdf#page=34",
+      "sourceIds": [
+        "chart-2025",
+        "statute"
+      ],
+      "sourceLabels": [
+        "pdf-26"
+      ]
+    },
+    "consejo-vra": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-30"
+      ]
+    },
+    "financiero-contable": {
+      "roleSource": "https://www.tec.ac.cr/departamento-financiero-contable",
+      "shortSource": "https://www.tec.ac.cr/sites/default/files/media/doc/s3434-art-11-creacion-plazas-2026-fees-sci-1038-2025.pdf#page=18",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-35"
+      ]
+    },
+    "talento-humano": {
+      "roleSource": "https://www.tec.ac.cr/departamento-gestion-talento-humano",
+      "shortSource": "https://tec.ac.cr/hoyeneltec/2025/06/02/tec-celebra-50-anos-su-departamento-gestion-talento-humano",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-41"
+      ]
+    },
+    "aprovisionamiento": {
+      "roleSource": "https://www.tec.ac.cr/departamento-aprovisionamiento",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-47"
+      ]
+    },
+    "mantenimiento": {
+      "roleSource": "https://www.tec.ac.cr/departamento-administracion-mantenimiento",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-53"
+      ]
+    },
+    "servicios-generales": {
+      "roleSource": "https://www.tec.ac.cr/departamento-servicios-generales",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-57"
+      ]
+    },
+    "gestion-ambiental": {
+      "roleSource": "https://www.tec.ac.cr/unidad-institucional-gestion-ambiental-seguridad-laboral-gasel",
+      "shortSource": "https://www.tec.ac.cr/reglamento-administracion-bienes-instituto-tecnologico-costa-rica-1",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-62"
+      ]
+    },
+    "vicerrectoria-vida-estudiantil": {
+      "roleSource": "https://www.tec.ac.cr/vicerrectoria-vida-estudiantil-servicios-academicos",
+      "shortSource": "https://www.tec.ac.cr/vicerrectoria-vida-estudiantil-servicios-academicos",
+      "sourceIds": [
+        "chart-2025",
+        "statute"
+      ],
+      "sourceLabels": [
+        "pdf-25"
+      ]
+    },
+    "consejo-viesa": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-29"
+      ]
+    },
+    "admision-registro": {
+      "roleSource": "https://www.tec.ac.cr/admision-registro-0",
+      "shortSource": "https://www.tec.ac.cr/sites/default/files/media/doc/manual-documentos-de-primer-ingreso-2027.pdf#page=1",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-36"
+      ]
+    },
+    "orientacion-psicologia": {
+      "roleSource": "https://www.tec.ac.cr/departamento-orientacion-psicologia-dop",
+      "shortSource": "https://tec.ac.cr/departamento-orientacion-psicologia-dop",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-42"
+      ]
+    },
+    "becas-gestion-social": {
+      "roleSource": "https://www.tec.ac.cr/sites/default/files/media/doc/rectoria-informe-labores-2025.pdf",
+      "shortSource": "https://www.tec.ac.cr/retiro-justificado-especial",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-48"
+      ]
+    },
+    "servicios-bibliotecarios": {
+      "roleSource": "https://tec.ac.cr/servicios-sibitec",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-54"
+      ]
+    },
+    "clinica-salud": {
+      "roleSource": "https://www.tec.ac.cr/en/clinica-atencion-integral-salud",
+      "shortSource": "https://tec.ac.cr/clinica-tec-ofrece-atencion-accesible-comunidad-institucional?page=145",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-58"
+      ]
+    },
+    "cultura-deporte": {
+      "roleSource": "https://www.tec.ac.cr/sites/default/files/2026-05/oferta-academica-2026-2027.pdf#page=14",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-60"
+      ]
+    },
+    "vicerrectoria-docencia": {
+      "roleSource": "https://www.tec.ac.cr/vicerrectoria-docencia",
+      "shortSource": "https://tecdigital.tec.ac.cr/servicios/ViDa-R-002-2025.pdf#page=1",
+      "sourceIds": [
+        "chart-2025",
+        "statute"
+      ],
+      "sourceLabels": [
+        "pdf-28"
+      ]
+    },
+    "consejo-docencia": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-31"
+      ]
+    },
+    "desarrollo-academico": {
+      "roleSource": "https://www.tec.ac.cr/reglamentos/reglamento-funcionamiento-centro-desarrollo-academico-ceda-0",
+      "shortSource": "https://www.tec.ac.cr/centro-desarrollo-academico-ceda",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-33"
+      ]
+    },
+    "escuela-administracion-empresas": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-37"
+      ]
+    },
+    "escuela-arquitectura-urbanismo": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-38"
+      ]
+    },
+    "escuela-ati": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-39"
+      ]
+    },
+    "escuela-agronomia": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-43"
+      ]
+    },
+    "escuela-biologia": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-44"
+      ]
+    },
+    "escuela-computadores": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-45"
+      ]
+    },
+    "escuela-ciencias-lenguaje": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-49"
+      ]
+    },
+    "escuela-ciencias-sociales": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-50"
+      ]
+    },
+    "escuela-mecatronica": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-51"
+      ]
+    },
+    "escuela-educacion-tecnica": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-55"
+      ]
+    },
+    "escuela-ciencias-naturales-exactas": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-56"
+      ]
+    },
+    "escuela-electromecanica": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-59"
+      ]
+    },
+    "escuela-diseno-industrial": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-64"
+      ]
+    },
+    "escuela-fisica": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-61"
+      ]
+    },
+    "escuela-ingenieria-agricola": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-89"
+      ]
+    },
+    "escuela-agronegocios": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-90"
+      ]
+    },
+    "escuela-ciencia-materiales": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-65"
+      ]
+    },
+    "escuela-idiomas-ciencias-sociales": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-66"
+      ]
+    },
+    "escuela-computacion": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-67"
+      ]
+    },
+    "escuela-construccion": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-91"
+      ]
+    },
+    "escuela-electronica": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-85"
+      ]
+    },
+    "escuela-forestal": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-86"
+      ]
+    },
+    "escuela-seguridad-laboral": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-68"
+      ]
+    },
+    "escuela-produccion-industrial": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-70"
+      ]
+    },
+    "escuela-matematica": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-69"
+      ]
+    },
+    "escuela-quimica": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-81"
+      ]
+    },
+    "vicerrectoria-investigacion-extension": {
+      "roleSource": "https://www.tec.ac.cr/vicerrectoria-investigacion-extension",
+      "shortSource": "https://www.tec.ac.cr/organizacion-vicerrectoria-investigacion-extension",
+      "sourceIds": [
+        "chart-2025",
+        "statute"
+      ],
+      "sourceLabels": [
+        "pdf-27"
+      ]
+    },
+    "consejo-vie": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-32"
+      ]
+    },
+    "direccion-investigacion": {
+      "roleSource": "https://www.tec.ac.cr/organizacion-vicerrectoria-investigacion-extension",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-40"
+      ]
+    },
+    "direccion-extension": {
+      "roleSource": "https://tec.ac.cr/reglamento-funciones-especificas-direccion-extension",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-46"
+      ]
+    },
+    "direccion-cooperacion": {
+      "roleSource": "https://www.tec.ac.cr/organizacion-vicerrectoria-investigacion-extension",
+      "shortSource": "https://www.tec.ac.cr/convocatoria-programa-cooperacion-triangular-agencia-espanola-cooperacion-internacional-desarrollo",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-52"
+      ]
+    },
+    "tec-digital": {
+      "roleSource": "https://www.tec.ac.cr/tec-digital",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-63"
+      ]
+    },
+    "direccion-postgrados": {
+      "roleSource": "https://www.tec.ac.cr/organizacion-vicerrectoria-investigacion-extension",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-88"
+      ]
+    },
+    "postgrados": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-83"
+      ]
+    },
+    "area-doctorado-ingenieria": {
+      "roleSource": "https://www.tec.ac.cr/doctorado-academico-ingenieria",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-84"
+      ]
+    },
+    "doctorado-docinade": {
+      "roleSource": "https://www.tec.ac.cr/sites/default/files/media/doc/itcr-una-uned-docinade_postgrados2019-08-22-090822%20%281%29.pdf#page=2",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-71"
+      ]
+    },
+    "area-gerencia-proyectos": {
+      "roleSource": "https://www.tec.ac.cr/reglamento-admision-maestria-gerencia-proyectos-area-academica-gerencia-proyectos",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-72"
+      ]
+    },
+    "area-agroforestal": {
+      "roleSource": "https://tec.ac.cr/area-academica-agroforestal",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-73"
+      ]
+    },
+    "area-analitica-negocio": {
+      "roleSource": "https://www.tec.ac.cr/sites/default/files/media/doc/s3430-art-10-creacion-area-academica-analitica-negocio-sci-937-2025.pdf",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-74"
+      ]
+    },
+    "editorial-tecnologica": {
+      "roleSource": "https://tec.ac.cr/editorial-tecnologica-costa-rica-conmemora-48-anos-servicio-conocimiento-cientifico-tecnologico",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-75"
+      ]
+    },
+    "consejo-editorial": {
+      "roleSource": "https://www.tec.ac.cr/organizacion-vicerrectoria-investigacion-extension",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-79"
+      ]
+    },
+    "centro-vinculacion": {
+      "roleSource": "https://www.tec.ac.cr/organizacion-vicerrectoria-investigacion-extension",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-80"
+      ]
+    },
+    "campus-san-carlos": {
+      "roleSource": "https://www.tec.ac.cr/campus-tecnologico-local-san-carlos",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-87"
+      ]
+    },
+    "direccion-san-carlos": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-15",
+        "pdf-76"
+      ]
+    },
+    "consejo-campus-san-carlos": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-78"
+      ]
+    },
+    "devesa": {
+      "roleSource": "https://www.tec.ac.cr/departamento-vida-estudiantil-servicios-academicos-devesa",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-98"
+      ]
+    },
+    "departamento-administrativo-sc": {
+      "roleSource": "https://revistas.tec.ac.cr/index.php/ventana/article/view/4724",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-97"
+      ]
+    },
+    "campus-san-jose": {
+      "roleSource": "https://www.tec.ac.cr/campus-tecnologico-local-san-jose",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-82"
+      ]
+    },
+    "direccion-san-jose": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-16",
+        "pdf-77"
+      ]
+    },
+    "consejo-campus-san-jose": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-95"
+      ]
+    },
+    "gestion-administrativa-sj": {
+      "roleSource": "https://www.tec.ac.cr/sites/default/files/media/doc/acta-aprobada-3461.pdf#page=23",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-99"
+      ]
+    },
+    "centro-limon": {
+      "roleSource": "https://www.tec.ac.cr/centro-academico-limon",
+      "sourceIds": [
+        "chart-2025",
+        "centers"
+      ],
+      "sourceLabels": [
+        "pdf-93"
+      ]
+    },
+    "direccion-limon": {
+      "roleSource": "https://www.tec.ac.cr/funciones-director-centro-academico-funciones-consejo-centro",
+      "sourceIds": [
+        "chart-2025",
+        "centers"
+      ],
+      "sourceLabels": [
+        "pdf-17"
+      ]
+    },
+    "centro-alajuela": {
+      "roleSource": "https://www.tec.ac.cr/centro-academico-alajuela",
+      "sourceIds": [
+        "chart-2025",
+        "centers"
+      ],
+      "sourceLabels": [
+        "pdf-94"
+      ]
+    },
+    "direccion-alajuela": {
+      "roleSource": "https://www.tec.ac.cr/funciones-director-centro-academico-funciones-consejo-centro",
+      "sourceIds": [
+        "chart-2025",
+        "centers"
+      ],
+      "sourceLabels": [
+        "pdf-18"
+      ]
+    },
+    "consejo-investigacion-extension": {
+      "roleSource": "https://www.tec.ac.cr/estatuto-organico-instituto-tecnologico-costa-rica",
+      "shortSource": "https://www.tec.ac.cr/reglamento-programas-investigacion-extension-instituto-tecnologico-costa-rica",
+      "sourceIds": [
+        "chart-2025"
+      ],
+      "sourceLabels": [
+        "pdf-34"
+      ]
+    },
+    "transportes": {
+      "roleSource": "https://www.tec.ac.cr/departamento-servicios-generales",
+      "sourceIds": [
+        "dsg-web"
+      ]
+    },
+    "restaurante-institucional": {
+      "roleSource": "https://www.tec.ac.cr/departamento-servicios-generales",
+      "sourceIds": [
+        "dsg-web"
+      ]
+    },
+    "seguridad-vigilancia": {
+      "roleSource": "https://www.tec.ac.cr/departamento-servicios-generales",
+      "sourceIds": [
+        "dsg-web"
+      ],
+      "shortSource": "https://www.tec.ac.cr/departamento-servicios-generales"
+    },
+    "archivo-comunicacion": {
+      "roleSource": "https://www.tec.ac.cr/departamento-servicios-generales",
+      "sourceIds": [
+        "dsg-web"
+      ]
+    },
+    "conserjeria": {
+      "roleSource": "https://www.tec.ac.cr/departamento-servicios-generales",
+      "sourceIds": [
+        "dsg-web"
+      ]
+    },
+    "publicaciones": {
+      "roleSource": "https://www.tec.ac.cr/departamento-servicios-generales",
+      "sourceIds": [
+        "dsg-web"
+      ]
+    },
+    "proveeduria": {
+      "roleSource": "https://tec.ac.cr/departamento-aprovisionamiento",
+      "sourceIds": [
+        "compras-web"
+      ]
+    },
+    "almacen-bienes": {
+      "roleSource": "https://tec.ac.cr/departamento-aprovisionamiento",
+      "sourceIds": [
+        "compras-web"
+      ]
+    },
+    "tesoreria": {
+      "roleSource": "https://www.tec.ac.cr/reglamento-especifico-estructura-funcionamiento-departamento-financiero-contable-instituto",
+      "sourceIds": [
+        "finanzas"
+      ]
+    },
+    "contabilidad": {
+      "roleSource": "https://www.tec.ac.cr/reglamento-especifico-estructura-funcionamiento-departamento-financiero-contable-instituto",
+      "sourceIds": [
+        "finanzas"
+      ]
+    },
+    "analisis-presupuesto": {
+      "roleSource": "https://www.tec.ac.cr/reglamento-especifico-estructura-funcionamiento-departamento-financiero-contable-instituto",
+      "sourceIds": [
+        "finanzas"
+      ]
+    },
+    "mantenimiento-civil": {
+      "roleSource": "https://www.tec.ac.cr/departamento-administracion-mantenimiento",
+      "sourceIds": [
+        "mantenimiento-web"
+      ]
+    },
+    "mantenimiento-electromecanica": {
+      "roleSource": "https://www.tec.ac.cr/departamento-administracion-mantenimiento",
+      "sourceIds": [
+        "mantenimiento-web"
+      ]
+    },
+    "desarrollo-personal": {
+      "roleSource": "https://www.tec.ac.cr/sites/default/files/media/doc/minuta-873-2024.pdf#page=4",
+      "sourceIds": [
+        "talento"
+      ]
+    },
+    "estudios-remuneraciones": {
+      "roleSource": "https://www.tec.ac.cr/sites/default/files/media/doc/minuta-873-2024.pdf#page=4",
+      "sourceIds": [
+        "talento"
+      ]
+    },
+    "posgrado-computacion": {
+      "roleSource": "https://www.tec.ac.cr/unidad-posgrados-computacion",
+      "sourceIds": [
+        "posgrado-computacion"
+      ]
+    },
+    "posgrado-empresas": {
+      "roleSource": "https://www.tec.ac.cr/unidad-posgrado-escuela-administracion-empresas",
+      "sourceIds": [
+        "posgrado-empresas"
+      ]
+    },
+    "posgrado-industrial": {
+      "roleSource": "https://www.tec.ac.cr/dennis-ricardo-arias-ramirez",
+      "sourceIds": [
+        "posgrado-industrial"
+      ]
+    },
+    "posgrado-sociales": {
+      "roleSource": "https://www.tec.ac.cr/sites/default/files/media/doc/acta-aprobada-3464.pdf#page=44",
+      "sourceIds": [
+        "posgrado-sociales"
+      ]
+    },
+    "posgrado-electromecanica": {
+      "roleSource": "https://www.tec.ac.cr/reglamento-funcionamiento-consejo-unidad-posgrado-escuela-ingenieria-electromecanica",
+      "sourceIds": [
+        "posgrado-electromecanica"
+      ]
+    },
+    "posgrado-materiales": {
+      "roleSource": "https://www.tec.ac.cr/reglamento-funcionamiento-unidad-interna-posgrado-escuela-ciencia-ingenieria-materiales-uip-ecim",
+      "sourceIds": [
+        "posgrado-materiales"
+      ]
+    }
+  }
+}

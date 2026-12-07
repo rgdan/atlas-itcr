@@ -782,9 +782,6 @@ input::placeholder {
 .chart-key > .key-dotted:before {
   border-top-style: dotted;
 }
-.chart-key time {
-  margin-left: auto;
-}
 .directory,
 .history {
   padding-top: 115px;
@@ -1160,10 +1157,6 @@ input::placeholder {
   .chart-key {
     gap: 12px 22px;
     padding-block: 20px;
-  }
-  .chart-key time {
-    margin-left: 0;
-    width: 100%;
   }
   .directory,
   .history {

@@ -16,8 +16,9 @@ test('English content covers every student body and degree', async () => {
 
 test('institutional tree has valid bilingual nodes, sources and no cycles', async () => {
   const data = await read('tec');
+  const evidence = JSON.parse(await readFile(new URL('../docs/tec-evidence.json', import.meta.url)));
   const nodes = new Map(data.nodes.map(node => [node.id, node]));
-  const sources = new Set(data.meta.sources.map(source => source.id));
+  const sources = new Set(evidence.sources.map(source => source.id));
   assert.equal(nodes.size, data.nodes.length);
   for (const node of data.nodes) {
     assert.ok(node.name.es && node.name.en);
@@ -28,10 +29,10 @@ test('institutional tree has valid bilingual nodes, sources and no cycles', asyn
       assert.ok(website.hostname === 'tec.ac.cr' || website.hostname.endsWith('.tec.ac.cr'), node.id);
       assert.ok(!website.pathname.includes('reglamento'), node.id);
     }
-    const roleSource = new URL(node.roleSource);
+    const roleSource = new URL(evidence.nodes[node.id].roleSource);
     assert.equal(roleSource.protocol, 'https:');
     assert.ok(roleSource.hostname === 'tec.ac.cr' || roleSource.hostname.endsWith('.tec.ac.cr'), node.id);
-    assert.ok(node.sourceIds.length && node.sourceIds.every(id => sources.has(id)));
+    assert.ok(evidence.nodes[node.id].sourceIds.length && evidence.nodes[node.id].sourceIds.every(id => sources.has(id)));
     const seen = new Set([node.id]);
     let parent = node.parentId;
     while (parent) {
@@ -45,13 +46,14 @@ test('institutional tree has valid bilingual nodes, sources and no cycles', asyn
 
 test('institutional abbreviations have official evidence and identify the correct bodies', async () => {
   const { nodes } = await read('tec');
+  const evidence = JSON.parse(await readFile(new URL('../docs/tec-evidence.json', import.meta.url)));
   for (const node of nodes) {
     if (!node.short) {
-      assert.ok(!node.shortSource, node.id);
+      assert.ok(!evidence.nodes[node.id].shortSource, node.id);
       continue;
     }
     assert.ok(node.short.trim(), node.id);
-    const source = new URL(node.shortSource);
+    const source = new URL(evidence.nodes[node.id].shortSource);
     assert.equal(source.protocol, 'https:');
     assert.ok(source.hostname === 'tec.ac.cr' || source.hostname.endsWith('.tec.ac.cr'), node.id);
   }

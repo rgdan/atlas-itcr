@@ -1,12 +1,10 @@
 # ITCR institutional structure
 
-The institutional page uses native node diagrams. Government is a single connected six-body graph; the other branches use the same relationship diagrams as the student movement. Phone diagrams stack readable nodes vertically. It does not display a PDF or an image of the source. All labels and relationships are transcribed from the December 2025 chart; this is a dated structure, not a claim of December 2026 currency.
+The institutional page uses interactive node diagrams for 110 bodies and units across seven views. The structure combines the original institutional inventory with additional units verified against ITCR material; it should not be treated as a complete inventory of every unit.
 
-`data/tec.json` contains 89 distinct bodies and seven diagram views: government, rectorate, administration, student life, academic affairs, research/outreach, and campuses/centers. All 26 schools, five postgraduate areas, offices, councils, campus units and academic centers shown in the source are represented. Coordination, advisory and functional independence relationships are labeled separately from reporting links.
+`data/tec.json` contains the website's names, descriptions, links and diagram relationships. Research records are kept separately in `docs/tec-evidence.json`, keyed by node ID. `data/tec-chart.json` retains the original label inventory for regression tests. The interface supports Spanish and English.
 
-`data/tec-chart.json` is the source-label inventory extracted from the PDF. Every one of its 91 labels maps to a node through `sourceLabels`; the San Carlos and San José director roles each appear twice in the source and once in the data. Tests check complete coverage, valid graph references, and connector routes that avoid other nodes. The original source PDF remains an external reference, with no PDF/SVG copy shipped in the website.
-
-The interface and node names support Spanish and English. Official names such as TEC Digital remain unchanged; site branding uses ITCR.
+The additional units include six under Servicios Generales, units in procurement, finance, maintenance and human resources, and postgraduate units attached to individual schools. The Dirección de Posgrado's academic areas are distinct from those school units. DOCINADE is an academic area, not a listing of every postgraduate program. The sources for each addition are recorded in `tec-evidence.json`.
 
 ## Official sources
 
@@ -18,7 +16,7 @@ Sources checked on 2026-12-06. Translation of Spanish titles into English is des
 
 ## Institutional abbreviations
 
-Checked on 2026-12-06 against official ITCR pages and documents. These codes appear alongside the full names and are searchable in Spanish and English. Spanish institutional codes are retained in both languages. Each `shortSource` records the supporting URL; absent codes have not been guessed. The dated chart hierarchy is unchanged. AIR belongs to the Asamblea Institucional Representativa, not the broader Asamblea Institucional; CIE belongs to the Consejo de Investigación y Extensión, not its separate vice rectorate council.
+Checked on 2026-12-06 against official ITCR pages and documents. These codes appear alongside the full names and are searchable in Spanish and English. Spanish institutional codes are retained in both languages. Each `shortSource` in `tec-evidence.json` records the supporting URL; absent codes have not been guessed. The dated chart hierarchy is unchanged. AIR belongs to the Asamblea Institucional Representativa, not the broader Asamblea Institucional; CIE belongs to the Consejo de Investigación y Extensión, not its separate vice rectorate council.
 
 | Code | Body and official evidence |
 | --- | --- |
@@ -48,7 +46,7 @@ Checked on 2026-12-06 against official ITCR pages and documents. These codes app
 
 Research checked on 2026-12-06.
 
-Los campos `role` de [tec.json](../data/tec.json) resumen funciones en español e inglés; `roleSource` enlaza a la fuente principal por nodo. Las relaciones estructurales y los nombres se conservan según el organigrama institucional de diciembre de 2025.
+Los campos `role` de [tec.json](../data/tec.json) resumen funciones en español e inglés; `roleSource` en `tec-evidence.json` enlaza a la fuente principal por nodo.
 
 ### Fuentes institucionales consultadas
 

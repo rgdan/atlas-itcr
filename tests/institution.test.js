@@ -8,10 +8,13 @@ const data = JSON.parse(
 const source = JSON.parse(
   await readFile(new URL("../data/tec-chart.json", import.meta.url)),
 );
+const evidence = JSON.parse(
+  await readFile(new URL("../docs/tec-evidence.json", import.meta.url)),
+);
 
 test("every label in the institutional chart is represented by a native diagram node", () => {
   const ids = new Set(data.nodes.map((node) => node.id));
-  const labels = data.nodes.flatMap((node) => node.sourceLabels);
+  const labels = data.nodes.flatMap((node) => evidence.nodes[node.id].sourceLabels || []);
   assert.equal(new Set(labels).size, labels.length);
   assert.deepEqual(
     new Set(labels),
