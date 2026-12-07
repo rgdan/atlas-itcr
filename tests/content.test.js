@@ -22,6 +22,12 @@ test('institutional tree has valid bilingual nodes, sources and no cycles', asyn
   for (const node of data.nodes) {
     assert.ok(node.name.es && node.name.en);
     assert.ok(node.role?.es && node.role?.en, `Missing role for ${node.id}`);
+    if (node.website) {
+      const website = new URL(node.website);
+      assert.equal(website.protocol, 'https:');
+      assert.ok(website.hostname === 'tec.ac.cr' || website.hostname.endsWith('.tec.ac.cr'), node.id);
+      assert.ok(!website.pathname.includes('reglamento'), node.id);
+    }
     const roleSource = new URL(node.roleSource);
     assert.equal(roleSource.protocol, 'https:');
     assert.ok(roleSource.hostname === 'tec.ac.cr' || roleSource.hostname.endsWith('.tec.ac.cr'), node.id);

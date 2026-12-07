@@ -30,6 +30,7 @@
   "nodes": [
     {
       "id": "asamblea-institucional",
+      "website": "https://tec.ac.cr/asamblea-institucional",
       "role": {
         "es": "Ejerce la máxima autoridad institucional mediante la Asamblea Institucional Plebiscitaria y la Asamblea Institucional Representativa; esta última define políticas generales y reforma e interpreta el Estatuto Orgánico.",
         "en": "Exercises the institution’s highest authority through the Plebiscitary and Representative Institutional Assemblies; the latter sets general policies and amends and interprets the Organic Statute."
@@ -46,6 +47,7 @@
     },
     {
       "id": "consejo-institucional",
+      "website": "https://www.tec.ac.cr/consejo-institucional",
       "role": {
         "es": "Fija directrices para orientar y fiscalizar la ejecución de las políticas generales definidas por la AIR; aprueba planes, presupuesto y reglamentos, y decide asuntos académicos y organizativos que le asigna el Estatuto.",
         "en": "Sets directions to guide and oversee implementation of general policies defined by the Representative Assembly; approves plans, budgets and regulations, and decides academic and organizational matters assigned by the Statute."
@@ -80,6 +82,7 @@
     },
     {
       "id": "tribunal-institucional-electoral",
+      "website": "https://www.tec.ac.cr/tribunal-institucional-electoral",
       "role": {
         "es": "Organiza y fiscaliza las elecciones y consultas institucionales conforme a la normativa electoral.",
         "en": "Organizes and oversees institutional elections and referenda under the electoral rules."
@@ -98,6 +101,7 @@
     },
     {
       "id": "auditoria-interna",
+      "website": "https://tec.ac.cr/auditoria-interna/",
       "role": {
         "es": "Realiza auditoría interna independiente y asesora sobre controles y rendición de cuentas institucional.",
         "en": "Conducts independent internal audit and advises on institutional controls and accountability."
@@ -114,6 +118,7 @@
     },
     {
       "id": "rectoria",
+      "website": "https://www.tec.ac.cr/rectoria",
       "role": {
         "es": "Dirige la administración ejecutiva institucional, representa a la institución y ejecuta acuerdos de sus órganos de gobierno.",
         "en": "Leads the institution’s executive administration, represents the institution and implements governing-body decisions."
@@ -130,6 +135,7 @@
     },
     {
       "id": "consejo-rectoria",
+      "website": "https://www.tec.ac.cr/consejo-rectoria",
       "role": {
         "es": "Coordina la gestión ejecutiva y asesora a la persona rectora en los asuntos sometidos al Consejo.",
         "en": "Coordinates executive work and advises the Rector on matters brought before the council."
@@ -146,6 +152,7 @@
     },
     {
       "id": "planificacion-institucional",
+      "website": "https://www.tec.ac.cr/oficina-planificacion-institucional-opi-0",
       "role": {
         "es": "Apoya la planificación institucional, el desarrollo organizacional y el seguimiento de planes.",
         "en": "Supports institutional planning, organizational development and monitoring of plans."
@@ -164,6 +171,7 @@
     },
     {
       "id": "tic",
+      "website": "https://www.tec.ac.cr/departamento-administracion-tecnologias-informacion-comunicaciones-datic",
       "role": {
         "es": "Administra los servicios y la infraestructura institucional de tecnologías de información y comunicación.",
         "en": "Manages institutional information and communications technology services and infrastructure."
@@ -182,6 +190,7 @@
     },
     {
       "id": "comunicacion-mercadeo",
+      "website": "https://www.tec.ac.cr/oficina-comunicacion-mercadeo",
       "role": {
         "es": "Coordina la comunicación y el mercadeo internos y externos para apoyar la imagen institucional y la transferencia de conocimiento.",
         "en": "Coordinates internal and external communications and marketing to support the institution’s public image and knowledge transfer."
@@ -200,6 +209,7 @@
     },
     {
       "id": "ingenieria",
+      "website": "https://www.tec.ac.cr/oficina-ingenieria",
       "role": {
         "es": "Coordina la planificación técnica, el diseño y la supervisión de proyectos de infraestructura institucional.",
         "en": "Coordinates technical planning, design and oversight of institutional infrastructure projects."
@@ -216,6 +226,7 @@
     },
     {
       "id": "asesoria-legal",
+      "website": "https://www.tec.ac.cr/oficina-asesoria-legal",
       "role": {
         "es": "Asesora jurídicamente a las autoridades y dependencias en asuntos institucionales.",
         "en": "Provides legal advice to institutional authorities and units on institutional matters."
@@ -232,6 +243,7 @@
     },
     {
       "id": "equidad-genero",
+      "website": "https://www.tec.ac.cr/oficina-equidad-genero",
       "role": {
         "es": "Promueve la equidad de género y brinda orientación y atención ante discriminación y violencia por razones de género.",
         "en": "Promotes gender equity and provides guidance and action on gender-based discrimination and violence."
@@ -250,6 +262,7 @@
     },
     {
       "id": "acoso-laboral",
+      "website": "https://www.tec.ac.cr/unecal",
       "role": {
         "es": "Investiga denuncias de acoso laboral conforme al procedimiento institucional.",
         "en": "Investigates workplace harassment complaints under the institutional procedure."
@@ -268,6 +281,7 @@
     },
     {
       "id": "vicerrectoria-administracion",
+      "website": "https://www.tec.ac.cr/vicerrectoria-administracion",
       "role": {
         "es": "Planifica, dirige y evalúa los servicios y recursos administrativos bajo su competencia.",
         "en": "Plans, directs and evaluates administrative services and resources under its authority."
@@ -302,6 +316,7 @@
     },
     {
       "id": "financiero-contable",
+      "website": "https://www.tec.ac.cr/departamento-financiero-contable",
       "role": {
         "es": "Gestiona la contabilidad institucional, la información financiera, la ejecución presupuestaria y los pagos.",
         "en": "Manages institutional accounting, financial reporting, budget execution and payments."
@@ -320,6 +335,7 @@
     },
     {
       "id": "talento-humano",
+      "website": "https://www.tec.ac.cr/departamento-gestion-talento-humano",
       "role": {
         "es": "Administra procesos de gestión de personas, incluidos selección, expedientes laborales, remuneraciones y desarrollo del personal.",
         "en": "Administers human-resource processes, including recruitment, employment records, compensation and staff development."
@@ -338,6 +354,7 @@
     },
     {
       "id": "aprovisionamiento",
+      "website": "https://www.tec.ac.cr/departamento-aprovisionamiento",
       "role": {
         "es": "Gestiona las compras institucionales y los procesos de contratación y proveedores.",
         "en": "Conducts institutional procurement and manages purchasing and supplier processes."
@@ -354,6 +371,7 @@
     },
     {
       "id": "mantenimiento",
+      "website": "https://www.tec.ac.cr/departamento-administracion-mantenimiento",
       "role": {
         "es": "Planifica y mantiene edificios, instalaciones y equipos de los campus y centros atendidos, mediante labores preventivas y correctivas.",
         "en": "Plans and maintains buildings, facilities and equipment at the campuses and centers it serves through preventive and corrective work."
@@ -370,6 +388,7 @@
     },
     {
       "id": "servicios-generales",
+      "website": "https://www.tec.ac.cr/departamento-servicios-generales",
       "role": {
         "es": "Brinda servicios operativos comunes, incluidos transporte, seguridad, limpieza y logística.",
         "en": "Provides shared operational services, including transport, security, cleaning and logistics."
@@ -386,6 +405,7 @@
     },
     {
       "id": "gestion-ambiental",
+      "website": "https://www.tec.ac.cr/unidad-institucional-gestion-ambiental-seguridad-laboral-gasel",
       "role": {
         "es": "Diseña y ejecuta programas de gestión ambiental, seguridad laboral y regencia química institucional.",
         "en": "Designs and carries out programs for environmental management, occupational safety and institutional chemical oversight."
@@ -404,6 +424,7 @@
     },
     {
       "id": "vicerrectoria-vida-estudiantil",
+      "website": "https://www.tec.ac.cr/vicerrectoria-vida-estudiantil-servicios-academicos",
       "role": {
         "es": "Coordina la vida estudiantil y los servicios de apoyo académico que favorecen el acceso, bienestar y éxito del estudiantado.",
         "en": "Coordinates student life and academic support services that promote student access, wellbeing and success."
@@ -438,6 +459,7 @@
     },
     {
       "id": "admision-registro",
+      "website": "https://www.tec.ac.cr/departamento-admision-registro",
       "role": {
         "es": "Administra la admisión, matrícula, expedientes académicos y trámites estudiantiles relacionados.",
         "en": "Administers admission, enrollment, academic records and related student procedures."
@@ -456,6 +478,7 @@
     },
     {
       "id": "orientacion-psicologia",
+      "website": "https://www.tec.ac.cr/departamento-orientacion-psicologia-dop",
       "role": {
         "es": "Desarrolla acciones de formación integral, investigación educativa y sociocultural, y programas de atracción, admisión, permanencia, graduación y equiparación de oportunidades.",
         "en": "Carries out student development, educational and sociocultural research, and programs for recruitment, admission, retention, graduation and equal opportunities."
@@ -474,6 +497,7 @@
     },
     {
       "id": "becas-gestion-social",
+      "website": "https://www.tec.ac.cr/departamento-becas-gestion-social",
       "role": {
         "es": "Gestiona las becas estudiantiles de grado y los programas asociados de apoyo social y residencias.",
         "en": "Manages degree-program scholarships and associated social-support and residence programs."
@@ -508,6 +532,7 @@
     },
     {
       "id": "clinica-salud",
+      "website": "https://www.tec.ac.cr/clinica-atencion-integral-salud",
       "role": {
         "es": "Brinda atención directa y preventiva en medicina, odontología, enfermería, nutrición y psicología a estudiantes y personal.",
         "en": "Provides direct and preventive care in medicine, dentistry, nursing, nutrition and psychology to students and staff."
@@ -526,6 +551,7 @@
     },
     {
       "id": "cultura-deporte",
+      "website": "https://www.tec.ac.cr/escuela-cultura-deporte-0",
       "role": {
         "es": "Contribuye a la formación integral mediante docencia, investigación, extensión y acción social en cultura, deporte y recreación; coordina grupos y espacios culturales y deportivos.",
         "en": "Contributes to holistic education through teaching, research, outreach and social action in culture, sport and recreation; coordinates student groups and cultural and sports facilities."
@@ -542,6 +568,7 @@
     },
     {
       "id": "vicerrectoria-docencia",
+      "website": "https://www.tec.ac.cr/vicerrectoria-docencia",
       "role": {
         "es": "Coordina la docencia, el desarrollo curricular y la mejora del proceso de enseñanza-aprendizaje.",
         "en": "Coordinates teaching, curriculum development and improvement of the teaching-learning process."
@@ -576,6 +603,7 @@
     },
     {
       "id": "desarrollo-academico",
+      "website": "https://www.tec.ac.cr/centro-desarrollo-academico-ceda",
       "role": {
         "es": "Coordina programas de capacitación docente y apoya la planificación académica y la mejora de la enseñanza.",
         "en": "Coordinates faculty-development programs and supports academic planning and teaching improvement."
@@ -594,6 +622,7 @@
     },
     {
       "id": "escuela-administracion-empresas",
+      "website": "https://www.tec.ac.cr/escuela-administracion-empresas",
       "role": {
         "es": "Ofrece enseñanza, investigación y extensión en Administración de Empresas.",
         "en": "Offers teaching, research and outreach in Business Administration."
@@ -610,6 +639,7 @@
     },
     {
       "id": "escuela-arquitectura-urbanismo",
+      "website": "https://www.tec.ac.cr/escuela-arquitectura-urbanismo",
       "role": {
         "es": "Ofrece enseñanza, investigación y extensión en Arquitectura y Urbanismo.",
         "en": "Offers teaching, research and outreach in Architecture and Urbanism."
@@ -626,6 +656,7 @@
     },
     {
       "id": "escuela-ati",
+      "website": "https://www.tec.ac.cr/escuela-administracion-tecnologias-informacion",
       "role": {
         "es": "Ofrece enseñanza, investigación y extensión en Administración de Tecnologías de Información.",
         "en": "Offers teaching, research and outreach in Information Technology Administration."
@@ -642,6 +673,7 @@
     },
     {
       "id": "escuela-agronomia",
+      "website": "https://www.tec.ac.cr/escuela-ingenieria-agronomia",
       "role": {
         "es": "Ofrece enseñanza, investigación y extensión en Agronomía.",
         "en": "Offers teaching, research and outreach in Agronomy."
@@ -658,6 +690,7 @@
     },
     {
       "id": "escuela-biologia",
+      "website": "https://www.tec.ac.cr/escuela-biologia",
       "role": {
         "es": "Ofrece enseñanza, investigación y extensión en Biología.",
         "en": "Offers teaching, research and outreach in Biology."
@@ -674,6 +707,7 @@
     },
     {
       "id": "escuela-computadores",
+      "website": "https://www.tec.ac.cr/escuela-ingenieria-computadores",
       "role": {
         "es": "Ofrece enseñanza, investigación y extensión en Ingeniería en Computadores.",
         "en": "Offers teaching, research and outreach in Computer Engineering."
@@ -690,6 +724,7 @@
     },
     {
       "id": "escuela-ciencias-lenguaje",
+      "website": "https://www.tec.ac.cr/escuela-ciencias-lenguaje",
       "role": {
         "es": "Ofrece enseñanza, investigación y extensión en Ciencias de Lenguaje.",
         "en": "Offers teaching, research and outreach in Language Sciences."
@@ -706,6 +741,7 @@
     },
     {
       "id": "escuela-ciencias-sociales",
+      "website": "https://www.tec.ac.cr/escuela-ciencias-sociales",
       "role": {
         "es": "Ofrece enseñanza, investigación y extensión en Ciencias Sociales.",
         "en": "Offers teaching, research and outreach in Social Sciences."
@@ -722,6 +758,7 @@
     },
     {
       "id": "escuela-mecatronica",
+      "website": "https://www.tec.ac.cr/escuela-ingenieria-mecatronica",
       "role": {
         "es": "Ofrece enseñanza, investigación y extensión en Ingeniería Mecatrónica.",
         "en": "Offers teaching, research and outreach in Mechatronics Engineering."
@@ -738,6 +775,7 @@
     },
     {
       "id": "escuela-educacion-tecnica",
+      "website": "https://www.tec.ac.cr/escuela-educacion-tecnica",
       "role": {
         "es": "Ofrece enseñanza, investigación y extensión en Educación Técnica.",
         "en": "Offers teaching, research and outreach in Technical Education."
@@ -754,6 +792,7 @@
     },
     {
       "id": "escuela-ciencias-naturales-exactas",
+      "website": "https://www.tec.ac.cr/escuela-ciencias-naturales-exactas",
       "role": {
         "es": "Ofrece enseñanza, investigación y extensión en Ciencias Naturales y Exactas.",
         "en": "Offers teaching, research and outreach in Natural and Exact Sciences."
@@ -770,6 +809,7 @@
     },
     {
       "id": "escuela-electromecanica",
+      "website": "https://www.tec.ac.cr/escuela-ingenieria-electromecanica",
       "role": {
         "es": "Ofrece enseñanza, investigación y extensión en Ingeniería Electromecánica.",
         "en": "Offers teaching, research and outreach in Electromechanical Engineering."
@@ -786,6 +826,7 @@
     },
     {
       "id": "escuela-diseno-industrial",
+      "website": "https://www.tec.ac.cr/escuela-diseno-industrial",
       "role": {
         "es": "Ofrece enseñanza, investigación y extensión en Diseño Industrial.",
         "en": "Offers teaching, research and outreach in Industrial Design."
@@ -802,6 +843,7 @@
     },
     {
       "id": "escuela-fisica",
+      "website": "https://www.tec.ac.cr/escuela-fisica",
       "role": {
         "es": "Ofrece enseñanza, investigación y extensión en Física.",
         "en": "Offers teaching, research and outreach in Physics."
@@ -818,6 +860,7 @@
     },
     {
       "id": "escuela-ingenieria-agricola",
+      "website": "https://www.tec.ac.cr/escuela-ingenieria-agricola",
       "role": {
         "es": "Ofrece enseñanza, investigación y extensión en Ingeniería Agrícola.",
         "en": "Offers teaching, research and outreach in Agricultural Engineering."
@@ -834,6 +877,7 @@
     },
     {
       "id": "escuela-agronegocios",
+      "website": "https://www.tec.ac.cr/escuela-agronegocios",
       "role": {
         "es": "Ofrece enseñanza, investigación y extensión en Ingeniería en Agronegocios.",
         "en": "Offers teaching, research and outreach in Agribusiness Engineering."
@@ -850,6 +894,7 @@
     },
     {
       "id": "escuela-ciencia-materiales",
+      "website": "https://www.tec.ac.cr/escuela-ciencia-ingenieria-materiales",
       "role": {
         "es": "Ofrece enseñanza, investigación y extensión en Ciencia e Ingeniería de los Materiales.",
         "en": "Offers teaching, research and outreach in Materials Science and Engineering."
@@ -866,6 +911,7 @@
     },
     {
       "id": "escuela-idiomas-ciencias-sociales",
+      "website": "https://www.tec.ac.cr/escuela-idiomas-ciencias-sociales",
       "role": {
         "es": "Ofrece enseñanza, investigación y extensión en Idiomas y Ciencias Sociales.",
         "en": "Offers teaching, research and outreach in Languages and Social Sciences."
@@ -882,6 +928,7 @@
     },
     {
       "id": "escuela-computacion",
+      "website": "https://www.tec.ac.cr/escuela-ingenieria-computacion",
       "role": {
         "es": "Ofrece enseñanza, investigación y extensión en Ingeniería en Computación.",
         "en": "Offers teaching, research and outreach in Computer Science Engineering."
@@ -898,6 +945,7 @@
     },
     {
       "id": "escuela-construccion",
+      "website": "https://www.tec.ac.cr/escuela-ingenieria-construccion",
       "role": {
         "es": "Ofrece enseñanza, investigación y extensión en Ingeniería en Construcción.",
         "en": "Offers teaching, research and outreach in Construction Engineering."
@@ -914,6 +962,7 @@
     },
     {
       "id": "escuela-electronica",
+      "website": "https://www.tec.ac.cr/escuela-ingenieria-electronica",
       "role": {
         "es": "Ofrece enseñanza, investigación y extensión en Ingeniería en Electrónica.",
         "en": "Offers teaching, research and outreach in Electronic Engineering."
@@ -930,6 +979,7 @@
     },
     {
       "id": "escuela-forestal",
+      "website": "https://www.tec.ac.cr/escuela-ingenieria-forestal",
       "role": {
         "es": "Ofrece enseñanza, investigación y extensión en Ingeniería Forestal.",
         "en": "Offers teaching, research and outreach in Forestry Engineering."
@@ -946,6 +996,7 @@
     },
     {
       "id": "escuela-seguridad-laboral",
+      "website": "https://www.tec.ac.cr/escuela-ingenieria-seguridad-laboral-higiene-ambiental",
       "role": {
         "es": "Ofrece enseñanza, investigación y extensión en Ingeniería en Seguridad Laboral e Higiene Ambiental.",
         "en": "Offers teaching, research and outreach in Occupational Safety and Environmental Hygiene Engineering."
@@ -962,6 +1013,7 @@
     },
     {
       "id": "escuela-produccion-industrial",
+      "website": "https://www.tec.ac.cr/escuela-ingenieria-produccion-industrial",
       "role": {
         "es": "Ofrece enseñanza, investigación y extensión en Producción Industrial.",
         "en": "Offers teaching, research and outreach in Industrial Production."
@@ -978,6 +1030,7 @@
     },
     {
       "id": "escuela-matematica",
+      "website": "https://www.tec.ac.cr/escuela-matematica",
       "role": {
         "es": "Ofrece enseñanza, investigación y extensión en Matemática.",
         "en": "Offers teaching, research and outreach in Mathematics."
@@ -994,6 +1047,7 @@
     },
     {
       "id": "escuela-quimica",
+      "website": "https://www.tec.ac.cr/escuela-quimica",
       "role": {
         "es": "Ofrece enseñanza, investigación y extensión en Química.",
         "en": "Offers teaching, research and outreach in Chemistry."
@@ -1010,6 +1064,7 @@
     },
     {
       "id": "vicerrectoria-investigacion-extension",
+      "website": "https://www.tec.ac.cr/vicerrectoria-investigacion-extension",
       "role": {
         "es": "Planifica, coordina y evalúa la investigación y extensión, vinculándolas con la docencia y las necesidades nacionales.",
         "en": "Plans, coordinates and evaluates research and outreach, linking them with teaching and national needs."
@@ -1044,6 +1099,7 @@
     },
     {
       "id": "direccion-investigacion",
+      "website": "https://www.tec.ac.cr/direccion-investigacion",
       "role": {
         "es": "Apoya proyectos de investigación mediante convocatorias, seguimiento y divulgación de resultados.",
         "en": "Supports research projects through calls, project follow-up and dissemination of results."
@@ -1060,6 +1116,7 @@
     },
     {
       "id": "direccion-extension",
+      "website": "https://www.tec.ac.cr/direccion-extension",
       "role": {
         "es": "Asesora unidades académicas en propuestas de extensión y da seguimiento y evalúa proyectos y programas de extensión.",
         "en": "Advises academic units on outreach proposals and monitors and evaluates outreach projects and programs."
@@ -1076,6 +1133,7 @@
     },
     {
       "id": "direccion-cooperacion",
+      "website": "https://www.tec.ac.cr/direccion-cooperacion-asuntos-internacionales",
       "role": {
         "es": "Promueve la cooperación internacional y apoya la obtención de recursos para labores académicas, de investigación y extensión.",
         "en": "Promotes international cooperation and helps secure resources for academic, research and outreach work."
@@ -1094,6 +1152,7 @@
     },
     {
       "id": "tec-digital",
+      "website": "https://www.tec.ac.cr/tec-digital",
       "role": {
         "es": "Brinda soporte, asistencia, capacitación y recursos educativos digitales para el proceso de enseñanza-aprendizaje.",
         "en": "Provides support, training and digital learning resources for teaching and learning."
@@ -1110,6 +1169,7 @@
     },
     {
       "id": "direccion-postgrados",
+      "website": "https://www.tec.ac.cr/posgrados",
       "role": {
         "es": "Coordina los programas de posgrado y apoya su admisión, gestión académica y aseguramiento de la calidad.",
         "en": "Coordinates postgraduate programs and supports admissions, academic management and quality assurance."
@@ -1158,6 +1218,7 @@
     },
     {
       "id": "doctorado-docinade",
+      "website": "https://www.tec.ac.cr/doctorado-ciencias-naturales-desarrollo",
       "role": {
         "es": "Forma investigadores de alto nivel en ciencias naturales y áreas relacionadas mediante un posgrado interuniversitario del ITCR, la UNA y la UNED.",
         "en": "Trains high-level researchers in natural and related sciences through a joint postgraduate program of ITCR, UNA and UNED."
@@ -1190,6 +1251,7 @@
     },
     {
       "id": "area-agroforestal",
+      "website": "https://www.tec.ac.cr/area-academica-agroforestal",
       "role": {
         "es": "Ejecuta programas académicos multidisciplinarios en el campo agroforestal.",
         "en": "Delivers multidisciplinary academic programs in agroforestry."
@@ -1222,6 +1284,7 @@
     },
     {
       "id": "editorial-tecnologica",
+      "website": "https://www.tec.ac.cr/editorial",
       "role": {
         "es": "Publica y difunde conocimiento científico y tecnológico mediante libros, revistas y otros productos editoriales.",
         "en": "Publishes and disseminates scientific and technological knowledge through books, journals and other editorial products."
@@ -1238,6 +1301,7 @@
     },
     {
       "id": "consejo-editorial",
+      "website": "https://www.tec.ac.cr/consejo-editorial",
       "role": {
         "es": "Orienta la línea editorial y valora propuestas de publicación de la Editorial Tecnológica.",
         "en": "Provides editorial direction and evaluates publication proposals for the Editorial Tecnológica."
@@ -1254,6 +1318,7 @@
     },
     {
       "id": "centro-vinculacion",
+      "website": "https://www.tec.ac.cr/centro-vinculacion",
       "role": {
         "es": "Apoya la vinculación con sectores productivos y sociedad civil, la transferencia tecnológica y la gestión de propiedad intelectual.",
         "en": "Supports engagement with productive sectors and civil society, technology transfer and intellectual-property management."
@@ -1270,6 +1335,7 @@
     },
     {
       "id": "campus-san-carlos",
+      "website": "https://www.tec.ac.cr/campus-tecnologico-local-san-carlos",
       "role": {
         "es": "Desarrolla la presencia académica y administrativa institucional en la región de San Carlos.",
         "en": "Provides the institution’s academic and administrative presence in the San Carlos region."
@@ -1318,6 +1384,7 @@
     },
     {
       "id": "devesa",
+      "website": "https://www.tec.ac.cr/departamento-vida-estudiantil-servicios-academicos-devesa",
       "role": {
         "es": "Ofrece servicios estudiantiles y académicos en el Campus San Carlos, como admisión, becas, orientación, atención en salud y biblioteca.",
         "en": "Provides student and academic services at the San Carlos campus, including admissions, scholarships, guidance, health care and library services."
@@ -1350,6 +1417,7 @@
     },
     {
       "id": "campus-san-jose",
+      "website": "https://www.tec.ac.cr/campus-tecnologico-local-san-jose",
       "role": {
         "es": "Desarrolla la presencia académica y administrativa institucional en su Campus Tecnológico Local San José.",
         "en": "Provides the institution’s academic and administrative presence at its San José local campus."
@@ -1414,6 +1482,7 @@
     },
     {
       "id": "centro-limon",
+      "website": "https://www.tec.ac.cr/centro-academico-limon",
       "role": {
         "es": "Imparte programas académicos y apoya la docencia en el Centro Académico de Limón.",
         "en": "Delivers academic programs and supports teaching activities at the Limón Academic Center."
@@ -1446,6 +1515,7 @@
     },
     {
       "id": "centro-alajuela",
+      "website": "https://www.tec.ac.cr/centro-academico-alajuela",
       "role": {
         "es": "Imparte programas académicos y apoya la docencia en el Centro Académico de Alajuela.",
         "en": "Delivers academic programs and supports teaching activities at the Alajuela Academic Center."

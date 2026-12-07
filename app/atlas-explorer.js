@@ -250,6 +250,12 @@ export default function AtlasExplorer({
                 </span>
                 <h2 id="node-title">{node.name[lang]}</h2>
                 {node.role && <p>{node.role[lang]}</p>}
+                {node.website && (
+                  <a href={node.website} aria-labelledby="website-label node-title">
+                    <span id="website-label">{t("Sitio oficial", "Official website")}</span>
+                    <span aria-hidden="true"> ↗</span>
+                  </a>
+                )}
                 <a className="permalink" href={`#organo-${node.id}`}>
                   {t("Enlace directo", "Direct link")} ↗
                 </a>
