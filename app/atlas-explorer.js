@@ -19,9 +19,32 @@ export default function AtlasExplorer({
   const [search, setSearch] = useState("");
   const [open, setOpen] = useState(false);
   const dialog = useRef(null);
+  const [pendingReveal, setPendingReveal] = useState(null);
   useEffect(() => {
-    if (open && !dialog.current.open) dialog.current.showModal();
-  }, [open]);
+    if (pendingReveal) {
+      const id = pendingReveal;
+      const frame = requestAnimationFrame(() => {
+        const target = [...document.querySelectorAll("[data-node-id]")].find(
+          (element) => {
+            const rect = element.getBoundingClientRect();
+            return element.dataset.nodeId === id && rect.width && rect.height;
+          },
+        );
+        target?.scrollIntoView({
+          behavior: "instant",
+          block: "center",
+          inline: "center",
+        });
+        setPendingReveal(null);
+        setOpen(true);
+      });
+      return () => cancelAnimationFrame(frame);
+    }
+    if (open && !dialog.current.open) {
+      dialog.current.showModal();
+      dialog.current.querySelector("#node-title")?.focus({ preventScroll: true });
+    }
+  }, [open, active, selected, pendingReveal]);
   useEffect(() => {
     const reveal = () => {
       const id = location.hash.slice(8);
@@ -35,7 +58,7 @@ export default function AtlasExplorer({
             v.groups.some((g) => g.source === id || g.targets.includes(id)),
           ).id,
         );
-        setOpen(true);
+        setPendingReveal(id);
       }
     };
     reveal();
@@ -60,7 +83,6 @@ export default function AtlasExplorer({
   );
   function choose(id, navigate = false) {
     setSelected(id);
-    setOpen(true);
     if (navigate) {
       setActive((current) =>
         current === "all" ||
@@ -72,6 +94,9 @@ export default function AtlasExplorer({
           : views.find((v) => contains(v, id)).id,
       );
       setSearch("");
+      setPendingReveal(id);
+    } else {
+      setOpen(true);
     }
   }
   function branch(id) {
@@ -89,6 +114,7 @@ export default function AtlasExplorer({
   const nodeButton = (id) => (
     <button
       className="map-node"
+      data-node-id={id}
       key={id}
       aria-pressed={selected === id}
       onClick={() => choose(id)}
@@ -248,7 +274,9 @@ export default function AtlasExplorer({
                 <span className="selection-label">
                   {node.short || t("Órgano seleccionado", "Selected body")}
                 </span>
-                <h2 id="node-title">{node.name[lang]}</h2>
+                <h2 id="node-title" tabIndex={-1}>
+                  {node.name[lang]}
+                </h2>
                 {node.role && <p>{node.role[lang]}</p>}
                 {node.website && (
                   <a href={node.website} aria-labelledby="website-label node-title">
