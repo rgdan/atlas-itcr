@@ -22,7 +22,7 @@ function PortalMap({ institution, t }) {
       ];
   return (
     <div className="portal-map" aria-hidden="true">
-      <svg viewBox="0 0 560 280" fill="none">
+      <svg viewBox="0 0 560 280" fill="none" preserveAspectRatio="none">
         <path d="M38 30H170Q190 30 190 50V100Q190 120 210 120H350" />
         <path
           d={

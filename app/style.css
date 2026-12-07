@@ -363,6 +363,7 @@ input::placeholder {
 .station-one {
   left: 3%;
   top: 19%;
+  max-width: 28%;
 }
 .station-two {
   left: 16%;
