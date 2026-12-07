@@ -11,6 +11,7 @@ test('English content covers every student body and degree', async () => {
   for (const entry of entries) assert.ok(careers[entry.carrera], entry.carrera);
   assert.equal(history.length, 6);
   assert.ok(history.every(item => item.es.length === 2 && item.en.length === 2));
+  assert.ok(history.every(item => item.dateLabel?.es && item.dateLabel?.en));
 });
 
 test('institutional tree has valid bilingual nodes, sources and no cycles', async () => {

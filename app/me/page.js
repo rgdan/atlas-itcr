@@ -194,7 +194,7 @@ export default function Movement() {
             {history.map((event, i) => (
               <article className="history-event" key={event.date}>
                 <div className="event-date">
-                  <span>{event.date}</span>
+                  <span>{event.dateLabel[lang]}</span>
                   <span className="event-point" aria-hidden="true" />
                 </div>
                 <div>
