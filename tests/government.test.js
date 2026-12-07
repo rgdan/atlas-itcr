@@ -58,6 +58,15 @@ test("compact governance keeps all six bodies inside a phone canvas without edge
     assert.ok(node.y + node.height <= layout.height);
   }
   for (const edge of layout.edges) {
+    const target = layout.nodes.find((node) => node.id === edge.target);
+    assert.ok(
+      edge.path.endsWith(
+        edge.source === layout.nodes[0].id
+          ? `V${target.y}`
+          : `H${edge.kind === "independence" ? target.x + target.width : target.x}`,
+      ),
+      `Arrow must meet ${target.id}'s border`,
+    );
     const commands = [...edge.path.matchAll(/([MVH])([\d.]+)(?: ([\d.]+))?/g)];
     let x = 0,
       y = 0;

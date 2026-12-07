@@ -1,4 +1,9 @@
-export function flowLayout(count, columns = count, nodeHeight = 96, compact = false) {
+export function flowLayout(
+  count,
+  columns = count,
+  nodeHeight = 96,
+  compact = false,
+) {
   if (!Number.isInteger(count) || count < 1)
     throw new Error("A diagram needs at least one target.");
   if (!Number.isInteger(columns) || columns < 1)
@@ -8,7 +13,9 @@ export function flowLayout(count, columns = count, nodeHeight = 96, compact = fa
   columns = compact ? 1 : Math.min(columns, count);
   const rows = Math.ceil(count / columns);
   const gap = rows > 1 ? 40 : 16;
-  const width = compact ? 320 : Math.max(520, columns * 180 + (columns - 1) * gap + 48);
+  const width = compact
+    ? 320
+    : Math.max(520, columns * 180 + (columns - 1) * gap + 48);
   const start = (width - (columns * 180 + (columns - 1) * gap)) / 2;
   const sourceBottom = 20 + nodeHeight;
   const branch = sourceBottom + 42;
@@ -24,8 +31,8 @@ export function flowLayout(count, columns = count, nodeHeight = 96, compact = fa
       const y = targetTop + Math.floor(index / columns) * (nodeHeight + 34);
       const path =
         rows > 1
-          ? `M${width / 2} ${sourceBottom}V${branch}H${x - 12}V${y + nodeHeight / 2}H${x - 8}`
-          : `M${width / 2} ${sourceBottom}V${branch}H${x + 90}V${y - 8}`;
+          ? `M${width / 2} ${sourceBottom}V${branch}H${x - 24}V${y + nodeHeight / 2}H${x}`
+          : `M${width / 2} ${sourceBottom}V${branch}H${x + 90}V${y}`;
       return { x, y, path };
     }),
   };

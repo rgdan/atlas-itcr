@@ -395,8 +395,7 @@ input::placeholder {
   font-size: 13px;
   border-bottom: 2px solid transparent;
   transition:
-    border-color 0.2s,
-    translate 0.2s;
+    border-color 0.2s;
 }
 .section-nav a:hover {
   border-color: var(--accent);
@@ -624,8 +623,7 @@ input::placeholder {
   color: #f2f1f6;
   transition:
     background 0.2s,
-    border-color 0.2s,
-    translate 0.2s;
+    border-color 0.2s;
 }
 .flow-source .map-node {
   background: #31364a;
@@ -639,7 +637,6 @@ input::placeholder {
 .map-node:hover {
   background: #41465b;
   border-color: var(--route);
-  translate: 0 -3px;
 }
 .map-node:focus-visible {
   outline-color: var(--route);
@@ -660,8 +657,7 @@ input::placeholder {
   background: #252b3b;
 }
 .flow-target .node-dot {
-  top: -4px;
-  bottom: auto;
+  display: none;
 }
 .flow-action {
   position: absolute;

@@ -50,7 +50,8 @@ export default function FlowGroup({
                   id={arrow}
                   markerWidth="7"
                   markerHeight="7"
-                  refX="6"
+                  refX="7"
+                  markerUnits="userSpaceOnUse"
                   refY="3.5"
                   orient="auto"
                 >

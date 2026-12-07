@@ -30,7 +30,7 @@ export function governmentLayout(groups, compact = false) {
           source: root,
           target: council,
           kind: groups[0].kind,
-          path: "M160 110V187",
+          path: "M160 110V195",
         },
         ...groups.slice(1).flatMap((group) =>
           group.targets.map((id) => {
@@ -42,8 +42,8 @@ export function governmentLayout(groups, compact = false) {
               kind: group.kind,
               path:
                 index < 2
-                  ? `M160 295V330H20V${y}H32`
-                  : `M160 295V330H300V${y}H288`,
+                  ? `M160 295V330H20V${y}H40`
+                  : `M160 295V330H300V${y}H280`,
             };
           }),
         ),
@@ -75,7 +75,7 @@ export function governmentLayout(groups, compact = false) {
         source: root,
         target: council,
         kind: groups[0].kind,
-        path: `M${center} 110V187`,
+        path: `M${center} 110V195`,
       },
       ...groups.slice(1).flatMap((group) =>
         group.targets.map((id) => {
@@ -84,7 +84,7 @@ export function governmentLayout(groups, compact = false) {
             source: council,
             target: id,
             kind: group.kind,
-            path: `M${center} 295V350H${114 + index * 210}V402`,
+            path: `M${center} 295V350H${114 + index * 210}V410`,
           };
         }),
       ),
