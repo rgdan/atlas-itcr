@@ -31,3 +31,23 @@ test('institutional tree has valid bilingual nodes, sources and no cycles', asyn
     }
   }
 });
+
+test('institutional abbreviations have official evidence and identify the correct bodies', async () => {
+  const { nodes } = await read('tec');
+  for (const node of nodes) {
+    if (!node.short) {
+      assert.ok(!node.shortSource, node.id);
+      continue;
+    }
+    assert.ok(node.short.trim(), node.id);
+    const source = new URL(node.shortSource);
+    assert.equal(source.protocol, 'https:');
+    assert.ok(source.hostname === 'tec.ac.cr' || source.hostname.endsWith('.tec.ac.cr'), node.id);
+  }
+  const byId = Object.fromEntries(nodes.map(node => [node.id, node]));
+  assert.equal(byId['orientacion-psicologia'].short, 'DOP');
+  assert.equal(byId['clinica-salud'].short, 'CAIS');
+  assert.equal(byId['consejo-investigacion-extension'].short, 'CIE');
+  assert.notEqual(byId['consejo-vie'].short, 'CIE');
+  assert.notEqual(byId['asamblea-institucional'].short, 'AIR');
+});

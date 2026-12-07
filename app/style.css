@@ -647,6 +647,18 @@ input::placeholder {
   letter-spacing: 0.1em;
   color: var(--route);
 }
+.atlas-itcr .node-code {
+  position: absolute;
+  top: -9px;
+  right: 10px;
+  padding: 3px 6px;
+  line-height: 1.2;
+  text-box: trim-both cap alphabetic;
+  background: var(--map);
+  border: 1px solid var(--route);
+  border-radius: 3px;
+  letter-spacing: 0.04em;
+}
 .node-dot {
   position: absolute;
   bottom: -4px;
